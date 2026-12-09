@@ -191,6 +191,8 @@ footer .in{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;al
 .social{display:flex;gap:10px}
 .social a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;background:rgba(255,255,255,.12);text-decoration:none;font-weight:700}
 .fab{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;align-items:center;gap:8px;height:54px;padding:0 18px 0 14px;border-radius:99px;background:linear-gradient(45deg,#f9a03f,#e0267a 45%,#8a3ab9);color:#fff;text-decoration:none;font:800 14px Archivo;box-shadow:0 8px 22px rgba(138,58,185,.4)}
+.fab.tt{bottom:80px;background:#111}
+.fab[hidden]{display:none}
 @media(max-width:520px){.fab span{display:none}.fab{padding:0;width:54px;justify-content:center}}
 </style>
 <section class="about" id="sobre">
@@ -211,10 +213,11 @@ footer .in{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;al
 <footer>
  <div class="wrap in">
   <div><b style="font:700 26px 'Dancing Script',cursive">Achadinhos Dela</b><br>Os melhores achadinhos, selecionados para elas.<br><small>#publi · Links de afiliado da Shopee e do Mercado Livre.</small></div>
-  <div class="social"><a href="https://www.instagram.com/achadindaludy/" target="_blank" rel="noopener" data-ev="instagram_footer">Instagram @achadindaludy</a></div>
+  <div class="social" id="social"><a href="https://www.instagram.com/achadindaludy/" target="_blank" rel="noopener" data-ev="instagram_footer">Instagram @achadindaludy</a></div>
  </div>
 </footer>
 <a class="fab" href="https://www.instagram.com/achadindaludy/" target="_blank" rel="noopener" aria-label="Siga no Instagram" data-ev="instagram_fab"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg><span>Siga no Instagram</span></a>
+<a class="fab tt" id="fabTT" href="#" target="_blank" rel="noopener" aria-label="Siga no TikTok" data-ev="tiktok_fab" hidden><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M16.5 3c.4 2.1 1.7 3.6 3.9 3.9v3.2c-1.4 0-2.7-.4-3.9-1.1v6.2A5.8 5.8 0 1 1 10.7 9.4v3.3a2.6 2.6 0 1 0 2.6 2.6V3h3.2Z"/></svg><span>TikTok</span></a>
 
 <style>
 .modal{position:fixed;inset:0;z-index:60;background:rgba(74,15,46,.55);display:none;align-items:flex-end;justify-content:center}
@@ -241,6 +244,10 @@ footer .in{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;al
 {
 const SITE='https://achadinhosdela.github.io/';
 const IG='https://www.instagram.com/achadindaludy/';
+const TIKTOK=''; // preencher com https://www.tiktok.com/@USUARIO quando a conta existir
+let ORIGEM='direto';
+try{const u=new URLSearchParams(location.search);const o=(u.get('origem')||u.get('utm_source')||'').toLowerCase();const r=document.referrer.toLowerCase();
+ ORIGEM=o||(r.includes('tiktok')?'tiktok':r.includes('instagram')?'instagram':r?'outro':(sessionStorage.getItem('ad-origem')||'direto'));sessionStorage.setItem('ad-origem',ORIGEM)}catch(e){}
 const CATS=[
  {id:'dia',nome:'Ofertas do dia',ic:'M13 2 4 14h7l-1 8 9-12h-7l1-8Z'},
  {id:'moda',nome:'Moda feminina',ic:'M8 3 4 6l2 4 2-1v12h8V9l2 1 2-4-4-3c-1 2-2.5 3-4 3S9 5 8 3Z'},
@@ -273,7 +280,7 @@ const flash=p=>p.relampago&&new Date(p.relampago)>new Date()?p.relampago:null;
 const hm=s=>new Date(s).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
 const ativos=()=>DATA.produtos.filter(p=>p.status!=='encerrada');
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-function track(ev,data){try{window.goatcounter&&window.goatcounter.count({path:'ev-'+ev+(data?'-'+data:''),title:ev,event:true})}catch(e){}}
+function track(ev,data){try{window.goatcounter&&window.goatcounter.count({path:'ev-'+ev+(data?'-'+data:'')+'-de-'+ORIGEM,title:ev,event:true})}catch(e){}}
 
 function inCat(p,c){
  if(!c||c==='all')return true;
@@ -441,6 +448,7 @@ $('#faixa').addEventListener('change',e=>{state.faixa=e.target.value;renderResul
 $('#clear').addEventListener('click',()=>{state={cat:'',q:'',sort:'desc',loja:'',faixa:''};$('#q').value='';$('#sort').value='desc';$('#loja').value='';$('#faixa').value='';renderAll()});
 $('#favOpen').addEventListener('click',()=>{if(!favs.length){toast('Toque no coração dos produtos para salvar 💕');return}document.getElementById('favoritos')?.scrollIntoView({behavior:'smooth'})});
 window.addEventListener('hashchange',route);
+if(TIKTOK){const f=$('#fabTT');f.href=TIKTOK;f.hidden=false;$('#social').insertAdjacentHTML('beforeend',`<a href="${esc(TIKTOK)}" target="_blank" rel="noopener" data-ev="tiktok_footer">TikTok</a>`)}
 
 fetch('produtos.json?v='+Date.now()).then(r=>r.json()).then(d=>{
  DATA=d;
