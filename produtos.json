@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T08:32:00-03:00",
+  "atualizado": "2026-12-09T10:30:00-03:00",
   "cupons": [],
   "produtos": [
     {
@@ -41,7 +41,7 @@
       "img": "https://http2.mlstatic.com/D_NQ_NP_964226-MLB113050028355_062026-O.webp",
       "link": "https://meli.la/2qgaci2",
       "add": "2026-12-09",
-      "insta": false,
+      "insta": true,
       "status": "ativa",
       "relampago": "2026-12-09T14:59:00-03:00"
     },
@@ -224,7 +224,7 @@
         "beleza"
       ],
       "de": 189.9,
-      "por": 80.5,
+      "por": 75.6,
       "nota": 4.8,
       "avaliacoes": 9492,
       "vendidos": "+10 mil",
@@ -280,12 +280,12 @@
       "n": 14,
       "loja": "ml",
       "nome": "Umidificador e difusor de aromas Risemberg 2,5 L",
-      "desc": "Silencioso, com luz LED RGB, desligamento automático e tanque de 2,5 L. Preço no Pix (R$ 129,12 em outros meios).",
+      "desc": "Silencioso, com luz LED RGB, desligamento automático e tanque de 2,5 L. Preço no Pix (R$ 119,99 em outros meios).",
       "cats": [
         "casa"
       ],
       "de": 169.9,
-      "por": 113.63,
+      "por": 105.59,
       "nota": 4.7,
       "avaliacoes": 1320,
       "vendidos": "+10 mil",
