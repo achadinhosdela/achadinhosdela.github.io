@@ -244,7 +244,7 @@ footer .in{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;al
 {
 const SITE='https://achadinhosdela.github.io/';
 const IG='https://www.instagram.com/achadindaludy/';
-const TIKTOK=''; // preencher com https://www.tiktok.com/@USUARIO quando a conta existir
+const TIKTOK='https://www.tiktok.com/@achadindaludy';
 let ORIGEM='direto';
 try{const u=new URLSearchParams(location.search);const o=(u.get('origem')||u.get('utm_source')||'').toLowerCase();const r=document.referrer.toLowerCase();
  ORIGEM=o||(r.includes('tiktok')?'tiktok':r.includes('instagram')?'instagram':r?'outro':(sessionStorage.getItem('ad-origem')||'direto'));sessionStorage.setItem('ad-origem',ORIGEM)}catch(e){}
