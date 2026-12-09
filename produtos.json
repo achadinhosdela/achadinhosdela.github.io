@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T14:40:00-03:00",
+  "atualizado": "2026-12-09T15:20:00-03:00",
   "cupons": [],
   "produtos": [
     {
@@ -54,7 +54,7 @@
         "moda"
       ],
       "de": 74.9,
-      "por": 49,
+      "por": 49.0,
       "nota": 4.8,
       "avaliacoes": 409,
       "vendidos": "+1000",
@@ -76,7 +76,7 @@
         "casa"
       ],
       "de": 135.77,
-      "por": 48,
+      "por": 48.0,
       "nota": 4.8,
       "avaliacoes": 6693,
       "vendidos": "+10 mil",
@@ -201,7 +201,7 @@
         "cuidados",
         "beleza"
       ],
-      "de": 137,
+      "de": 137.0,
       "por": 98.14,
       "nota": 4.9,
       "avaliacoes": 31242,
@@ -291,6 +291,89 @@
       "vendidos_n": 10000,
       "img": "https://http2.mlstatic.com/D_NQ_NP_902631-MLA111404998705_052026-O.webp",
       "link": "https://meli.la/1MySC6t",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 15,
+      "loja": "ml",
+      "nome": "Kit organizador de mala com 7 necessaires",
+      "desc": "7 bolsas impermeáveis para organizar roupas, sapatos, cosméticos e higiene na viagem.",
+      "cats": [
+        "organizacao",
+        "bolsas"
+      ],
+      "de": 59.9,
+      "por": 38.99,
+      "nota": 4.8,
+      "avaliacoes": 7575,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_708860-MLA99627215770_122025-O.webp",
+      "link": "https://meli.la/1byiAZa",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 16,
+      "loja": "ml",
+      "nome": "Pijama baby doll canelado short doll",
+      "desc": "Conjuntinho de algodão com tecido leve e modelagem confortável.",
+      "cats": [
+        "moda"
+      ],
+      "de": 64.99,
+      "por": 34.97,
+      "nota": 4.7,
+      "avaliacoes": 840,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_654960-MLB119253362848_112026-O.webp",
+      "link": "https://meli.la/1m5DVQb",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 17,
+      "loja": "ml",
+      "nome": "Kit 4 body splash árabe 200 ml",
+      "desc": "4 fragrâncias orientais sortidas de 200 ml cada, em embalagem para presente.",
+      "cats": [
+        "beleza",
+        "cuidados"
+      ],
+      "de": 125.99,
+      "por": 69.29,
+      "nota": 4.5,
+      "avaliacoes": 5964,
+      "vendidos": "+50 mil",
+      "vendidos_n": 50000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_800232-MLA118786204179_102026-O.webp",
+      "link": "https://meli.la/2Etycu3",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 18,
+      "loja": "ml",
+      "nome": "Rasteirinha com strass ajustável",
+      "desc": "Tiras de strass com ajuste no peito do pé. Forma grande: o anúncio indica pedir 1 número a menos.",
+      "cats": [
+        "calcados",
+        "moda"
+      ],
+      "de": 119.0,
+      "por": 65.45,
+      "nota": 4.8,
+      "avaliacoes": 1267,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_789291-MLB110680733980_052026-O.webp",
+      "link": "https://meli.la/2UJBzBg",
       "add": "2026-12-09",
       "insta": false,
       "status": "ativa"
