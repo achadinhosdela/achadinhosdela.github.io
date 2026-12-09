@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Achadinhos Dela</title>
+<meta name="claude:search" content="Página de links da bio do Instagram com as ofertas do dia do Mercado Livre e da Shopee. Nicho feminino: academia, beleza, moda e casa. O visitante filtra por loja e categoria, busca um produto e toca em Ver oferta para abrir o link de afiliado. Visual feminino em tons de rosa, com etiquetas de preço grandes e título manuscrito. Parecido com Linktree ou vitrine de promoções.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Archivo+Narrow:wght@700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: feminino, carinhoso e animado, como uma amiga indicando achadinhos
+   IDEA: a vitrine de uma lojinha de beleza, com etiquetas de preço penduradas
+   PICTURE: a própria lista de ofertas, cada uma com etiqueta de preço e selo de desconto
+   COLOUR and TYPE: rosa claro de fundo, pink forte de destaque, ameixa escuro na tinta; Dancing Script no título, Archivo 900 nos preços
+   LAYOUT: coluna única de celular, cabeçalho curto, filtros, cartões de oferta, rodapé com aviso */
+:root{color-scheme:light dark;--bg:light-dark(#ffd9e8,#2a0f1e);--card:light-dark(#fff,#3a1729);--ink:light-dark(#4a0f2e,#ffe6f1);--soft:light-dark(#9a4a72,#e9a9c8);--red:light-dark(#e0267a,#ff5fa2);--line:light-dark(#f08bb6,#a8456f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:28px 0 18px;text-align:center}
+.logo{width:76px;height:76px;margin:0 auto 10px;border-radius:50%;background:var(--red);display:grid;place-items:center;border:4px solid var(--card);box-shadow:0 6px 18px rgba(224,38,122,.3)}
+h1{font:700 clamp(40px,11vw,56px)/1.05 'Dancing Script',cursive;margin:0;text-wrap:balance;color:var(--red)}
+.sub{margin:6px 0 0;color:var(--soft);font-weight:500}
+.upd{display:inline-block;margin-top:12px;background:var(--red);color:#fff;padding:4px 12px;border-radius:99px;font-size:14px;font-weight:700}
+</style>
+<header class="wrap">
+  <div class="logo" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40"><path d="M6 20 20 6h12a2 2 0 0 1 2 2v12L20 34a2 2 0 0 1-3 0L6 23a2 2 0 0 1 0-3Z" fill="#fff"/><circle cx="27" cy="13" r="3" fill="#e0267a"/></svg></div>
+  <h1>Achadinhos Dela</h1>
+  <p class="sub">Achadinhos femininos de academia, beleza, moda e casa, escolhidos a dedo no Mercado Livre e na Shopee</p>
+  <span class="upd" id="upd">Atualizado hoje</span>
+</header>
+
+<style>
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 12px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{flex:1 1 auto;min-height:44px;border:2px solid var(--line);background:transparent;color:var(--ink);border-radius:12px;font:700 15px Archivo,sans-serif;cursor:pointer;padding:0 12px}
+.seg button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.cats{margin-top:6px}.cats button{min-height:40px;font-size:14px;border-radius:99px;border-width:1.5px;flex:0 0 auto}
+.cat{font:700 12px 'Archivo Narrow',sans-serif;text-transform:uppercase;color:var(--soft);margin-left:6px}
+.search{margin-top:8px;width:100%;min-height:44px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:16px Archivo,sans-serif;padding:0 14px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+</style>
+<div class="tools"><div class="wrap">
+  <div class="seg" role="group" aria-label="Filtrar por loja">
+    <button data-f="todos" aria-pressed="true">Todas</button>
+    <button data-f="ml" aria-pressed="false">Mercado Livre</button>
+    <button data-f="shopee" aria-pressed="false">Shopee</button>
+  </div>
+  <div class="seg cats" role="group" aria-label="Filtrar por categoria">
+    <button data-c="todas" aria-pressed="true">Tudo</button>
+    <button data-c="Academia" aria-pressed="false">Academia</button>
+    <button data-c="Beleza" aria-pressed="false">Beleza</button>
+    <button data-c="Moda" aria-pressed="false">Moda</button>
+    <button data-c="Casa" aria-pressed="false">Casa</button>
+  </div>
+  <input class="search" id="q" type="search" placeholder="Buscar produto ou número do Reels" aria-label="Buscar produto">
+</div></div>
+
+<style>
+.list{display:grid;gap:14px;padding:4px 0 24px}
+.card{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;background:var(--card);border:2px solid var(--line);border-radius:22px;padding:12px;position:relative;box-shadow:0 4px 14px rgba(224,38,122,.12)}
+.thumb{aspect-ratio:1;border-radius:12px;display:grid;place-items:center;position:relative}
+.num{position:absolute;top:-8px;left:-8px;background:#4a0f2e;color:#fff;font:900 14px Archivo,sans-serif;min-width:30px;height:30px;border-radius:99px;display:grid;place-items:center;padding:0 6px}
+.off{position:absolute;bottom:-8px;right:-8px;background:var(--red);color:#fff;font:900 15px Archivo,sans-serif;padding:4px 8px;border-radius:8px;transform:rotate(-6deg)}
+.store{font:700 12px 'Archivo Narrow',sans-serif;text-transform:uppercase;padding:2px 8px;border-radius:6px;display:inline-block}
+.store.ml{background:#fff159;color:#2d3277;border:1px solid #2d3277}.store.shopee{background:#ee4d2d;color:#fff}
+.name{font-weight:700;margin:6px 0 4px;line-height:1.3;font-size:16px}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.old{color:var(--soft);text-decoration:line-through;font-size:14px;white-space:nowrap}
+.now{font:900 26px/1 Archivo,sans-serif;color:var(--red);white-space:nowrap}
+.go{margin-top:10px;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:99px;background:var(--red);color:#fff;text-decoration:none;font:900 16px Archivo,sans-serif;text-transform:uppercase}
+.go:active{transform:translateY(1px)}
+.note{font-size:13px;color:var(--soft);text-align:center;margin:0}
+.empty{text-align:center;padding:36px 12px;font-weight:700}
+@media(max-width:360px){.card{grid-template-columns:76px minmax(0,1fr)}.now{font-size:22px}}
+</style>
+<main class="wrap">
+  <p class="note">Ofertas do Mercado Livre. As da Shopee chegam em breve.</p>
+  <div class="list" id="list" aria-live="polite"></div>
+</main>
+
+<style>
+footer{padding:20px 0 40px;text-align:center;font-size:13px;color:var(--soft)}
+footer p{margin:6px 0}
+</style>
+<footer class="wrap">
+  <p>Preços e estoque podem mudar a qualquer momento. Confira na loja antes de comprar.</p>
+  <p>#publi Links de afiliado: posso ganhar uma comissão nas compras, sem custo extra para você.</p>
+</footer>
+
+<script>
+{
+// Atualize aqui: data de hoje e lista de ofertas
+const ATUALIZADO = '';
+const OFERTAS = [
+  {n:1, loja:'ml', nome:'Conjunto fitness top + short, cintura alta', de:69.99, por:32.90, cat:'academia', link:'https://meli.la/1gxHzJB'},
+  {n:2, loja:'ml', nome:'Conjunto academia top + short duplo cintura alta', de:130.90, por:73.89, cat:'academia', link:'https://meli.la/2qgaci2'},
+  {n:3, loja:'ml', nome:'Conjunto canelado top + short zero transparência', de:74.90, por:49.34, cat:'academia', link:'https://meli.la/1NeVBpK'},
+  {n:4, loja:'ml', nome:'Organizador de maquiagem acrílico giratório', de:135.77, por:48.64, cat:'casa', link:'https://meli.la/2SKrXwj'},
+  {n:5, loja:'ml', nome:'Kit 25 organizadores modulares de acrílico', de:157.55, por:72.99, cat:'casa', link:'https://meli.la/1MzDZxQ'},
+  {n:6, loja:'ml', nome:'Kit bolsa transversal + bolsa de mão + carteira', de:99.98, por:49.99, cat:'moda', link:'https://meli.la/15D49mQ'},
+  {n:7, loja:'ml', nome:'Bolsa de praia grande, sacola de ombro', de:38.90, por:30.99, cat:'moda', link:'https://meli.la/18LwyE4'},
+  {n:8, loja:'ml', nome:'Mochila feminina florida com chaveiro pompom', de:56.96, por:47.49, cat:'moda', link:'https://meli.la/2BPFuWV'},
+  {n:9, loja:'ml', nome:'Kit gel de limpeza Darrow Actine 400g + 40g', de:96.99, por:66.89, cat:'beleza', link:'https://meli.la/23KPDVN'},
+  {n:10, loja:'ml', nome:'Kit skincare Principia pele sensível + protetor FPS 60', de:137.00, por:98.14, cat:'beleza', link:'https://meli.la/1T2Z5ZV'}
+];
+
+const CATS = {academia:'Academia', beleza:'Beleza', maquiagem:'Beleza', moda:'Moda', garrafa:'Academia', casa:'Casa'};
+
+const ICON = {
+  academia:'<rect x="4" y="18" width="6" height="12" rx="2"/><rect x="38" y="18" width="6" height="12" rx="2"/><rect x="9" y="14" width="6" height="20" rx="2"/><rect x="33" y="14" width="6" height="20" rx="2"/><rect x="15" y="22" width="18" height="4"/>',
+  beleza:'<rect x="14" y="16" width="20" height="28" rx="6"/><rect x="19" y="6" width="10" height="10" rx="2"/><rect x="18" y="26" width="12" height="8" rx="2" fill="#fff" opacity=".5"/>',
+  maquiagem:'<rect x="16" y="24" width="16" height="20" rx="3"/><rect x="18" y="16" width="12" height="9" rx="1"/><path d="M19 16V9l10-4v11Z"/>',
+  moda:'<path d="M17 18a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="3.5"/><rect x="8" y="18" width="32" height="24" rx="6"/><rect x="21" y="25" width="6" height="5" rx="1.5" fill="#fff" opacity=".6"/>',
+  casa:'<path d="M6 24 24 8l18 16" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><rect x="11" y="22" width="26" height="20" rx="3"/><path d="M24 39s-7-4.5-7-9a3.5 3.5 0 0 1 7-1 3.5 3.5 0 0 1 7 1c0 4.5-7 9-7 9Z" fill="#fff" opacity=".7"/>',
+  garrafa:'<rect x="19" y="4" width="10" height="6" rx="2"/><rect x="15" y="10" width="18" height="34" rx="6"/><rect x="15" y="20" width="18" height="6" fill="#fff" opacity=".45"/>',
+  outro:'<path d="M8 24 24 8h14v14L22 38a2 2 0 0 1-3 0L8 27a2 2 0 0 1 0-3Z"/><circle cx="31" cy="15" r="3" fill="#fff"/>'
+};
+const TINT = {ml:['#b0175f','#ffe3ef'], shopee:['#e0267a','#ffd0e2']};
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl = v => v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const safe = u => /^https:\/\//.test(u) ? u : '#';
+const NOME_LOJA = {ml:'Mercado Livre', shopee:'Shopee'};
+
+let filtro = 'todos', cat = 'todas';
+try { filtro = localStorage.getItem('ofertas-filtro') || 'todos'; } catch(e) {}
+
+const list = document.getElementById('list');
+const q = document.getElementById('q');
+
+function render(){
+  const termo = q.value.trim().toLowerCase();
+  const itens = OFERTAS.filter(o =>
+    (filtro === 'todos' || o.loja === filtro) &&
+    (cat === 'todas' || CATS[o.cat] === cat) &&
+    (!termo || o.nome.toLowerCase().includes(termo) || String(o.n) === termo.replace('#',''))
+  );
+  if (!itens.length) { list.innerHTML = '<div class="empty">Nenhuma oferta encontrada. Tente outra busca.</div>'; return; }
+  list.innerHTML = itens.map(o => {
+    const [cor, fundo] = TINT[o.loja] || TINT.ml;
+    const pct = o.de > o.por ? Math.round((1 - o.por / o.de) * 100) : 0;
+    return `<article class="card">
+      <div class="thumb" style="background:${fundo};color:${cor}">
+        <span class="num">#${esc(o.n)}</span>
+        <svg width="56" height="56" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">${ICON[o.cat] || ICON.outro}</svg>
+        ${pct ? `<span class="off">-${pct}%</span>` : ''}
+      </div>
+      <div>
+        <span class="store ${esc(o.loja)}">${esc(NOME_LOJA[o.loja] || o.loja)}</span><span class="cat">${esc(CATS[o.cat] || '')}</span>
+        <p class="name">${esc(o.nome)}</p>
+        <div class="price">${o.de > o.por ? `<span class="old">${brl(o.de)}</span>` : ''}<span class="now">${brl(o.por)}</span></div>
+        <a class="go" href="${esc(safe(o.link))}" target="_blank" rel="noopener sponsored">Ver oferta</a>
+      </div>
+    </article>`;
+  }).join('');
+}
+
+const btns = document.querySelectorAll('.seg button[data-f]');
+const cbtns = document.querySelectorAll('.cats button');
+function marcar(){
+  btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.f === filtro));
+  cbtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.c === cat));
+}
+cbtns.forEach(b => b.addEventListener('click', () => { cat = b.dataset.c; marcar(); render(); }));
+btns.forEach(b => b.addEventListener('click', () => {
+  filtro = b.dataset.f;
+  try { localStorage.setItem('ofertas-filtro', filtro); } catch(e) {}
+  marcar(); render();
+}));
+q.addEventListener('input', render);
+
+const d = new Date();
+document.getElementById('upd').textContent = 'Atualizado em ' + (ATUALIZADO || d.toLocaleDateString('pt-BR',{day:'2-digit',month:'long'}));
+
+marcar(); render();
+}
+</script>
+</body>
+</html>
