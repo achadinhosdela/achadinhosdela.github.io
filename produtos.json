@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T15:20:00-03:00",
+  "atualizado": "2026-12-09T18:25:00-03:00",
   "cupons": [],
   "produtos": [
     {
@@ -34,7 +34,7 @@
       ],
       "de": 130.9,
       "por": 73.89,
-      "nota": 4.6,
+      "nota": 4.7,
       "avaliacoes": 248,
       "vendidos": "+1000",
       "vendidos_n": 1000,
@@ -54,7 +54,7 @@
         "moda"
       ],
       "de": 74.9,
-      "por": 49.0,
+      "por": 49,
       "nota": 4.8,
       "avaliacoes": 409,
       "vendidos": "+1000",
@@ -76,7 +76,7 @@
         "casa"
       ],
       "de": 135.77,
-      "por": 48.0,
+      "por": 48,
       "nota": 4.8,
       "avaliacoes": 6693,
       "vendidos": "+10 mil",
@@ -97,7 +97,7 @@
         "casa"
       ],
       "de": 157.55,
-      "por": 72.99,
+      "por": 72.9,
       "nota": 4.9,
       "avaliacoes": 699,
       "vendidos": "+10 mil",
@@ -201,7 +201,7 @@
         "cuidados",
         "beleza"
       ],
-      "de": 137.0,
+      "de": 137,
       "por": 98.14,
       "nota": 4.9,
       "avaliacoes": 31242,
@@ -223,7 +223,7 @@
         "beleza"
       ],
       "de": 189.9,
-      "por": 75.6,
+      "por": 80.5,
       "nota": 4.8,
       "avaliacoes": 9492,
       "vendidos": "+10 mil",
@@ -366,7 +366,7 @@
         "calcados",
         "moda"
       ],
-      "de": 119.0,
+      "de": 119,
       "por": 65.45,
       "nota": 4.8,
       "avaliacoes": 1267,
