@@ -169,10 +169,17 @@ select,.chip{height:42px;border:2px solid var(--line);border-radius:99px;backgro
  <section class="sec" id="maiores-descontos"><div class="sechead"><div><h2>Maiores <span>descontos</span></h2><p>Onde você mais economiza.</p></div><button class="more" data-go="desc">Ver todas</button></div><div class="row" data-list="desc"></div></section>
  <section class="sec" id="mais-vendidos"><div class="sechead"><div><h2>Achadinhos <span>mais vendidos</span></h2><p>Os queridinhos de milhares de compradoras.</p></div><button class="more" data-go="vendidos">Ver todas</button></div><div class="row" data-list="vendidos"></div></section>
  <section class="sec" id="virais"><div class="sechead"><div><h2>Produtos <span>virais</span></h2><p>Mais de 10 mil vendidos na plataforma.</p></div><button class="more" data-cat="virais">Ver todos</button></div><div class="row" data-list="virais"></div></section>
+ <section class="sec catrow" id="beleza-sec" hidden><div class="sechead"><div><h2>Achadinhos de <span>beleza</span></h2><p>Maquiagem, skincare, perfumes e cabelo.</p></div><button class="more" data-cat="beleza">Ver todos</button></div><div class="row" data-catrow="beleza"></div></section>
+ <section class="sec catrow" id="moda-sec" hidden><div class="sechead"><div><h2>Moda <span>feminina</span></h2><p>Vestidos, conjuntos, blusas e muito mais.</p></div><button class="more" data-cat="moda">Ver todos</button></div><div class="row" data-catrow="moda"></div></section>
+ <section class="sec catrow" id="intima-sec" hidden><div class="sechead"><div><h2>Lingeries e <span>moda íntima</span></h2><p>Conforto e beleza com preço bom.</p></div><button class="more" data-cat="intima">Ver todos</button></div><div class="row" data-catrow="intima"></div></section>
+ <section class="sec catrow" id="tec-sec" hidden><div class="sechead"><div><h2>Eletrônicos em <span>promoção</span></h2><p>Fones, smartwatches, acessórios e mais.</p></div><button class="more" data-cat="tecnologia">Ver todos</button></div><div class="row" data-catrow="tecnologia"></div></section>
+ <section class="sec catrow" id="casa-sec" hidden><div class="sechead"><div><h2>Casa e <span>organização</span></h2><p>Praticidade para a rotina.</p></div><button class="more" data-cat="casa">Ver todos</button></div><div class="row" data-catrow="casa"></div></section>
+ <section class="sec catrow" id="shopee-sec" hidden><div class="sechead"><div><h2>Ofertas da <span>Shopee</span></h2><p>Achadinhos selecionados na Shopee.</p></div><button class="more" data-cat="shopee">Ver todos</button></div><div class="row" data-catrow="shopee"></div></section>
+ <section class="sec catrow" id="ml-sec" hidden><div class="sechead"><div><h2>Ofertas do <span>Mercado Livre</span></h2><p>Achadinhos selecionados no Mercado Livre.</p></div><button class="more" data-cat="ml">Ver todos</button></div><div class="row" data-catrow="ml"></div></section>
  <section class="sec" id="faixa-preco"><div class="sechead"><div><h2>Achadinhos por <span>faixa de preço</span></h2></div></div>
-  <div class="tools" style="margin-bottom:12px" role="group" aria-label="Faixa de preço"><button class="chip" data-faixa="20" aria-pressed="false">Até R$ 20</button><button class="chip" data-faixa="50" aria-pressed="true">Até R$ 50</button><button class="chip" data-faixa="100" aria-pressed="false">Até R$ 100</button></div>
+  <div class="tools" style="margin-bottom:12px" role="group" aria-label="Faixa de preço"><button class="chip" data-faixa="20" aria-pressed="false">Até R$ 20</button><button class="chip" data-faixa="50" aria-pressed="true">Até R$ 50</button><button class="chip" data-faixa="100" aria-pressed="false">Até R$ 100</button><button class="chip" data-faixa="200" aria-pressed="false">Até R$ 200</button></div>
   <div class="row" data-list="faixa"></div></section>
- <section class="sec" id="novidades"><div class="sechead"><div><h2><span>Novidades</span> no site</h2><p>Adicionados recentemente.</p></div><button class="more" data-go="novos">Ver todas</button></div><div class="row" data-list="novos"></div></section>
+ <section class="sec" id="novidades"><div class="sechead"><div><h2><span>Novidades</span> de hoje</h2><p id="novosTxt">Os últimos achadinhos que entraram na vitrine.</p></div><button class="more" data-go="novos">Ver todas</button></div><div class="row" data-list="novos"></div></section>
  <section class="sec" id="instagram"><div class="sechead"><div><h2>Divulgados no <span>Instagram</span></h2><p>Viu num Reel ou Story? Está aqui, com o mesmo número.</p></div><button class="more" data-cat="insta">Ver todos</button></div><div class="row" data-list="insta"></div></section>
  <section class="sec" id="todos"><div class="sechead"><div><h2>Todos os <span>achadinhos</span></h2><p id="countAll"></p></div><button class="more" data-go="desc">Filtrar</button></div><div class="grid" data-list="todos"></div></section>
 </main>
@@ -251,6 +258,7 @@ try{const u=new URLSearchParams(location.search);const o=(u.get('origem')||u.get
 const CATS=[
  {id:'dia',nome:'Ofertas do dia',ic:'M13 2 4 14h7l-1 8 9-12h-7l1-8Z'},
  {id:'moda',nome:'Moda feminina',ic:'M8 3 4 6l2 4 2-1v12h8V9l2 1 2-4-4-3c-1 2-2.5 3-4 3S9 5 8 3Z'},
+ {id:'intima',nome:'Moda íntima',ic:'M4 7c3 0 5 2 8 2s5-2 8-2l-1 5c-2 0-4 1-7 5-3-4-5-5-7-5L4 7Z'},
  {id:'beleza',nome:'Beleza e maquiagem',ic:'M9 14h6v7H9zM10 14V7l4-3v10'},
  {id:'cuidados',nome:'Cuidados pessoais',ic:'M9 3h6v4H9zM8 7h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z'},
  {id:'bolsas',nome:'Bolsas e acessórios',ic:'M5 9h14l-1 11H6L5 9Zm4 0V7a3 3 0 0 1 6 0v2'},
@@ -258,11 +266,13 @@ const CATS=[
  {id:'casa',nome:'Casa e decoração',ic:'M4 11 12 4l8 7v9H4v-9Zm6 9v-6h4v6'},
  {id:'organizacao',nome:'Organização',ic:'M4 5h16v6H4zM4 13h16v6H4zM10 8h4M10 16h4'},
  {id:'fitness',nome:'Fitness',ic:'M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12'},
- {id:'tecnologia',nome:'Tecnologia',ic:'M7 3h10v18H7zM11 18h2'},
+ {id:'tecnologia',nome:'Eletrônicos e tecnologia',ic:'M7 3h10v18H7zM11 18h2'},
  {id:'virais',nome:'Produtos virais',ic:'M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9Z'},
  {id:'ate20',nome:'Até R$ 20',ic:'M12 3v18M16 7c0-1.5-1.8-2.5-4-2.5S8 5.5 8 7.5 10 10 12 10.5s4 1.3 4 3.5-1.8 3-4 3-4-1-4-2.5'},
  {id:'ate50',nome:'Até R$ 50',ic:'M12 3v18M16 7c0-1.5-1.8-2.5-4-2.5S8 5.5 8 7.5 10 10 12 10.5s4 1.3 4 3.5-1.8 3-4 3-4-1-4-2.5'},
  {id:'ate100',nome:'Até R$ 100',ic:'M12 3v18M16 7c0-1.5-1.8-2.5-4-2.5S8 5.5 8 7.5 10 10 12 10.5s4 1.3 4 3.5-1.8 3-4 3-4-1-4-2.5'},
+ {id:'ate200',nome:'Até R$ 200',ic:'M12 3v18M16 7c0-1.5-1.8-2.5-4-2.5S8 5.5 8 7.5 10 10 12 10.5s4 1.3 4 3.5-1.8 3-4 3-4-1'},
+ {id:'presentes',nome:'Presentes',ic:'M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0'},
  {id:'shopee',nome:'Shopee',ic:'M5 8h14l-1 12H6L5 8Zm4 0a3 3 0 0 1 6 0'},
  {id:'ml',nome:'Mercado Livre',ic:'M3 12c3-4 6-5 9-5s6 1 9 5c-3 4-6 5-9 5s-6-1-9-5Zm6 0 2 2 4-4'}
 ];
@@ -287,7 +297,7 @@ function inCat(p,c){
  if(c==='dia')return pct(p)>=15||!!flash(p);
  if(c==='relampago')return !!flash(p);
  if(c==='virais')return (p.vendidos_n||0)>=10000;
- if(c==='ate20')return p.por<=20; if(c==='ate50')return p.por<=50; if(c==='ate100')return p.por<=100;
+ if(c==='ate20')return p.por<=20; if(c==='ate50')return p.por<=50; if(c==='ate100')return p.por<=100; if(c==='ate200')return p.por<=200;
  if(c==='shopee'||c==='ml')return p.loja===c;
  if(c==='insta')return !!p.insta;
  return (p.cats||[]).includes(c);
@@ -337,7 +347,11 @@ function renderHome(){
  set('virais',by('vendidos').filter(p=>(p.vendidos_n||0)>=10000).slice(0,10));
  const f=Number($('[data-faixa][aria-pressed=true]')?.dataset.faixa||50);
  set('faixa',by('menor').filter(p=>p.por<=f),'Nenhum achadinho nessa faixa hoje. Volte mais tarde!');
- set('novos',by('novos').slice(0,10));
+ const hoje=new Date(Date.now()-3*36e5).toISOString().slice(0,10);
+ const nh=A.filter(p=>String(p.add||'').slice(0,10)===hoje).length;
+ const nt=document.getElementById('novosTxt');if(nt)nt.textContent=nh?(nh+(nh>1?' achadinhos novos':' achadinho novo')+' hoje na vitrine.'):'Os últimos achadinhos que entraram na vitrine.';
+ set('novos',by('novos').slice(0,12));
+ document.querySelectorAll('[data-catrow]').forEach(el=>{const c=el.dataset.catrow;const arr=by('desc').filter(p=>inCat(p,c)).slice(0,10);el.innerHTML=arr.length?list(arr):'';el.closest('section').hidden=arr.length<(c==='shopee'||c==='ml'?1:2)});
  set('insta',by('novos').filter(p=>p.insta));
  set('todos',by('desc'));
  $('#countAll').textContent=A.length+' ofertas ativas. Toque na foto ou no botão para ir direto à loja.';
