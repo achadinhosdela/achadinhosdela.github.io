@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T15:27:00-03:00",
+ "atualizado": "2026-12-10T17:30:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -168,7 +168,7 @@
    "img": "https://http2.mlstatic.com/D_NQ_NP_912597-MLA100085631115_122025-O.webp",
    "link": "https://meli.la/2BPFuWV",
    "add": "2026-12-09",
-   "insta": false,
+   "insta": true,
    "status": "ativa"
   },
   {
@@ -710,6 +710,165 @@
    "vendidos_n": 5000,
    "img": "https://http2.mlstatic.com/D_NQ_NP_692644-MLB107313124014_032026-O.webp",
    "link": "https://meli.la/2XLnWLU",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 35,
+   "loja": "ml",
+   "nome": "Prancha de cabelo Britânia BPR04 Viih Tube rosa",
+   "desc": "Prancha alisadora Linha Viih Tube, até 230 °C, bivolt, cor rosa.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 220.0,
+   "por": 110.72,
+   "nota": 4.7,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_792912-MLA99972188759_112025-O.webp",
+   "link": "https://meli.la/2Q7gnqf",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 36,
+   "loja": "ml",
+   "nome": "Calça de praia pantalona de crochê/tricô",
+   "desc": "Calça pantalona de crochê/tricô para saída de praia no verão.",
+   "cats": [
+    "moda"
+   ],
+   "de": 49.9,
+   "por": 34.9,
+   "nota": 4.8,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_660056-MLB117091327189_092026-O.webp",
+   "link": "https://meli.la/1vJ3ejf",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 37,
+   "loja": "ml",
+   "nome": "Óculos de sol oval retrô blogueira y2k",
+   "desc": "Óculos de sol feminino oval estilo retrô/vintage, armação marrom leopardo.",
+   "cats": [
+    "moda",
+    "bolsas"
+   ],
+   "de": 49.9,
+   "por": 26.99,
+   "nota": 4.8,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_736082-MLB105575708394_012026-O.webp",
+   "link": "https://meli.la/2VzaSTZ",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 38,
+   "loja": "ml",
+   "nome": "Sandália salto bloco com traseiro fechado",
+   "desc": "Sandália feminina de salto com traseiro fechado, modelo elegante e confortável.",
+   "cats": [
+    "calcados",
+    "moda"
+   ],
+   "de": 129.99,
+   "por": 78.99,
+   "nota": 4.7,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_804165-MLB90733672604_082025-O.webp",
+   "link": "https://meli.la/2tbBawz",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 39,
+   "loja": "ml",
+   "nome": "Cama pet nuvem redonda 50x50 cm",
+   "desc": "Caminha redonda tipo ninho para gato ou cachorro pequeno, macia, 50x50 cm, cor bege.",
+   "cats": [
+    "casa",
+    "pets",
+    "presentes"
+   ],
+   "de": 59.9,
+   "por": 49.79,
+   "nota": 4.8,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_614860-MLA109764006388_042026-O.webp",
+   "link": "https://meli.la/1NBXtX2",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 40,
+   "loja": "ml",
+   "nome": "Paleta de sombras 28 cores nude Belle Angel",
+   "desc": "Paleta com 28 sombras em tons nude e quentes.",
+   "cats": [
+    "beleza"
+   ],
+   "por": 23.9,
+   "nota": 4.8,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_917601-MLU69693315230_052023-O.webp",
+   "link": "https://meli.la/2y71bLk",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa",
+   "de": null
+  },
+  {
+   "n": 41,
+   "loja": "ml",
+   "nome": "Calça legging flare zero transparência",
+   "desc": "Legging flare de tecido grosso, zero transparência, para academia e dia a dia.",
+   "cats": [
+    "fitness",
+    "moda"
+   ],
+   "de": 59.9,
+   "por": 35.9,
+   "nota": 4.7,
+   "vendidos": "+100 mil",
+   "vendidos_n": 100000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_658388-MLB90869609638_082025-O.webp",
+   "link": "https://meli.la/1kCPBSx",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 42,
+   "loja": "ml",
+   "nome": "Garrafa térmica 800 ml inox Azarte",
+   "desc": "Garrafa térmica de inox 800 ml com alça, para água e academia. Preço no Pix (R$ 34,90 em outros meios).",
+   "cats": [
+    "fitness",
+    "casa"
+   ],
+   "de": 59.9,
+   "por": 29.66,
+   "nota": 4.9,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_887566-MLB122493140677_112026-O.webp",
+   "link": "https://meli.la/29o1ZpP",
    "add": "2026-12-10",
    "insta": false,
    "status": "ativa"
