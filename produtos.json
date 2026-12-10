@@ -1,904 +1,1123 @@
 {
- "atualizado": "2026-12-10T17:30:00-03:00",
- "cupons": [],
- "produtos": [
-  {
-   "n": 1,
-   "loja": "ml",
-   "nome": "Conjunto fitness top + short",
-   "desc": "Top e short para treinar com conforto e usar no dia a dia.",
-   "cats": [
-    "fitness",
-    "moda"
-   ],
-   "de": 69.99,
-   "por": 32.9,
-   "nota": 4.1,
-   "avaliacoes": 341,
-   "vendidos": "+1000",
-   "vendidos_n": 1000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_784855-MLB119755999590_112026-O.webp",
-   "link": "https://meli.la/1gxHzJB",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "ativa"
-  },
-  {
-   "n": 2,
-   "loja": "ml",
-   "nome": "Conjunto academia top + short duplo cintura alta",
-   "desc": "Suplex e tactel com elastano: leve, confortável e com liberdade de movimento.",
-   "cats": [
-    "fitness",
-    "moda"
-   ],
-   "de": 130.9,
-   "por": 73.89,
-   "nota": 4.7,
-   "avaliacoes": 248,
-   "vendidos": "+1000",
-   "vendidos_n": 1000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_964226-MLB113050028355_062026-O.webp",
-   "link": "https://meli.la/2qgaci2",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "ativa"
-  },
-  {
-   "n": 3,
-   "loja": "ml",
-   "nome": "Conjunto canelado top + short zero transparência",
-   "desc": "Top com bojo removível e alças largas, short de cintura alta.",
-   "cats": [
-    "fitness",
-    "moda"
-   ],
-   "de": 74.9,
-   "por": 49.0,
-   "nota": 4.8,
-   "avaliacoes": 409,
-   "vendidos": "+1000",
-   "vendidos_n": 1000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_806883-MLB116905940022_092026-O.webp",
-   "link": "https://meli.la/1NeVBpK",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "ativa"
-  },
-  {
-   "n": 4,
-   "loja": "ml",
-   "nome": "Organizador de maquiagem acrílico giratório",
-   "desc": "Expositor giratório de acrílico que deixa a maquiagem organizada e sempre à mão.",
-   "cats": [
-    "organizacao",
-    "beleza",
-    "casa"
-   ],
-   "de": 135.77,
-   "por": 48.0,
-   "nota": 4.8,
-   "avaliacoes": 6693,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_751035-MLA94260708979_102025-O.webp",
-   "link": "https://meli.la/2SKrXwj",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "ativa"
-  },
-  {
-   "n": 5,
-   "loja": "ml",
-   "nome": "Kit 25 organizadores modulares de acrílico",
-   "desc": "25 cestos de acrílico cristal em tamanhos variados para organizar gavetas e armários.",
-   "cats": [
-    "organizacao",
-    "casa"
-   ],
-   "de": 157.55,
-   "por": 72.9,
-   "nota": 4.9,
-   "avaliacoes": 699,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_788000-MLA85357958204_062025-O.webp",
-   "link": "https://meli.la/1MzDZxQ",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "ativa"
-  },
-  {
-   "n": 6,
-   "loja": "ml",
-   "nome": "Kit bolsa transversal + bolsa de mão + carteira",
-   "desc": "Acabamento texturizado e metais dourados: clássico que combina com tudo.",
-   "cats": [
-    "bolsas",
-    "moda"
-   ],
-   "de": 99.98,
-   "por": 49.99,
-   "nota": 4.8,
-   "avaliacoes": 3308,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_637460-MLA99521930670_122025-O.webp",
-   "link": "https://meli.la/15D49mQ",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "ativa"
-  },
-  {
-   "n": 7,
-   "loja": "ml",
-   "nome": "Bolsa de praia grande com bolso térmico",
-   "desc": "Sacola de ombro para praia, piscina, viagem e dia a dia.",
-   "cats": [
-    "bolsas",
-    "moda"
-   ],
-   "de": 38.9,
-   "por": 31.19,
-   "nota": 4.8,
-   "avaliacoes": 2982,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_614307-MLB113184034864_072026-O.webp",
-   "link": "https://meli.la/18LwyE4",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "ativa"
-  },
-  {
-   "n": 8,
-   "loja": "ml",
-   "nome": "Mochila feminina florida com chaveiro pompom",
-   "desc": "Mochila delicada e prática para acompanhar a rotina.",
-   "cats": [
-    "bolsas",
-    "moda"
-   ],
-   "de": 56.96,
-   "por": 47.49,
-   "nota": 4.8,
-   "avaliacoes": 7906,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_912597-MLA100085631115_122025-O.webp",
-   "link": "https://meli.la/2BPFuWV",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "ativa"
-  },
-  {
-   "n": 9,
-   "loja": "ml",
-   "nome": "Kit gel de limpeza Darrow Actine 400 g + 40 g",
-   "desc": "Gel de limpeza facial para pele oleosa, para usar de manhã e à noite.",
-   "cats": [
-    "cuidados",
-    "beleza"
-   ],
-   "de": 96.99,
-   "por": 66.89,
-   "nota": 4.9,
-   "avaliacoes": 986,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_605602-MLB117380330334_102026-O.webp",
-   "link": "https://meli.la/23KPDVN",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "encerrada"
-  },
-  {
-   "n": 10,
-   "loja": "ml",
-   "nome": "Kit skincare Principia pele sensível + protetor FPS 60",
-   "desc": "Rotina de skincare para pele sensível com protetor solar FPS 60.",
-   "cats": [
-    "cuidados",
-    "beleza"
-   ],
-   "de": 137.0,
-   "por": 98.14,
-   "nota": 4.9,
-   "avaliacoes": 31242,
-   "vendidos": "+100 mil",
-   "vendidos_n": 100000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_761257-MLA108807654621_032026-O.webp",
-   "link": "https://meli.la/1T2Z5ZV",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "ativa"
-  },
-  {
-   "n": 11,
-   "loja": "ml",
-   "nome": "Escova secadora Cadence 4 em 1 Esc710",
-   "desc": "Seca, alisa, modela e dá volume, com íons de turmalina, cerdas duplas e 3 temperaturas. Bivolt.",
-   "cats": [
-    "cuidados",
-    "beleza"
-   ],
-   "de": 189.9,
-   "por": 80.5,
-   "nota": 4.8,
-   "avaliacoes": 9492,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_740506-MLA99588742918_122025-O.webp",
-   "link": "https://meli.la/2i1ETBL",
-   "add": "2026-12-09",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 12,
-   "loja": "ml",
-   "nome": "Kit 15 pincéis de maquiagem ouro rosa",
-   "desc": "Kit com 15 pincéis de maquiagem macios e multifuncionais, acabamento rose gold.",
-   "cats": [
-    "beleza"
-   ],
-   "de": 51.42,
-   "por": 35.99,
-   "nota": 4.8,
-   "avaliacoes": 1036,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_994682-MLB101731744273_122025-O.webp",
-   "link": "https://meli.la/2ZCHm6q",
-   "add": "2026-12-09",
-   "insta": true,
-   "status": "ativa"
-  },
-  {
-   "n": 13,
-   "loja": "ml",
-   "nome": "Kit relógio feminino dourado + colar, pulseira e brincos",
-   "desc": "Relógio quartz com pulseira de aço dourada, acompanhado de colar, pulseira e brincos. Ótimo para presente.",
-   "cats": [
-    "bolsas",
-    "moda"
-   ],
-   "de": 79.9,
-   "por": 49.9,
-   "nota": 4.7,
-   "avaliacoes": 516,
-   "vendidos": "+1000",
-   "vendidos_n": 1000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_880664-MLA115851639029_082026-O.webp",
-   "link": "https://meli.la/1jkUDVm",
-   "add": "2026-12-09",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 14,
-   "loja": "ml",
-   "nome": "Umidificador e difusor de aromas Risemberg 2,5 L",
-   "desc": "Silencioso, com luz LED RGB, desligamento automático e tanque de 2,5 L.",
-   "cats": [
-    "casa"
-   ],
-   "de": 169.9,
-   "por": 119.99,
-   "nota": 4.7,
-   "avaliacoes": 1320,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_902631-MLA111404998705_052026-O.webp",
-   "link": "https://meli.la/1MySC6t",
-   "add": "2026-12-09",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 15,
-   "loja": "ml",
-   "nome": "Kit organizador de mala com 7 necessaires",
-   "desc": "7 bolsas impermeáveis para organizar roupas, sapatos, cosméticos e higiene na viagem.",
-   "cats": [
-    "organizacao",
-    "bolsas"
-   ],
-   "de": 59.9,
-   "por": 38.99,
-   "nota": 4.8,
-   "avaliacoes": 7575,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_708860-MLA99627215770_122025-O.webp",
-   "link": "https://meli.la/1byiAZa",
-   "add": "2026-12-09",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 16,
-   "loja": "ml",
-   "nome": "Pijama baby doll canelado short doll",
-   "desc": "Conjuntinho de algodão com tecido leve e modelagem confortável.",
-   "cats": [
-    "moda"
-   ],
-   "de": 64.99,
-   "por": 34.97,
-   "nota": 4.7,
-   "avaliacoes": 840,
-   "vendidos": "+1000",
-   "vendidos_n": 1000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_654960-MLB119253362848_112026-O.webp",
-   "link": "https://meli.la/1m5DVQb",
-   "add": "2026-12-09",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 17,
-   "loja": "ml",
-   "nome": "Kit 4 body splash árabe 200 ml",
-   "desc": "4 fragrâncias orientais sortidas de 200 ml cada, em embalagem para presente.",
-   "cats": [
-    "beleza",
-    "cuidados"
-   ],
-   "de": 125.99,
-   "por": 69.29,
-   "nota": 4.5,
-   "avaliacoes": 5964,
-   "vendidos": "+50 mil",
-   "vendidos_n": 50000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_800232-MLA118786204179_102026-O.webp",
-   "link": "https://meli.la/2Etycu3",
-   "add": "2026-12-09",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 18,
-   "loja": "ml",
-   "nome": "Rasteirinha com strass ajustável",
-   "desc": "Tiras de strass com ajuste no peito do pé. Forma grande: o anúncio indica pedir 1 número a menos.",
-   "cats": [
-    "calcados",
-    "moda"
-   ],
-   "de": 119.0,
-   "por": 65.45,
-   "nota": 4.8,
-   "avaliacoes": 1267,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_789291-MLB110680733980_052026-O.webp",
-   "link": "https://meli.la/2UJBzBg",
-   "add": "2026-12-09",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 19,
-   "loja": "ml",
-   "nome": "Gloss Lip Honey Fran by Franciny Ehlke",
-   "desc": "Gloss hidratante com brilho, sabor e aroma de mel. Cruelty free.",
-   "cats": [
-    "beleza"
-   ],
-   "de": 78.9,
-   "por": 18.99,
-   "nota": 4.9,
-   "avaliacoes": 13852,
-   "vendidos": "+50 mil",
-   "vendidos_n": 50000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_675825-MLB93549007452_102025-O.webp",
-   "link": "https://meli.la/1Wk84B4",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 20,
-   "loja": "ml",
-   "nome": "Gloss Kiko Milano hidratante 3D cor 26",
-   "desc": "Gloss hidratante com acabamento brilhante e efeito 3D nos lábios, cor 26 Sparkling Hibiscus.",
-   "cats": [
-    "beleza"
-   ],
-   "de": 149.9,
-   "por": 34.9,
-   "nota": 4.8,
-   "avaliacoes": 497,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_983068-MLU77710604069_072024-O.webp",
-   "link": "https://meli.la/27q1Ftr",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 21,
-   "loja": "ml",
-   "nome": "Kit presente Lily O Boticário (2 itens)",
-   "desc": "Creme hidratante 75 g e sabonete líquido 100 ml com manteiga de karité e vitamina E. Kit de Natal.",
-   "cats": [
-    "cuidados",
-    "beleza"
-   ],
-   "de": null,
-   "por": 78.9,
-   "nota": 4.9,
-   "avaliacoes": 508,
-   "vendidos": "+1000",
-   "vendidos_n": 1000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_746549-MLA121183893296_122026-O.webp",
-   "link": "https://meli.la/32WJNtC",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 22,
-   "loja": "ml",
-   "nome": "Copo térmico gigante 1,2 L inox rosa",
-   "desc": "Aço inox 304 com tampa e canudo de inox: mantém a bebida gelada por 1 dia e quente por 12 h.",
-   "cats": [
-    "casa"
-   ],
-   "de": 69.99,
-   "por": 48.99,
-   "nota": 4.9,
-   "avaliacoes": 1517,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_945122-MLB115755802291_082026-O.webp",
-   "link": "https://meli.la/1w2RpB9",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 23,
-   "loja": "ml",
-   "nome": "Fone de ouvido Bluetooth Soundcore P20i rosa (Anker)",
-   "desc": "Bluetooth 5.3, drivers de 10 mm com grave reforçado, até 30 h de bateria com o estojo, resistência IPX5 e app para personalizar o som.",
-   "cats": [
-    "tecnologia",
-    "presentes"
-   ],
-   "de": 299.0,
-   "por": 120.0,
-   "nota": 4.8,
-   "avaliacoes": 54421,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_931124-MLA96133477503_102025-O.webp",
-   "link": "https://meli.la/21vvXam",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa",
-   "relampago": "2026-12-10T23:59:00-03:00"
-  },
-  {
-   "n": 24,
-   "loja": "ml",
-   "nome": "Trio de brincos argolas finas cravejadas banho ouro 18k",
-   "desc": "Kit com 3 argolas finas cravejadas com banho de ouro 18k.",
-   "cats": [
-    "bolsas",
-    "moda",
-    "presentes"
-   ],
-   "de": 36.99,
-   "por": 29.59,
-   "nota": 4.7,
-   "avaliacoes": 3756,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_751173-MLB83020387198_032025-O.webp",
-   "link": "https://meli.la/2QXabvg",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 25,
-   "loja": "ml",
-   "nome": "Máscara Wella Invigo Nutri-Enrich 500 ml",
-   "desc": "Máscara profissional Wella para nutrição e hidratação dos fios, pote de 500 ml.",
-   "cats": [
-    "cuidados",
-    "beleza"
-   ],
-   "de": 264.9,
-   "por": 161.68,
-   "nota": 4.9,
-   "avaliacoes": 14932,
-   "vendidos": "+100 mil",
-   "vendidos_n": 100000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_652186-MLA99351096240_112025-O.webp",
-   "link": "https://meli.la/1dQWfHA",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 26,
-   "loja": "ml",
-   "nome": "Máscara S.O.S Ultra Cachos Salon Line 1 kg",
-   "desc": "Máscara de hidratação para cabelos cacheados, pote de 1 kg.",
-   "cats": [
-    "cuidados",
-    "beleza"
-   ],
-   "de": 28.9,
-   "por": 24.2,
-   "nota": 4.8,
-   "avaliacoes": 3744,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_929266-MLA120614182104_112026-O.webp",
-   "link": "https://meli.la/33xxzvE",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 27,
-   "loja": "ml",
-   "nome": "Vestido midi com babados elegante",
-   "desc": "Vestido midi com babados nas mangas, para festa ou dia a dia.",
-   "cats": [
-    "moda"
-   ],
-   "de": 139.88,
-   "por": 94.99,
-   "nota": 4.9,
-   "avaliacoes": 5762,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_919121-MLB83523915198_042025-O.webp",
-   "link": "https://meli.la/2sWBDmw",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 28,
-   "loja": "ml",
-   "nome": "Kit 3 sutiãs top regata microfibra sem costura",
-   "desc": "3 tops de microfibra sem costura, com bojo e sem aro.",
-   "cats": [
-    "intima",
-    "moda"
-   ],
-   "de": 49.99,
-   "por": 39.94,
-   "nota": 4.7,
-   "avaliacoes": 19872,
-   "vendidos": "+50 mil",
-   "vendidos_n": 50000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_748670-MLB87568093406_072025-O.webp",
-   "link": "https://meli.la/1Vqhbpb",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 29,
-   "loja": "ml",
-   "nome": "Perfume árabe Sabah Sedutor 100 ml",
-   "desc": "Perfume feminino árabe de 100 ml. No Pix ou saldo Mercado Pago sai por R$ 147,60.",
-   "cats": [
-    "beleza",
-    "presentes"
-   ],
-   "de": 230.0,
-   "por": 164.0,
-   "nota": 4.8,
-   "avaliacoes": 9380,
-   "vendidos": "+100 mil",
-   "vendidos_n": 100000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_753960-MLB78002610612_082024-O.webp",
-   "link": "https://meli.la/1jR1L17",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 30,
-   "loja": "ml",
-   "nome": "Perfume Idôle Lancôme Eau de Parfum 100 ml",
-   "desc": "Eau de parfum feminino chipre floral com rosas e jasmim, frasco de 100 ml.",
-   "cats": [
-    "beleza",
-    "presentes"
-   ],
-   "de": 1069.0,
-   "por": 619.0,
-   "nota": 4.9,
-   "avaliacoes": 14512,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_924475-MLA118139378854_102026-O.webp",
-   "link": "https://meli.la/22Mnz1W",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 31,
-   "loja": "ml",
-   "nome": "Tênis feminino casual plataforma",
-   "desc": "Tênis casual de cano baixo com sola plataforma.",
-   "cats": [
-    "calcados",
-    "moda"
-   ],
-   "de": 109.9,
-   "por": 69.7,
-   "nota": 4.8,
-   "avaliacoes": 4354,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_763593-MLB81887058609_012025-O.webp",
-   "link": "https://meli.la/1Ynfrg4",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 32,
-   "loja": "ml",
-   "nome": "Smartwatch Novante rosa com Alexa e chamadas",
-   "desc": "Tela AMOLED de 1,85\", Alexa, chamadas por Bluetooth, monitor cardíaco e SpO2, resistente à água IP68.",
-   "cats": [
-    "tecnologia",
-    "fitness",
-    "presentes"
-   ],
-   "de": 599.0,
-   "por": 202.82,
-   "nota": 4.8,
-   "avaliacoes": 1333,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_831284-MLA108176296704_032026-O.webp",
-   "link": "https://meli.la/2RSwDkY",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 33,
-   "loja": "ml",
-   "nome": "Kit 10 potes herméticos de vidro 370 ml Starhouse",
-   "desc": "10 potes de vidro com tampa de 4 travas, vão ao forno, micro-ondas e airfryer.",
-   "cats": [
-    "casa",
-    "organizacao"
-   ],
-   "de": 149.9,
-   "por": 65.9,
-   "nota": 4.9,
-   "avaliacoes": 36305,
-   "vendidos": "+100 mil",
-   "vendidos_n": 100000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_801828-MLA115739959462_092026-O.webp",
-   "link": "https://meli.la/2iVxUax",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 34,
-   "loja": "ml",
-   "nome": "Kit 4 presilhas piranha grandes de metal",
-   "desc": "4 piranhas grandes de metal para prender o cabelo.",
-   "cats": [
-    "bolsas",
-    "moda",
-    "beleza"
-   ],
-   "de": 36.9,
-   "por": 29.9,
-   "nota": 4.9,
-   "avaliacoes": 1364,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_692644-MLB107313124014_032026-O.webp",
-   "link": "https://meli.la/2XLnWLU",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 35,
-   "loja": "ml",
-   "nome": "Prancha de cabelo Britânia BPR04 Viih Tube rosa",
-   "desc": "Prancha alisadora Linha Viih Tube, até 230 °C, bivolt, cor rosa.",
-   "cats": [
-    "beleza",
-    "cuidados"
-   ],
-   "de": 220.0,
-   "por": 110.72,
-   "nota": 4.7,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_792912-MLA99972188759_112025-O.webp",
-   "link": "https://meli.la/2Q7gnqf",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 36,
-   "loja": "ml",
-   "nome": "Calça de praia pantalona de crochê/tricô",
-   "desc": "Calça pantalona de crochê/tricô para saída de praia no verão.",
-   "cats": [
-    "moda"
-   ],
-   "de": 49.9,
-   "por": 34.9,
-   "nota": 4.8,
-   "vendidos": "+1000",
-   "vendidos_n": 1000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_660056-MLB117091327189_092026-O.webp",
-   "link": "https://meli.la/1vJ3ejf",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 37,
-   "loja": "ml",
-   "nome": "Óculos de sol oval retrô blogueira y2k",
-   "desc": "Óculos de sol feminino oval estilo retrô/vintage, armação marrom leopardo.",
-   "cats": [
-    "moda",
-    "bolsas"
-   ],
-   "de": 49.9,
-   "por": 26.99,
-   "nota": 4.8,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_736082-MLB105575708394_012026-O.webp",
-   "link": "https://meli.la/2VzaSTZ",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 38,
-   "loja": "ml",
-   "nome": "Sandália salto bloco com traseiro fechado",
-   "desc": "Sandália feminina de salto com traseiro fechado, modelo elegante e confortável.",
-   "cats": [
-    "calcados",
-    "moda"
-   ],
-   "de": 129.99,
-   "por": 78.99,
-   "nota": 4.7,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_804165-MLB90733672604_082025-O.webp",
-   "link": "https://meli.la/2tbBawz",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 39,
-   "loja": "ml",
-   "nome": "Cama pet nuvem redonda 50x50 cm",
-   "desc": "Caminha redonda tipo ninho para gato ou cachorro pequeno, macia, 50x50 cm, cor bege.",
-   "cats": [
-    "casa",
-    "pets",
-    "presentes"
-   ],
-   "de": 59.9,
-   "por": 49.79,
-   "nota": 4.8,
-   "vendidos": "+5 mil",
-   "vendidos_n": 5000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_614860-MLA109764006388_042026-O.webp",
-   "link": "https://meli.la/1NBXtX2",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 40,
-   "loja": "ml",
-   "nome": "Paleta de sombras 28 cores nude Belle Angel",
-   "desc": "Paleta com 28 sombras em tons nude e quentes.",
-   "cats": [
-    "beleza"
-   ],
-   "por": 23.9,
-   "nota": 4.8,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_917601-MLU69693315230_052023-O.webp",
-   "link": "https://meli.la/2y71bLk",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa",
-   "de": null
-  },
-  {
-   "n": 41,
-   "loja": "ml",
-   "nome": "Calça legging flare zero transparência",
-   "desc": "Legging flare de tecido grosso, zero transparência, para academia e dia a dia.",
-   "cats": [
-    "fitness",
-    "moda"
-   ],
-   "de": 59.9,
-   "por": 35.9,
-   "nota": 4.7,
-   "vendidos": "+100 mil",
-   "vendidos_n": 100000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_658388-MLB90869609638_082025-O.webp",
-   "link": "https://meli.la/1kCPBSx",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  },
-  {
-   "n": 42,
-   "loja": "ml",
-   "nome": "Garrafa térmica 800 ml inox Azarte",
-   "desc": "Garrafa térmica de inox 800 ml com alça, para água e academia. Preço no Pix (R$ 34,90 em outros meios).",
-   "cats": [
-    "fitness",
-    "casa"
-   ],
-   "de": 59.9,
-   "por": 29.66,
-   "nota": 4.9,
-   "vendidos": "+10 mil",
-   "vendidos_n": 10000,
-   "img": "https://http2.mlstatic.com/D_NQ_NP_887566-MLB122493140677_112026-O.webp",
-   "link": "https://meli.la/29o1ZpP",
-   "add": "2026-12-10",
-   "insta": false,
-   "status": "ativa"
-  }
- ],
- "banners": [
-  {
-   "img": "banners/2026-12-10_ofertas-do-dia.jpg",
-   "alt": "Ofertas imperdíveis de hoje, descontos de até 76%",
-   "href": "#ofertas-do-dia"
-  },
-  {
-   "img": "banners/2026-12-10_presentes-ate-50.jpg",
-   "alt": "Presentes de Natal e amigo secreto até R$ 50",
-   "href": "#cat-ate50"
-  },
-  {
-   "img": "banners/2026-12-10_beleza.jpg",
-   "alt": "Autocuidado com desconto: beleza com até 76% OFF",
-   "href": "#cat-beleza"
-  },
-  {
-   "img": "banners/2026-12-10_casa.jpg",
-   "alt": "Casa linda e organizada, achadinhos com até 64% OFF",
-   "href": "#cat-casa"
-  },
-  {
-   "img": "banners/2026-12-10_queridinhos.jpg",
-   "alt": "Os queridinhos delas: mais vendidos",
-   "href": "#mais-vendidos"
-  }
- ]
+  "atualizado": "2026-12-10T17:50:00-03:00",
+  "cupons": [],
+  "produtos": [
+    {
+      "n": 1,
+      "loja": "ml",
+      "nome": "Conjunto fitness top + short",
+      "desc": "Top e short para treinar com conforto e usar no dia a dia.",
+      "cats": [
+        "fitness",
+        "moda"
+      ],
+      "de": 69.99,
+      "por": 32.9,
+      "nota": 4.1,
+      "avaliacoes": 341,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_784855-MLB119755999590_112026-O.webp",
+      "link": "https://meli.la/1gxHzJB",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "ativa"
+    },
+    {
+      "n": 2,
+      "loja": "ml",
+      "nome": "Conjunto academia top + short duplo cintura alta",
+      "desc": "Suplex e tactel com elastano: leve, confortável e com liberdade de movimento.",
+      "cats": [
+        "fitness",
+        "moda"
+      ],
+      "de": 130.9,
+      "por": 73.89,
+      "nota": 4.7,
+      "avaliacoes": 248,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_964226-MLB113050028355_062026-O.webp",
+      "link": "https://meli.la/2qgaci2",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "ativa"
+    },
+    {
+      "n": 3,
+      "loja": "ml",
+      "nome": "Conjunto canelado top + short zero transparência",
+      "desc": "Top com bojo removível e alças largas, short de cintura alta.",
+      "cats": [
+        "fitness",
+        "moda"
+      ],
+      "de": 74.9,
+      "por": 49.0,
+      "nota": 4.8,
+      "avaliacoes": 409,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_806883-MLB116905940022_092026-O.webp",
+      "link": "https://meli.la/1NeVBpK",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "ativa"
+    },
+    {
+      "n": 4,
+      "loja": "ml",
+      "nome": "Organizador de maquiagem acrílico giratório",
+      "desc": "Expositor giratório de acrílico que deixa a maquiagem organizada e sempre à mão.",
+      "cats": [
+        "organizacao",
+        "beleza",
+        "casa"
+      ],
+      "de": 135.77,
+      "por": 48.0,
+      "nota": 4.8,
+      "avaliacoes": 6693,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_751035-MLA94260708979_102025-O.webp",
+      "link": "https://meli.la/2SKrXwj",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "ativa"
+    },
+    {
+      "n": 5,
+      "loja": "ml",
+      "nome": "Kit 25 organizadores modulares de acrílico",
+      "desc": "25 cestos de acrílico cristal em tamanhos variados para organizar gavetas e armários.",
+      "cats": [
+        "organizacao",
+        "casa"
+      ],
+      "de": 157.55,
+      "por": 72.9,
+      "nota": 4.9,
+      "avaliacoes": 699,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_788000-MLA85357958204_062025-O.webp",
+      "link": "https://meli.la/1MzDZxQ",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "ativa"
+    },
+    {
+      "n": 6,
+      "loja": "ml",
+      "nome": "Kit bolsa transversal + bolsa de mão + carteira",
+      "desc": "Acabamento texturizado e metais dourados: clássico que combina com tudo.",
+      "cats": [
+        "bolsas",
+        "moda"
+      ],
+      "de": 99.98,
+      "por": 49.99,
+      "nota": 4.8,
+      "avaliacoes": 3308,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_637460-MLA99521930670_122025-O.webp",
+      "link": "https://meli.la/15D49mQ",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "ativa"
+    },
+    {
+      "n": 7,
+      "loja": "ml",
+      "nome": "Bolsa de praia grande com bolso térmico",
+      "desc": "Sacola de ombro para praia, piscina, viagem e dia a dia.",
+      "cats": [
+        "bolsas",
+        "moda"
+      ],
+      "de": 38.9,
+      "por": 31.19,
+      "nota": 4.8,
+      "avaliacoes": 2982,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_614307-MLB113184034864_072026-O.webp",
+      "link": "https://meli.la/18LwyE4",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "ativa"
+    },
+    {
+      "n": 8,
+      "loja": "ml",
+      "nome": "Mochila feminina florida com chaveiro pompom",
+      "desc": "Mochila delicada e prática para acompanhar a rotina.",
+      "cats": [
+        "bolsas",
+        "moda"
+      ],
+      "de": 56.96,
+      "por": 47.49,
+      "nota": 4.8,
+      "avaliacoes": 7906,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_912597-MLA100085631115_122025-O.webp",
+      "link": "https://meli.la/2BPFuWV",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "ativa"
+    },
+    {
+      "n": 9,
+      "loja": "ml",
+      "nome": "Kit gel de limpeza Darrow Actine 400 g + 40 g",
+      "desc": "Gel de limpeza facial para pele oleosa, para usar de manhã e à noite.",
+      "cats": [
+        "cuidados",
+        "beleza"
+      ],
+      "de": 96.99,
+      "por": 66.89,
+      "nota": 4.9,
+      "avaliacoes": 986,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_605602-MLB117380330334_102026-O.webp",
+      "link": "https://meli.la/23KPDVN",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "encerrada"
+    },
+    {
+      "n": 10,
+      "loja": "ml",
+      "nome": "Kit skincare Principia pele sensível + protetor FPS 60",
+      "desc": "Rotina de skincare para pele sensível com protetor solar FPS 60.",
+      "cats": [
+        "cuidados",
+        "beleza"
+      ],
+      "de": 137.0,
+      "por": 98.14,
+      "nota": 4.9,
+      "avaliacoes": 31242,
+      "vendidos": "+100 mil",
+      "vendidos_n": 100000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_761257-MLA108807654621_032026-O.webp",
+      "link": "https://meli.la/1T2Z5ZV",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "ativa"
+    },
+    {
+      "n": 11,
+      "loja": "ml",
+      "nome": "Escova secadora Cadence 4 em 1 Esc710",
+      "desc": "Seca, alisa, modela e dá volume, com íons de turmalina, cerdas duplas e 3 temperaturas. Bivolt.",
+      "cats": [
+        "cuidados",
+        "beleza"
+      ],
+      "de": 189.9,
+      "por": 80.5,
+      "nota": 4.8,
+      "avaliacoes": 9492,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_740506-MLA99588742918_122025-O.webp",
+      "link": "https://meli.la/2i1ETBL",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 12,
+      "loja": "ml",
+      "nome": "Kit 15 pincéis de maquiagem ouro rosa",
+      "desc": "Kit com 15 pincéis de maquiagem macios e multifuncionais, acabamento rose gold.",
+      "cats": [
+        "beleza"
+      ],
+      "de": 51.42,
+      "por": 35.99,
+      "nota": 4.8,
+      "avaliacoes": 1036,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_994682-MLB101731744273_122025-O.webp",
+      "link": "https://meli.la/2ZCHm6q",
+      "add": "2026-12-09",
+      "insta": true,
+      "status": "ativa"
+    },
+    {
+      "n": 13,
+      "loja": "ml",
+      "nome": "Kit relógio feminino dourado + colar, pulseira e brincos",
+      "desc": "Relógio quartz com pulseira de aço dourada, acompanhado de colar, pulseira e brincos. Ótimo para presente.",
+      "cats": [
+        "bolsas",
+        "moda"
+      ],
+      "de": 79.9,
+      "por": 49.9,
+      "nota": 4.7,
+      "avaliacoes": 516,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_880664-MLA115851639029_082026-O.webp",
+      "link": "https://meli.la/1jkUDVm",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 14,
+      "loja": "ml",
+      "nome": "Umidificador e difusor de aromas Risemberg 2,5 L",
+      "desc": "Silencioso, com luz LED RGB, desligamento automático e tanque de 2,5 L.",
+      "cats": [
+        "casa"
+      ],
+      "de": 169.9,
+      "por": 119.99,
+      "nota": 4.7,
+      "avaliacoes": 1320,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_902631-MLA111404998705_052026-O.webp",
+      "link": "https://meli.la/1MySC6t",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 15,
+      "loja": "ml",
+      "nome": "Kit organizador de mala com 7 necessaires",
+      "desc": "7 bolsas impermeáveis para organizar roupas, sapatos, cosméticos e higiene na viagem.",
+      "cats": [
+        "organizacao",
+        "bolsas"
+      ],
+      "de": 59.9,
+      "por": 38.99,
+      "nota": 4.8,
+      "avaliacoes": 7575,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_708860-MLA99627215770_122025-O.webp",
+      "link": "https://meli.la/1byiAZa",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 16,
+      "loja": "ml",
+      "nome": "Pijama baby doll canelado short doll",
+      "desc": "Conjuntinho de algodão com tecido leve e modelagem confortável.",
+      "cats": [
+        "moda"
+      ],
+      "de": 64.99,
+      "por": 34.97,
+      "nota": 4.7,
+      "avaliacoes": 840,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_654960-MLB119253362848_112026-O.webp",
+      "link": "https://meli.la/1m5DVQb",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 17,
+      "loja": "ml",
+      "nome": "Kit 4 body splash árabe 200 ml",
+      "desc": "4 fragrâncias orientais sortidas de 200 ml cada, em embalagem para presente.",
+      "cats": [
+        "beleza",
+        "cuidados"
+      ],
+      "de": 125.99,
+      "por": 69.29,
+      "nota": 4.5,
+      "avaliacoes": 5964,
+      "vendidos": "+50 mil",
+      "vendidos_n": 50000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_800232-MLA118786204179_102026-O.webp",
+      "link": "https://meli.la/2Etycu3",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 18,
+      "loja": "ml",
+      "nome": "Rasteirinha com strass ajustável",
+      "desc": "Tiras de strass com ajuste no peito do pé. Forma grande: o anúncio indica pedir 1 número a menos.",
+      "cats": [
+        "calcados",
+        "moda"
+      ],
+      "de": 119.0,
+      "por": 65.45,
+      "nota": 4.8,
+      "avaliacoes": 1267,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_789291-MLB110680733980_052026-O.webp",
+      "link": "https://meli.la/2UJBzBg",
+      "add": "2026-12-09",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 19,
+      "loja": "ml",
+      "nome": "Gloss Lip Honey Fran by Franciny Ehlke",
+      "desc": "Gloss hidratante com brilho, sabor e aroma de mel. Cruelty free.",
+      "cats": [
+        "beleza"
+      ],
+      "de": 78.9,
+      "por": 18.99,
+      "nota": 4.9,
+      "avaliacoes": 13852,
+      "vendidos": "+50 mil",
+      "vendidos_n": 50000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_675825-MLB93549007452_102025-O.webp",
+      "link": "https://meli.la/1Wk84B4",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 20,
+      "loja": "ml",
+      "nome": "Gloss Kiko Milano hidratante 3D cor 26",
+      "desc": "Gloss hidratante com acabamento brilhante e efeito 3D nos lábios, cor 26 Sparkling Hibiscus.",
+      "cats": [
+        "beleza"
+      ],
+      "de": 149.9,
+      "por": 34.9,
+      "nota": 4.8,
+      "avaliacoes": 497,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_983068-MLU77710604069_072024-O.webp",
+      "link": "https://meli.la/27q1Ftr",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 21,
+      "loja": "ml",
+      "nome": "Kit presente Lily O Boticário (2 itens)",
+      "desc": "Creme hidratante 75 g e sabonete líquido 100 ml com manteiga de karité e vitamina E. Kit de Natal.",
+      "cats": [
+        "cuidados",
+        "beleza"
+      ],
+      "de": null,
+      "por": 78.9,
+      "nota": 4.9,
+      "avaliacoes": 508,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_746549-MLA121183893296_122026-O.webp",
+      "link": "https://meli.la/32WJNtC",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 22,
+      "loja": "ml",
+      "nome": "Copo térmico gigante 1,2 L inox rosa",
+      "desc": "Aço inox 304 com tampa e canudo de inox: mantém a bebida gelada por 1 dia e quente por 12 h.",
+      "cats": [
+        "casa"
+      ],
+      "de": 69.99,
+      "por": 48.99,
+      "nota": 4.9,
+      "avaliacoes": 1517,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_945122-MLB115755802291_082026-O.webp",
+      "link": "https://meli.la/1w2RpB9",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 23,
+      "loja": "ml",
+      "nome": "Fone de ouvido Bluetooth Soundcore P20i rosa (Anker)",
+      "desc": "Bluetooth 5.3, drivers de 10 mm com grave reforçado, até 30 h de bateria com o estojo, resistência IPX5 e app para personalizar o som.",
+      "cats": [
+        "tecnologia",
+        "presentes"
+      ],
+      "de": 299.0,
+      "por": 120.0,
+      "nota": 4.8,
+      "avaliacoes": 54421,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_931124-MLA96133477503_102025-O.webp",
+      "link": "https://meli.la/21vvXam",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa",
+      "relampago": "2026-12-10T23:59:00-03:00"
+    },
+    {
+      "n": 24,
+      "loja": "ml",
+      "nome": "Trio de brincos argolas finas cravejadas banho ouro 18k",
+      "desc": "Kit com 3 argolas finas cravejadas com banho de ouro 18k.",
+      "cats": [
+        "bolsas",
+        "moda",
+        "presentes"
+      ],
+      "de": 36.99,
+      "por": 29.59,
+      "nota": 4.7,
+      "avaliacoes": 3756,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_751173-MLB83020387198_032025-O.webp",
+      "link": "https://meli.la/2QXabvg",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 25,
+      "loja": "ml",
+      "nome": "Máscara Wella Invigo Nutri-Enrich 500 ml",
+      "desc": "Máscara profissional Wella para nutrição e hidratação dos fios, pote de 500 ml.",
+      "cats": [
+        "cuidados",
+        "beleza"
+      ],
+      "de": 264.9,
+      "por": 161.68,
+      "nota": 4.9,
+      "avaliacoes": 14932,
+      "vendidos": "+100 mil",
+      "vendidos_n": 100000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_652186-MLA99351096240_112025-O.webp",
+      "link": "https://meli.la/1dQWfHA",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 26,
+      "loja": "ml",
+      "nome": "Máscara S.O.S Ultra Cachos Salon Line 1 kg",
+      "desc": "Máscara de hidratação para cabelos cacheados, pote de 1 kg.",
+      "cats": [
+        "cuidados",
+        "beleza"
+      ],
+      "de": 28.9,
+      "por": 24.2,
+      "nota": 4.8,
+      "avaliacoes": 3744,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_929266-MLA120614182104_112026-O.webp",
+      "link": "https://meli.la/33xxzvE",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 27,
+      "loja": "ml",
+      "nome": "Vestido midi com babados elegante",
+      "desc": "Vestido midi com babados nas mangas, para festa ou dia a dia.",
+      "cats": [
+        "moda"
+      ],
+      "de": 139.88,
+      "por": 94.99,
+      "nota": 4.9,
+      "avaliacoes": 5762,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_919121-MLB83523915198_042025-O.webp",
+      "link": "https://meli.la/2sWBDmw",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 28,
+      "loja": "ml",
+      "nome": "Kit 3 sutiãs top regata microfibra sem costura",
+      "desc": "3 tops de microfibra sem costura, com bojo e sem aro.",
+      "cats": [
+        "intima",
+        "moda"
+      ],
+      "de": 49.99,
+      "por": 39.94,
+      "nota": 4.7,
+      "avaliacoes": 19872,
+      "vendidos": "+50 mil",
+      "vendidos_n": 50000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_748670-MLB87568093406_072025-O.webp",
+      "link": "https://meli.la/1Vqhbpb",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 29,
+      "loja": "ml",
+      "nome": "Perfume árabe Sabah Sedutor 100 ml",
+      "desc": "Perfume feminino árabe de 100 ml. No Pix ou saldo Mercado Pago sai por R$ 147,60.",
+      "cats": [
+        "beleza",
+        "presentes"
+      ],
+      "de": 230.0,
+      "por": 164.0,
+      "nota": 4.8,
+      "avaliacoes": 9380,
+      "vendidos": "+100 mil",
+      "vendidos_n": 100000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_753960-MLB78002610612_082024-O.webp",
+      "link": "https://meli.la/1jR1L17",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 30,
+      "loja": "ml",
+      "nome": "Perfume Idôle Lancôme Eau de Parfum 100 ml",
+      "desc": "Eau de parfum feminino chipre floral com rosas e jasmim, frasco de 100 ml.",
+      "cats": [
+        "beleza",
+        "presentes"
+      ],
+      "de": 1069.0,
+      "por": 619.0,
+      "nota": 4.9,
+      "avaliacoes": 14512,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_924475-MLA118139378854_102026-O.webp",
+      "link": "https://meli.la/22Mnz1W",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 31,
+      "loja": "ml",
+      "nome": "Tênis feminino casual plataforma",
+      "desc": "Tênis casual de cano baixo com sola plataforma.",
+      "cats": [
+        "calcados",
+        "moda"
+      ],
+      "de": 109.9,
+      "por": 69.7,
+      "nota": 4.8,
+      "avaliacoes": 4354,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_763593-MLB81887058609_012025-O.webp",
+      "link": "https://meli.la/1Ynfrg4",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 32,
+      "loja": "ml",
+      "nome": "Smartwatch Novante rosa com Alexa e chamadas",
+      "desc": "Tela AMOLED de 1,85\", Alexa, chamadas por Bluetooth, monitor cardíaco e SpO2, resistente à água IP68.",
+      "cats": [
+        "tecnologia",
+        "fitness",
+        "presentes"
+      ],
+      "de": 599.0,
+      "por": 202.82,
+      "nota": 4.8,
+      "avaliacoes": 1333,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_831284-MLA108176296704_032026-O.webp",
+      "link": "https://meli.la/2RSwDkY",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 33,
+      "loja": "ml",
+      "nome": "Kit 10 potes herméticos de vidro 370 ml Starhouse",
+      "desc": "10 potes de vidro com tampa de 4 travas, vão ao forno, micro-ondas e airfryer.",
+      "cats": [
+        "casa",
+        "organizacao"
+      ],
+      "de": 149.9,
+      "por": 65.9,
+      "nota": 4.9,
+      "avaliacoes": 36305,
+      "vendidos": "+100 mil",
+      "vendidos_n": 100000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_801828-MLA115739959462_092026-O.webp",
+      "link": "https://meli.la/2iVxUax",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 34,
+      "loja": "ml",
+      "nome": "Kit 4 presilhas piranha grandes de metal",
+      "desc": "4 piranhas grandes de metal para prender o cabelo.",
+      "cats": [
+        "bolsas",
+        "moda",
+        "beleza"
+      ],
+      "de": 36.9,
+      "por": 29.9,
+      "nota": 4.9,
+      "avaliacoes": 1364,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_692644-MLB107313124014_032026-O.webp",
+      "link": "https://meli.la/2XLnWLU",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 35,
+      "loja": "ml",
+      "nome": "Prancha de cabelo Britânia BPR04 Viih Tube rosa",
+      "desc": "Prancha alisadora Linha Viih Tube, até 230 °C, bivolt, cor rosa.",
+      "cats": [
+        "beleza",
+        "cuidados"
+      ],
+      "de": 220.0,
+      "por": 110.72,
+      "nota": 4.7,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_792912-MLA99972188759_112025-O.webp",
+      "link": "https://meli.la/2Q7gnqf",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 36,
+      "loja": "ml",
+      "nome": "Calça de praia pantalona de crochê/tricô",
+      "desc": "Calça pantalona de crochê/tricô para saída de praia no verão.",
+      "cats": [
+        "moda"
+      ],
+      "de": 49.9,
+      "por": 34.9,
+      "nota": 4.8,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_660056-MLB117091327189_092026-O.webp",
+      "link": "https://meli.la/1vJ3ejf",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 37,
+      "loja": "ml",
+      "nome": "Óculos de sol oval retrô blogueira y2k",
+      "desc": "Óculos de sol feminino oval estilo retrô/vintage, armação marrom leopardo.",
+      "cats": [
+        "moda",
+        "bolsas"
+      ],
+      "de": 49.9,
+      "por": 26.99,
+      "nota": 4.8,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_736082-MLB105575708394_012026-O.webp",
+      "link": "https://meli.la/2VzaSTZ",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 38,
+      "loja": "ml",
+      "nome": "Sandália salto bloco com traseiro fechado",
+      "desc": "Sandália feminina de salto com traseiro fechado, modelo elegante e confortável.",
+      "cats": [
+        "calcados",
+        "moda"
+      ],
+      "de": 129.99,
+      "por": 78.99,
+      "nota": 4.7,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_804165-MLB90733672604_082025-O.webp",
+      "link": "https://meli.la/2tbBawz",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 39,
+      "loja": "ml",
+      "nome": "Cama pet nuvem redonda 50x50 cm",
+      "desc": "Caminha redonda tipo ninho para gato ou cachorro pequeno, macia, 50x50 cm, cor bege.",
+      "cats": [
+        "casa",
+        "pets",
+        "presentes"
+      ],
+      "de": 59.9,
+      "por": 49.79,
+      "nota": 4.8,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_614860-MLA109764006388_042026-O.webp",
+      "link": "https://meli.la/1NBXtX2",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 40,
+      "loja": "ml",
+      "nome": "Paleta de sombras 28 cores nude Belle Angel",
+      "desc": "Paleta com 28 sombras em tons nude e quentes.",
+      "cats": [
+        "beleza"
+      ],
+      "por": 23.9,
+      "nota": 4.8,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_917601-MLU69693315230_052023-O.webp",
+      "link": "https://meli.la/2y71bLk",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa",
+      "de": null
+    },
+    {
+      "n": 41,
+      "loja": "ml",
+      "nome": "Calça legging flare zero transparência",
+      "desc": "Legging flare de tecido grosso, zero transparência, para academia e dia a dia.",
+      "cats": [
+        "fitness",
+        "moda"
+      ],
+      "de": 59.9,
+      "por": 35.9,
+      "nota": 4.7,
+      "vendidos": "+100 mil",
+      "vendidos_n": 100000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_658388-MLB90869609638_082025-O.webp",
+      "link": "https://meli.la/1kCPBSx",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 42,
+      "loja": "ml",
+      "nome": "Garrafa térmica 800 ml inox Azarte",
+      "desc": "Garrafa térmica de inox 800 ml com alça, para água e academia. Preço no Pix (R$ 34,90 em outros meios).",
+      "cats": [
+        "fitness",
+        "casa"
+      ],
+      "de": 59.9,
+      "por": 29.66,
+      "nota": 4.9,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_887566-MLB122493140677_112026-O.webp",
+      "link": "https://meli.la/29o1ZpP",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 43,
+      "loja": "ml",
+      "nome": "Vestido longo casual alça grossa com fenda",
+      "desc": "Vestido longo de alça grossa com fenda lateral, para o dia a dia ou festa.",
+      "cats": [
+        "moda"
+      ],
+      "de": 78.99,
+      "por": 36.99,
+      "nota": 4.8,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_843124-MLB93304054552_092025-O.webp",
+      "link": "https://meli.la/1JyKyfY",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 44,
+      "loja": "ml",
+      "nome": "Perfume Carolina Herrera Good Girl EDP 30 ml",
+      "desc": "Perfume feminino Good Girl, Eau de Parfum, frasco de 30 ml.",
+      "cats": [
+        "beleza",
+        "presentes"
+      ],
+      "de": 526.9,
+      "por": 379.0,
+      "nota": 4.8,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_930373-MLA91156156056_092025-O.webp",
+      "link": "https://meli.la/1smnmpj",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 45,
+      "loja": "ml",
+      "nome": "Kit 4 sutiãs com bojo e alça reforçada",
+      "desc": "Kit com 4 sutiãs com bojo, alça reforçada, cores lisas.",
+      "cats": [
+        "intima",
+        "moda"
+      ],
+      "de": 69.99,
+      "por": 47.99,
+      "nota": 4.7,
+      "vendidos": "+100 mil",
+      "vendidos_n": 100000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_793191-MLB109574677861_032026-O.webp",
+      "link": "https://meli.la/1Yhew3f",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 46,
+      "loja": "ml",
+      "nome": "Top Puma feminino alta sustentação",
+      "desc": "Top fitness Puma original, alta sustentação, para academia. Preço do anúncio (pode variar por tamanho).",
+      "cats": [
+        "fitness",
+        "moda"
+      ],
+      "de": 149.0,
+      "por": 48.9,
+      "vendidos": "+250 mil",
+      "vendidos_n": 250000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_899152-MLB113410235826_072026-O.webp",
+      "link": "https://meli.la/2McSKk1",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 47,
+      "loja": "ml",
+      "nome": "Secador de cabelo Mondial Maxis Travel 1200W bivolt",
+      "desc": "Secador de viagem Mondial SC-10, 1200W, bivolt.",
+      "cats": [
+        "beleza",
+        "cuidados",
+        "tecnologia"
+      ],
+      "de": 159.0,
+      "por": 69.95,
+      "nota": 4.6,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_903847-MLA99545942410_122025-O.webp",
+      "link": "https://meli.la/243kog5",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 48,
+      "loja": "ml",
+      "nome": "Conjunto colar e brincos de pérola banhado a ouro",
+      "desc": "Colar e par de brincos com pérola, banhados a ouro, com caixinha para presente.",
+      "cats": [
+        "bolsas",
+        "moda",
+        "presentes"
+      ],
+      "de": 59.9,
+      "por": 34.9,
+      "nota": 4.9,
+      "vendidos": "+1.000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_852206-MLB119187116168_112026-O.webp",
+      "link": "https://meli.la/2YePzBG",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 49,
+      "loja": "ml",
+      "nome": "Air fryer Mondial 4 L 1500W AFN-40-BFT",
+      "desc": "Fritadeira sem óleo Mondial de 4 litros, 1500W. Preço no Pix (R$ 249,00 em outros meios).",
+      "cats": [
+        "casa",
+        "presentes"
+      ],
+      "de": 716.9,
+      "por": 224.1,
+      "nota": 4.9,
+      "vendidos": "+250 mil",
+      "vendidos_n": 250000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_775407-MLA99776749612_122025-O.webp",
+      "link": "https://meli.la/2aEPgy8",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 50,
+      "loja": "ml",
+      "nome": "Protetor solar facial Neostrata Minesol Oil Control FPS 70",
+      "desc": "Protetor solar facial sem cor FPS 70, oil control, 40 g.",
+      "cats": [
+        "beleza",
+        "cuidados"
+      ],
+      "de": 122.99,
+      "por": 63.99,
+      "nota": 4.9,
+      "vendidos": "+100 mil",
+      "vendidos_n": 100000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_782033-MLA110167399640_042026-O.webp",
+      "link": "https://meli.la/2w8kuhJ",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 51,
+      "loja": "ml",
+      "nome": "Bolsa sacola grande + carteira (kit 2 peças)",
+      "desc": "Kit com bolsa sacola grande e carteira, cor preta.",
+      "cats": [
+        "bolsas",
+        "moda"
+      ],
+      "de": 69.9,
+      "por": 41.88,
+      "nota": 4.7,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_639628-MLA108431567673_032026-O.webp",
+      "link": "https://meli.la/31svUF8",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 52,
+      "loja": "ml",
+      "nome": "Batom Natura Una vermelho 02 FPS 25",
+      "desc": "Batom vermelho Natura Una, acabamento brilhante, longa duração, FPS 25, 3,8 g.",
+      "cats": [
+        "beleza"
+      ],
+      "de": 49.9,
+      "por": 24.95,
+      "nota": 4.8,
+      "vendidos": "+1.000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_931489-MLA80290287156_112024-O.webp",
+      "link": "https://meli.la/1axQcDm",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 53,
+      "loja": "ml",
+      "nome": "Ring light 10\" com tripé de 2,10 m",
+      "desc": "Ring light de 10 polegadas com tripé de 2,10 m, suporte de celular e 3 cores de luz.",
+      "cats": [
+        "tecnologia",
+        "beleza"
+      ],
+      "de": 78.99,
+      "por": 52.99,
+      "nota": 4.7,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_759013-MLA97995490325_112025-O.webp",
+      "link": "https://meli.la/1YJUna3",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    }
+  ],
+  "banners": [
+    {
+      "img": "banners/2026-12-10_ofertas-do-dia.jpg",
+      "alt": "Ofertas imperdíveis de hoje, descontos de até 76%",
+      "href": "#ofertas-do-dia"
+    },
+    {
+      "img": "banners/2026-12-10_presentes-ate-50.jpg",
+      "alt": "Presentes de Natal e amigo secreto até R$ 50",
+      "href": "#cat-ate50"
+    },
+    {
+      "img": "banners/2026-12-10_beleza.jpg",
+      "alt": "Autocuidado com desconto: beleza com até 76% OFF",
+      "href": "#cat-beleza"
+    },
+    {
+      "img": "banners/2026-12-10_casa.jpg",
+      "alt": "Casa linda e organizada, achadinhos com até 64% OFF",
+      "href": "#cat-casa"
+    },
+    {
+      "img": "banners/2026-12-10_queridinhos.jpg",
+      "alt": "Os queridinhos delas: mais vendidos",
+      "href": "#mais-vendidos"
+    }
+  ]
 }
