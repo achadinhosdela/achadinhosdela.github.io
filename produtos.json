@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10T17:50:00-03:00",
+  "atualizado": "2026-12-10T18:21:00-03:00",
   "cupons": [],
   "produtos": [
     {
@@ -223,7 +223,7 @@
         "beleza"
       ],
       "de": 189.9,
-      "por": 80.5,
+      "por": 71.81,
       "nota": 4.8,
       "avaliacoes": 9492,
       "vendidos": "+10 mil",
@@ -304,8 +304,8 @@
         "organizacao",
         "bolsas"
       ],
-      "de": 59.9,
-      "por": 38.99,
+      "de": null,
+      "por": 36.41,
       "nota": 4.8,
       "avaliacoes": 7575,
       "vendidos": "+10 mil",
@@ -428,7 +428,7 @@
         "beleza"
       ],
       "de": null,
-      "por": 78.9,
+      "por": 74.9,
       "nota": 4.9,
       "avaliacoes": 508,
       "vendidos": "+1000",
@@ -493,7 +493,7 @@
       ],
       "de": 36.99,
       "por": 29.59,
-      "nota": 4.7,
+      "nota": 5.0,
       "avaliacoes": 3756,
       "vendidos": "+10 mil",
       "vendidos_n": 10000,
@@ -616,8 +616,8 @@
         "beleza",
         "presentes"
       ],
-      "de": 1069.0,
-      "por": 619.0,
+      "de": 1099.0,
+      "por": 646.09,
       "nota": 4.9,
       "avaliacoes": 14512,
       "vendidos": "+10 mil",
@@ -723,8 +723,8 @@
         "beleza",
         "cuidados"
       ],
-      "de": 220.0,
-      "por": 110.72,
+      "de": 159.9,
+      "por": 113.0,
       "nota": 4.7,
       "vendidos": "+10 mil",
       "vendidos_n": 10000,
@@ -822,7 +822,7 @@
       "cats": [
         "beleza"
       ],
-      "por": 23.9,
+      "por": 24.99,
       "nota": 4.8,
       "vendidos": "+10 mil",
       "vendidos_n": 10000,
@@ -863,7 +863,7 @@
         "casa"
       ],
       "de": 59.9,
-      "por": 29.66,
+      "por": 34.9,
       "nota": 4.9,
       "vendidos": "+10 mil",
       "vendidos_n": 10000,
@@ -961,8 +961,8 @@
         "cuidados",
         "tecnologia"
       ],
-      "de": 159.0,
-      "por": 69.95,
+      "de": 74.99,
+      "por": 71.24,
       "nota": 4.6,
       "vendidos": "+10 mil",
       "vendidos_n": 10000,
@@ -1088,6 +1088,91 @@
       "vendidos_n": 10000,
       "img": "https://http2.mlstatic.com/D_NQ_NP_759013-MLA97995490325_112025-O.webp",
       "link": "https://meli.la/1YJUna3",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 54,
+      "loja": "ml",
+      "nome": "Kit robe e camisola longos de amamentação em microfibra",
+      "desc": "Robe e camisola longos em microfibra light com renda; robe com fechamento transpassado por fita.",
+      "cats": [
+        "intima",
+        "moda",
+        "presentes"
+      ],
+      "de": 154.9,
+      "por": 118.79,
+      "nota": 5.0,
+      "avaliacoes": 212,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_832709-MLB88170062041_072025-O.webp",
+      "link": "https://meli.la/1PCkVNA",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 55,
+      "loja": "ml",
+      "nome": "Power bank magnético Basike 10.000 mAh rosa",
+      "desc": "Carregador portátil magnético de 10.000 mAh com cabos embutidos, para iPhone e Samsung.",
+      "cats": [
+        "tecnologia",
+        "presentes"
+      ],
+      "de": 266.0,
+      "por": 154.28,
+      "nota": 4.8,
+      "avaliacoes": 22283,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_744257-MLA99548307438_122025-O.webp",
+      "link": "https://meli.la/2XmR5j3",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 56,
+      "loja": "ml",
+      "nome": "Fonte bebedouro para gatos e cães Maxs 1,5 L USB",
+      "desc": "Fonte de água automática de 1,5 L com alimentação USB, para gatos e cães.",
+      "cats": [
+        "casa",
+        "pets",
+        "presentes"
+      ],
+      "de": 99.0,
+      "por": 47.52,
+      "nota": 4.6,
+      "avaliacoes": 3038,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_978802-MLB117061702135_092026-O.webp",
+      "link": "https://meli.la/2KGSpUd",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 57,
+      "loja": "ml",
+      "nome": "Kit 12 esponjas de maquiagem gota chanfrada Rocow",
+      "desc": "12 esponjas de maquiagem (gota, chanfrada e cabaça), cada uma com caixinha individual.",
+      "cats": [
+        "beleza"
+      ],
+      "de": 34.99,
+      "por": 23.99,
+      "nota": 4.9,
+      "avaliacoes": 252,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_788237-MLB115443587242_082026-O.webp",
+      "link": "https://meli.la/1uYsDcU",
       "add": "2026-12-10",
       "insta": false,
       "status": "ativa"
