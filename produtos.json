@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T11:17:00-03:00",
+ "atualizado": "2026-12-10T15:27:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -147,7 +147,7 @@
    "img": "https://http2.mlstatic.com/D_NQ_NP_614307-MLB113184034864_072026-O.webp",
    "link": "https://meli.la/18LwyE4",
    "add": "2026-12-09",
-   "insta": false,
+   "insta": true,
    "status": "ativa"
   },
   {
@@ -210,7 +210,7 @@
    "img": "https://http2.mlstatic.com/D_NQ_NP_761257-MLA108807654621_032026-O.webp",
    "link": "https://meli.la/1T2Z5ZV",
    "add": "2026-12-09",
-   "insta": false,
+   "insta": true,
    "status": "ativa"
   },
   {
@@ -251,7 +251,7 @@
    "img": "https://http2.mlstatic.com/D_NQ_NP_994682-MLB101731744273_122025-O.webp",
    "link": "https://meli.la/2ZCHm6q",
    "add": "2026-12-09",
-   "insta": false,
+   "insta": true,
    "status": "ativa"
   },
   {
@@ -427,8 +427,8 @@
     "cuidados",
     "beleza"
    ],
-   "de": 119.99,
-   "por": 78.2,
+   "de": null,
+   "por": 78.9,
    "nota": 4.9,
    "avaliacoes": 508,
    "vendidos": "+1000",
@@ -455,6 +455,261 @@
    "vendidos_n": 5000,
    "img": "https://http2.mlstatic.com/D_NQ_NP_945122-MLB115755802291_082026-O.webp",
    "link": "https://meli.la/1w2RpB9",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 23,
+   "loja": "ml",
+   "nome": "Fone de ouvido Bluetooth Soundcore P20i rosa (Anker)",
+   "desc": "Bluetooth 5.3, drivers de 10 mm com grave reforçado, até 30 h de bateria com o estojo, resistência IPX5 e app para personalizar o som.",
+   "cats": [
+    "tecnologia",
+    "presentes"
+   ],
+   "de": 299.0,
+   "por": 120.0,
+   "nota": 4.8,
+   "avaliacoes": 54421,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_931124-MLA96133477503_102025-O.webp",
+   "link": "https://meli.la/21vvXam",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa",
+   "relampago": "2026-12-10T23:59:00-03:00"
+  },
+  {
+   "n": 24,
+   "loja": "ml",
+   "nome": "Trio de brincos argolas finas cravejadas banho ouro 18k",
+   "desc": "Kit com 3 argolas finas cravejadas com banho de ouro 18k.",
+   "cats": [
+    "bolsas",
+    "moda",
+    "presentes"
+   ],
+   "de": 36.99,
+   "por": 29.59,
+   "nota": 4.7,
+   "avaliacoes": 3756,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_751173-MLB83020387198_032025-O.webp",
+   "link": "https://meli.la/2QXabvg",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 25,
+   "loja": "ml",
+   "nome": "Máscara Wella Invigo Nutri-Enrich 500 ml",
+   "desc": "Máscara profissional Wella para nutrição e hidratação dos fios, pote de 500 ml.",
+   "cats": [
+    "cuidados",
+    "beleza"
+   ],
+   "de": 264.9,
+   "por": 161.68,
+   "nota": 4.9,
+   "avaliacoes": 14932,
+   "vendidos": "+100 mil",
+   "vendidos_n": 100000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_652186-MLA99351096240_112025-O.webp",
+   "link": "https://meli.la/1dQWfHA",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 26,
+   "loja": "ml",
+   "nome": "Máscara S.O.S Ultra Cachos Salon Line 1 kg",
+   "desc": "Máscara de hidratação para cabelos cacheados, pote de 1 kg.",
+   "cats": [
+    "cuidados",
+    "beleza"
+   ],
+   "de": 28.9,
+   "por": 24.2,
+   "nota": 4.8,
+   "avaliacoes": 3744,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_929266-MLA120614182104_112026-O.webp",
+   "link": "https://meli.la/33xxzvE",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 27,
+   "loja": "ml",
+   "nome": "Vestido midi com babados elegante",
+   "desc": "Vestido midi com babados nas mangas, para festa ou dia a dia.",
+   "cats": [
+    "moda"
+   ],
+   "de": 139.88,
+   "por": 94.99,
+   "nota": 4.9,
+   "avaliacoes": 5762,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_919121-MLB83523915198_042025-O.webp",
+   "link": "https://meli.la/2sWBDmw",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 28,
+   "loja": "ml",
+   "nome": "Kit 3 sutiãs top regata microfibra sem costura",
+   "desc": "3 tops de microfibra sem costura, com bojo e sem aro.",
+   "cats": [
+    "intima",
+    "moda"
+   ],
+   "de": 49.99,
+   "por": 39.94,
+   "nota": 4.7,
+   "avaliacoes": 19872,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_748670-MLB87568093406_072025-O.webp",
+   "link": "https://meli.la/1Vqhbpb",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 29,
+   "loja": "ml",
+   "nome": "Perfume árabe Sabah Sedutor 100 ml",
+   "desc": "Perfume feminino árabe de 100 ml. No Pix ou saldo Mercado Pago sai por R$ 147,60.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 230.0,
+   "por": 164.0,
+   "nota": 4.8,
+   "avaliacoes": 9380,
+   "vendidos": "+100 mil",
+   "vendidos_n": 100000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_753960-MLB78002610612_082024-O.webp",
+   "link": "https://meli.la/1jR1L17",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 30,
+   "loja": "ml",
+   "nome": "Perfume Idôle Lancôme Eau de Parfum 100 ml",
+   "desc": "Eau de parfum feminino chipre floral com rosas e jasmim, frasco de 100 ml.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 1069.0,
+   "por": 619.0,
+   "nota": 4.9,
+   "avaliacoes": 14512,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_924475-MLA118139378854_102026-O.webp",
+   "link": "https://meli.la/22Mnz1W",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 31,
+   "loja": "ml",
+   "nome": "Tênis feminino casual plataforma",
+   "desc": "Tênis casual de cano baixo com sola plataforma.",
+   "cats": [
+    "calcados",
+    "moda"
+   ],
+   "de": 109.9,
+   "por": 69.7,
+   "nota": 4.8,
+   "avaliacoes": 4354,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_763593-MLB81887058609_012025-O.webp",
+   "link": "https://meli.la/1Ynfrg4",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 32,
+   "loja": "ml",
+   "nome": "Smartwatch Novante rosa com Alexa e chamadas",
+   "desc": "Tela AMOLED de 1,85\", Alexa, chamadas por Bluetooth, monitor cardíaco e SpO2, resistente à água IP68.",
+   "cats": [
+    "tecnologia",
+    "fitness",
+    "presentes"
+   ],
+   "de": 599.0,
+   "por": 202.82,
+   "nota": 4.8,
+   "avaliacoes": 1333,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_831284-MLA108176296704_032026-O.webp",
+   "link": "https://meli.la/2RSwDkY",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 33,
+   "loja": "ml",
+   "nome": "Kit 10 potes herméticos de vidro 370 ml Starhouse",
+   "desc": "10 potes de vidro com tampa de 4 travas, vão ao forno, micro-ondas e airfryer.",
+   "cats": [
+    "casa",
+    "organizacao"
+   ],
+   "de": 149.9,
+   "por": 65.9,
+   "nota": 4.9,
+   "avaliacoes": 36305,
+   "vendidos": "+100 mil",
+   "vendidos_n": 100000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_801828-MLA115739959462_092026-O.webp",
+   "link": "https://meli.la/2iVxUax",
+   "add": "2026-12-10",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 34,
+   "loja": "ml",
+   "nome": "Kit 4 presilhas piranha grandes de metal",
+   "desc": "4 piranhas grandes de metal para prender o cabelo.",
+   "cats": [
+    "bolsas",
+    "moda",
+    "beleza"
+   ],
+   "de": 36.9,
+   "por": 29.9,
+   "nota": 4.9,
+   "avaliacoes": 1364,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_692644-MLB107313124014_032026-O.webp",
+   "link": "https://meli.la/2XLnWLU",
    "add": "2026-12-10",
    "insta": false,
    "status": "ativa"
