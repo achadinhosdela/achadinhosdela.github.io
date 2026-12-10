@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T18:25:00-03:00",
+  "atualizado": "2026-12-10T07:30:00-03:00",
   "cupons": [],
   "produtos": [
     {
@@ -54,7 +54,7 @@
         "moda"
       ],
       "de": 74.9,
-      "por": 49,
+      "por": 49.0,
       "nota": 4.8,
       "avaliacoes": 409,
       "vendidos": "+1000",
@@ -76,7 +76,7 @@
         "casa"
       ],
       "de": 135.77,
-      "por": 48,
+      "por": 48.0,
       "nota": 4.8,
       "avaliacoes": 6693,
       "vendidos": "+10 mil",
@@ -190,7 +190,7 @@
       "link": "https://meli.la/23KPDVN",
       "add": "2026-12-09",
       "insta": true,
-      "status": "ativa"
+      "status": "encerrada"
     },
     {
       "n": 10,
@@ -201,7 +201,7 @@
         "cuidados",
         "beleza"
       ],
-      "de": 137,
+      "de": 137.0,
       "por": 98.14,
       "nota": 4.9,
       "avaliacoes": 31242,
@@ -223,7 +223,7 @@
         "beleza"
       ],
       "de": 189.9,
-      "por": 80.5,
+      "por": 71.81,
       "nota": 4.8,
       "avaliacoes": 9492,
       "vendidos": "+10 mil",
@@ -366,7 +366,7 @@
         "calcados",
         "moda"
       ],
-      "de": 119,
+      "de": 119.0,
       "por": 65.45,
       "nota": 4.8,
       "avaliacoes": 1267,
@@ -377,32 +377,113 @@
       "add": "2026-12-09",
       "insta": false,
       "status": "ativa"
+    },
+    {
+      "n": 19,
+      "loja": "ml",
+      "nome": "Gloss Lip Honey Fran by Franciny Ehlke",
+      "desc": "Gloss hidratante com brilho, sabor e aroma de mel. Cruelty free.",
+      "cats": [
+        "beleza"
+      ],
+      "de": 78.9,
+      "por": 18.99,
+      "nota": 4.9,
+      "avaliacoes": 13852,
+      "vendidos": "+50 mil",
+      "vendidos_n": 50000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_675825-MLB93549007452_102025-O.webp",
+      "link": "https://meli.la/1Wk84B4",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 20,
+      "loja": "ml",
+      "nome": "Gloss Kiko Milano hidratante 3D cor 26",
+      "desc": "Gloss hidratante com acabamento brilhante e efeito 3D nos lábios, cor 26 Sparkling Hibiscus.",
+      "cats": [
+        "beleza"
+      ],
+      "de": 149.9,
+      "por": 34.9,
+      "nota": 4.8,
+      "avaliacoes": 497,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_983068-MLU77710604069_072024-O.webp",
+      "link": "https://meli.la/27q1Ftr",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 21,
+      "loja": "ml",
+      "nome": "Kit presente Lily O Boticário (2 itens)",
+      "desc": "Creme hidratante 75 g e sabonete líquido 100 ml com manteiga de karité e vitamina E. Kit de Natal.",
+      "cats": [
+        "cuidados",
+        "beleza"
+      ],
+      "de": 119.99,
+      "por": 78.2,
+      "nota": 4.9,
+      "avaliacoes": 508,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_746549-MLA121183893296_122026-O.webp",
+      "link": "https://meli.la/32WJNtC",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 22,
+      "loja": "ml",
+      "nome": "Copo térmico gigante 1,2 L inox rosa",
+      "desc": "Aço inox 304 com tampa e canudo de inox: mantém a bebida gelada por 1 dia e quente por 12 h.",
+      "cats": [
+        "casa"
+      ],
+      "de": 69.99,
+      "por": 48.99,
+      "nota": 4.9,
+      "avaliacoes": 1517,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_945122-MLB115755802291_082026-O.webp",
+      "link": "https://meli.la/1w2RpB9",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
     }
   ],
   "banners": [
     {
-      "img": "banners/2026-12-09_ofertas-do-dia.jpg",
-      "alt": "Ofertas imperdíveis do dia, descontos de até 64%",
+      "img": "banners/2026-12-10_ofertas-do-dia.jpg",
+      "alt": "Ofertas imperdíveis de hoje, descontos de até 76%",
       "href": "#ofertas-do-dia"
     },
     {
-      "img": "banners/2026-12-09_ate-50.jpg",
-      "alt": "Achadinhos até R$ 50",
+      "img": "banners/2026-12-10_presentes-ate-50.jpg",
+      "alt": "Presentes de Natal e amigo secreto até R$ 50",
       "href": "#cat-ate50"
     },
     {
-      "img": "banners/2026-12-09_casa.jpg",
-      "alt": "Achadinhos para sua casa e organização",
-      "href": "#cat-organizacao"
+      "img": "banners/2026-12-10_beleza.jpg",
+      "alt": "Autocuidado com desconto: beleza com até 76% OFF",
+      "href": "#cat-beleza"
     },
     {
-      "img": "banners/2026-12-09_moda-fitness.jpg",
-      "alt": "Moda e fitness com desconto",
-      "href": "#cat-fitness"
+      "img": "banners/2026-12-10_casa.jpg",
+      "alt": "Casa linda e organizada, achadinhos com até 64% OFF",
+      "href": "#cat-casa"
     },
     {
-      "img": "banners/2026-12-09_queridinhos.jpg",
-      "alt": "Os queridinhos: mais vendidos",
+      "img": "banners/2026-12-10_queridinhos.jpg",
+      "alt": "Os queridinhos delas: mais vendidos",
       "href": "#mais-vendidos"
     }
   ]
