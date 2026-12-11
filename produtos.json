@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T15:55:00-03:00",
+ "atualizado": "2026-12-11T17:40:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -512,8 +512,8 @@
     "cuidados",
     "beleza"
    ],
-   "de": 264.9,
-   "por": 161.68,
+   "de": 258.85,
+   "por": 165.66,
    "nota": 4.9,
    "avaliacoes": 14932,
    "vendidos": "+100 mil",
@@ -1640,7 +1640,7 @@
    "cats": [
     "beleza"
    ],
-   "por": 29.9,
+   "por": 27.89,
    "nota": 4.8,
    "vendidos": "+10 mil",
    "vendidos_n": 10000,
@@ -1758,8 +1758,8 @@
     "cuidados",
     "beleza"
    ],
-   "de": 199,
-   "por": 99,
+   "de": null,
+   "por": 97.79,
    "nota": 4.9,
    "vendidos": "+10 mil",
    "vendidos_n": 10000,
@@ -1824,6 +1824,164 @@
    "vendidos_n": 100,
    "img": "https://http2.mlstatic.com/D_NQ_NP_756091-MLA119271917778_112026-O.webp",
    "link": "https://meli.la/22j2CFd",
+   "add": "2026-12-11",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 91,
+   "loja": "ml",
+   "nome": "Smartwatch S11 Max com 2 pulseiras, GPS e NFC",
+   "desc": "Smartwatch S11 MAX Ultra Slim, tela de 46 mm, GPS, NFC, notificações e chamadas por Bluetooth, monitor de saúde, 2 pulseiras, cor prata.",
+   "cats": [
+    "tecnologia",
+    "presentes"
+   ],
+   "de": 157.8,
+   "por": 78.9,
+   "nota": 4.7,
+   "vendidos": "+1.000",
+   "vendidos_n": 1000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_685096-MLA119647913390_112026-O.webp",
+   "link": "https://meli.la/2fa8Pyw",
+   "add": "2026-12-11",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 92,
+   "loja": "ml",
+   "nome": "Kit máscaras Braé Stages Nutrição + Hidratação",
+   "desc": "Kit com 2 máscaras de tratamento Braé Stages: Nutrição e Hidratação.",
+   "cats": [
+    "beleza",
+    "cuidados",
+    "presentes"
+   ],
+   "de": 181.64,
+   "por": 78.99,
+   "nota": 4.9,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_650936-MLA96573783314_112025-O.webp",
+   "link": "https://meli.la/2tVC2pP",
+   "add": "2026-12-11",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 93,
+   "loja": "ml",
+   "nome": "Trio de argolas retangulares banhadas a ouro 18k",
+   "desc": "Trio de brincos argola retangular banhados a ouro 18k, antialérgicos, para 3 furos, dourado.",
+   "cats": [
+    "moda",
+    "presentes"
+   ],
+   "de": 49.9,
+   "por": 27.44,
+   "nota": 4.4,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_747011-MLB113721582858_072026-O.webp",
+   "link": "https://meli.la/2dAFQVQ",
+   "add": "2026-12-11",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 94,
+   "loja": "ml",
+   "nome": "Vestido longo de manguinhas azul bebê",
+   "desc": "Vestido longo feminino de manguinhas, multiuso, azul bebê, tamanho único (veste 38 a 46).",
+   "cats": [
+    "moda"
+   ],
+   "de": 95.9,
+   "por": 56.0,
+   "nota": 4.8,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_786537-MLB114762276127_072026-O.webp",
+   "link": "https://meli.la/2pnuHL7",
+   "add": "2026-12-11",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 95,
+   "loja": "ml",
+   "nome": "Loção hidratante corporal CeraVe 473 ml",
+   "desc": "Loção hidratante corporal CeraVe com 3 ceramidas, hidratação 120 h, frasco de 473 ml.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 143.9,
+   "por": 92.99,
+   "nota": 4.9,
+   "vendidos": "+500 mil",
+   "vendidos_n": 500000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_930930-MLA118355221530_102026-O.webp",
+   "link": "https://meli.la/2nNsuuc",
+   "add": "2026-12-11",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 96,
+   "loja": "ml",
+   "nome": "Kit 6 organizadores de geladeira herméticos",
+   "desc": "Conjunto com 6 organizadores de geladeira transparentes, herméticos, com escorredor, para frutas, verduras e alimentos.",
+   "cats": [
+    "casa",
+    "organizacao"
+   ],
+   "de": 98.67,
+   "por": 67.39,
+   "nota": 4.8,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_662110-MLA114543744263_072026-O.webp",
+   "link": "https://meli.la/19d1rVA",
+   "add": "2026-12-11",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 97,
+   "loja": "ml",
+   "nome": "Short jeans cintura alta com lycra e barra desfiada",
+   "desc": "Short jeans feminino de cintura alta, com lycra e barra desfiada.",
+   "cats": [
+    "moda"
+   ],
+   "de": 89.9,
+   "por": 44.95,
+   "nota": 4.6,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_791029-MLB117752345343_092026-O.webp",
+   "link": "https://meli.la/1RMNcVX",
+   "add": "2026-12-11",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 98,
+   "loja": "ml",
+   "nome": "Kit 3 regatas cropped caneladas",
+   "desc": "Kit com 3 regatas cropped femininas básicas, tecido canelado.",
+   "cats": [
+    "moda"
+   ],
+   "de": 78.99,
+   "por": 39.49,
+   "nota": 4.4,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_805471-MLB122505375455_112026-O.webp",
+   "link": "https://meli.la/1QGYZXh",
    "add": "2026-12-11",
    "insta": false,
    "status": "ativa"
