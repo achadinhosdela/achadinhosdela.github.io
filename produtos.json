@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10T19:55:00-03:00",
+  "atualizado": "2026-12-11T00:35:00-03:00",
   "cupons": [],
   "produtos": [
     {
@@ -1450,6 +1450,242 @@
       "img": "https://http2.mlstatic.com/D_NQ_NP_746737-MLB117367882172_102026-O.webp",
       "link": "https://meli.la/1XkqBJM",
       "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 72,
+      "loja": "ml",
+      "nome": "Kit 10 calcinhas femininas de algodão tanga lisa",
+      "desc": "Kit com 10 calcinhas femininas de algodão, modelo tanga lisa com acabamento em viés.",
+      "cats": [
+        "intima",
+        "moda"
+      ],
+      "de": 69.9,
+      "por": 42.63,
+      "nota": 4.4,
+      "vendidos": "+50 mil",
+      "vendidos_n": 50000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_938317-MLB110763280403_042026-O.webp",
+      "link": "https://meli.la/2T8c296",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 73,
+      "loja": "ml",
+      "nome": "Fone de ouvido Philco Extreme Bluetooth ANC 50h PFO09G",
+      "desc": "Fone Bluetooth 5.4 com cancelamento de ruído (ANC) e até 50 h de bateria.",
+      "cats": [
+        "tecnologia",
+        "presentes"
+      ],
+      "de": 200,
+      "por": 145,
+      "nota": 4.9,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_738503-MLA110462951098_052026-O.webp",
+      "link": "https://meli.la/23gzSkE",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 74,
+      "loja": "ml",
+      "nome": "Biquíni hot pants cintura alta fio duplo",
+      "desc": "Biquíni com calcinha hot pants de cintura alta, fio duplo e várias opções de amarração.",
+      "cats": [
+        "moda"
+      ],
+      "de": 90,
+      "por": 57.6,
+      "nota": 4.7,
+      "vendidos": "+1.000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_964037-MLB115663217045_082026-O.webp",
+      "link": "https://meli.la/32n8J67",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 75,
+      "loja": "ml",
+      "nome": "Kit 5 esmaltes Impala Cacau Show",
+      "desc": "Kit com 5 esmaltes da linha Impala Cacau Show, acabamentos cremoso e perolado.",
+      "cats": [
+        "beleza",
+        "presentes"
+      ],
+      "de": 69.9,
+      "por": 40.49,
+      "nota": 4.9,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_864248-MLB112584876786_062026-O.webp",
+      "link": "https://meli.la/2n6WeC8",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 76,
+      "loja": "ml",
+      "nome": "Tênis feminino Olympikus Delta 122",
+      "desc": "Tênis feminino Olympikus Delta 122 preto/chumbo. R$ 134,38 no Pix (R$ 141,45 em outros meios).",
+      "cats": [
+        "calcados",
+        "fitness"
+      ],
+      "de": 229.99,
+      "por": 134.38,
+      "nota": 4.9,
+      "vendidos": "+100 mil",
+      "vendidos_n": 100000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_719573-MLB85642916761_062025-O.webp",
+      "link": "https://meli.la/11K1DJF",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 77,
+      "loja": "ml",
+      "nome": "Saia midi de alfaiataria com cinto e bolsos",
+      "desc": "Saia midi longa de alfaiataria com cinto e bolsos.",
+      "cats": [
+        "moda"
+      ],
+      "de": 79,
+      "por": 38,
+      "nota": 4.7,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_851604-MLB116942458944_092026-O.webp",
+      "link": "https://meli.la/2ruhVwq",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 78,
+      "loja": "ml",
+      "nome": "Kit 12 utensílios de cozinha em silicone com cabo de madeira",
+      "desc": "Kit com 12 utensílios de cozinha em silicone com cabo de madeira.",
+      "cats": [
+        "casa",
+        "presentes"
+      ],
+      "de": 60.47,
+      "por": 39.99,
+      "nota": 4.8,
+      "vendidos": "+250 mil",
+      "vendidos_n": 250000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_912654-MLB71781728024_092023-O.webp",
+      "link": "https://meli.la/2Uv319M",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 79,
+      "loja": "ml",
+      "nome": "Deo colônia Kaiak Sonar Natura feminino 100 ml",
+      "desc": "Deo colônia Kaiak Sonar feminina, 100 ml. R$ 68,36 no Pix ou saldo Mercado Pago (R$ 75,96 em outros meios).",
+      "cats": [
+        "beleza",
+        "presentes"
+      ],
+      "de": 189.9,
+      "por": 68.36,
+      "nota": 4.9,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_945038-MLA87441059249_072025-O.webp",
+      "link": "https://meli.la/1oZmXT3",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 80,
+      "loja": "ml",
+      "nome": "Kit bolsa maternidade com mochila, bolsa e trocador",
+      "desc": "Kit bolsa maternidade com mochila, bolsa e trocador, cor verde.",
+      "cats": [
+        "infantil",
+        "bolsas",
+        "presentes"
+      ],
+      "de": 233,
+      "por": 142.13,
+      "nota": 4.8,
+      "vendidos": "+1.000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_984897-MLB113934232254_072026-O.webp",
+      "link": "https://meli.la/15wu2G9",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 81,
+      "loja": "ml",
+      "nome": "Base mate Boca Rosa Beauty by Payot 30 ml",
+      "desc": "Base mate de longa duração Boca Rosa Beauty by Payot, 30 ml (cor 05 Adriana).",
+      "cats": [
+        "beleza"
+      ],
+      "por": 29.9,
+      "nota": 4.8,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_618984-MLA92391573136_092025-O.webp",
+      "link": "https://meli.la/1dnXe6k",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 82,
+      "loja": "ml",
+      "nome": "Vestido decote transpassado envelope manga curta",
+      "desc": "Vestido soltinho com decote transpassado (envelope) e manga curta.",
+      "cats": [
+        "moda"
+      ],
+      "de": 131.65,
+      "por": 74,
+      "nota": 4.6,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_803191-MLB107825667345_022026-O.webp",
+      "link": "https://meli.la/2ehLKCX",
+      "add": "2026-12-11",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 83,
+      "loja": "ml",
+      "nome": "Kit 5 escovas de cabelo polvo raquete vazada",
+      "desc": "Kit com 5 escovas de cabelo tipo polvo/raquete vazada, cor lilás.",
+      "cats": [
+        "beleza",
+        "cuidados"
+      ],
+      "de": 40,
+      "por": 24.9,
+      "nota": 4.8,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_899397-MLB121842029049_112026-O.webp",
+      "link": "https://meli.la/2sJFpmj",
+      "add": "2026-12-11",
       "insta": false,
       "status": "ativa"
     }
