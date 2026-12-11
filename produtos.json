@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10T18:21:00-03:00",
+  "atualizado": "2026-12-10T19:55:00-03:00",
   "cupons": [],
   "produtos": [
     {
@@ -562,7 +562,7 @@
       "img": "https://http2.mlstatic.com/D_NQ_NP_919121-MLB83523915198_042025-O.webp",
       "link": "https://meli.la/2sWBDmw",
       "add": "2026-12-10",
-      "insta": false,
+      "insta": true,
       "status": "ativa"
     },
     {
@@ -668,7 +668,7 @@
       "img": "https://http2.mlstatic.com/D_NQ_NP_831284-MLA108176296704_032026-O.webp",
       "link": "https://meli.la/2RSwDkY",
       "add": "2026-12-10",
-      "insta": false,
+      "insta": true,
       "status": "ativa"
     },
     {
@@ -857,7 +857,7 @@
       "n": 42,
       "loja": "ml",
       "nome": "Garrafa térmica 800 ml inox Azarte",
-      "desc": "Garrafa térmica de inox 800 ml com alça, para água e academia. Preço no Pix (R$ 34,90 em outros meios).",
+      "desc": "Garrafa térmica de inox 800 ml com alça, para água e academia. No Pix sai por R$ 29,66.",
       "cats": [
         "fitness",
         "casa"
@@ -1173,6 +1173,282 @@
       "vendidos_n": 1000,
       "img": "https://http2.mlstatic.com/D_NQ_NP_788237-MLB115443587242_082026-O.webp",
       "link": "https://meli.la/1uYsDcU",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 58,
+      "loja": "ml",
+      "nome": "Vestido longo elegante Duna com fenda lateral",
+      "desc": "Vestido longo feminino com fenda lateral, para festa ou dia a dia.",
+      "cats": [
+        "moda"
+      ],
+      "de": 149.9,
+      "por": 56.0,
+      "nota": 4.6,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_736417-MLB117036873113_092026-O.webp",
+      "link": "https://meli.la/2rBq8i3",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 59,
+      "loja": "ml",
+      "nome": "BB Cream L'Oréal Paris Dermo Expertise 5 em 1 FPS 20",
+      "desc": "BB cream 5 em 1, cobertura natural, hidrata e uniformiza, oil free, FPS 20, acabamento matte, 30 ml.",
+      "cats": [
+        "beleza"
+      ],
+      "de": 71.99,
+      "por": 44.99,
+      "nota": 4.8,
+      "vendidos": "+50 mil",
+      "vendidos_n": 50000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_986027-MLA116432890539_082026-O.webp",
+      "link": "https://meli.la/28antZM",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 60,
+      "loja": "ml",
+      "nome": "Caixa de som Boombox Aiwa AWS-BBS-01-B 200W",
+      "desc": "Caixa de som Bluetooth Boombox 200W, resistência IP66 e até 30 h de bateria.",
+      "cats": [
+        "tecnologia",
+        "presentes"
+      ],
+      "de": 2699.0,
+      "por": 1499.0,
+      "nota": 4.9,
+      "vendidos": "+50 mil",
+      "vendidos_n": 50000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_864411-MLA99591392870_122025-O.webp",
+      "link": "https://meli.la/2FjzSm7",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 61,
+      "loja": "ml",
+      "nome": "Conjunto de 6 pulseiras femininas banhadas a ouro 18k",
+      "desc": "6 pulseiras douradas banhadas a ouro 18k.",
+      "cats": [
+        "acessorios",
+        "moda",
+        "presentes"
+      ],
+      "por": 32.99,
+      "nota": 4.7,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_889627-MLB111053603851_042026-O.webp",
+      "link": "https://meli.la/2f6Sr38",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 62,
+      "loja": "ml",
+      "nome": "Sandália rasteirinha feminina com brilho confortável",
+      "desc": "Rasteirinha feminina com brilho, modelo confortável.",
+      "cats": [
+        "calcados",
+        "moda"
+      ],
+      "de": 102.9,
+      "por": 48.49,
+      "nota": 4.9,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_839666-MLB117037781903_092026-O.webp",
+      "link": "https://meli.la/34aFtPp",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 63,
+      "loja": "ml",
+      "nome": "Kit 12 colmeias organizadoras de gaveta (6 P + 6 G)",
+      "desc": "12 colmeias organizadoras (6 pequenas + 6 grandes) para camisetas, roupas íntimas e meias.",
+      "cats": [
+        "casa",
+        "organizacao"
+      ],
+      "de": 159.9,
+      "por": 78.99,
+      "nota": 4.8,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_883737-MLA95844590105_102025-O.webp",
+      "link": "https://meli.la/2WHRYCk",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 64,
+      "loja": "ml",
+      "nome": "Tapete tatame de yoga e pilates EVA 10 mm 100x50 cm",
+      "desc": "Tapete de EVA antiderrapante, 10 mm de espessura, 100x50 cm, preto.",
+      "cats": [
+        "fitness"
+      ],
+      "de": 35.9,
+      "por": 31.95,
+      "nota": 4.7,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_932437-MLB118317438465_092026-O.webp",
+      "link": "https://meli.la/1B3QeuL",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 65,
+      "loja": "ml",
+      "nome": "Bolsa mala de mão de bordo 10 kg rosa",
+      "desc": "Bolsa mala de mão feminina, grande, para bagagem de bordo de 10 kg, cor rosa.",
+      "cats": [
+        "viagem",
+        "bolsas"
+      ],
+      "por": 55.0,
+      "nota": 4.8,
+      "vendidos": "+10 mil",
+      "vendidos_n": 10000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_934875-MLA99588875934_122025-O.webp",
+      "link": "https://meli.la/1FAEr5S",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 66,
+      "loja": "ml",
+      "nome": "Mala de bordo 10 kg com rodas duplas 360° e cadeado",
+      "desc": "Mala de viagem de bordo 10 kg com rodas duplas 360° e cadeado acoplado, tamanho P.",
+      "cats": [
+        "viagem"
+      ],
+      "de": 379.9,
+      "por": 214.35,
+      "nota": 4.9,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_947411-MLB104785869103_012026-O.webp",
+      "link": "https://meli.la/1kLxi76",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 67,
+      "loja": "ml",
+      "nome": "Kit Garnier Vitamina C: sérum de limpeza + hidratante facial",
+      "desc": "Kit Garnier Vitamina C com sérum de limpeza iluminador 100 g e hidratante facial.",
+      "cats": [
+        "beleza",
+        "cuidados",
+        "presentes"
+      ],
+      "de": 78.9,
+      "por": 69.43,
+      "nota": 4.9,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_694990-MLA111187250284_052026-O.webp",
+      "link": "https://meli.la/1KV5ukG",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 68,
+      "loja": "ml",
+      "nome": "Bolsa clutch acetinada de festa com brilho",
+      "desc": "Bolsa clutch carteira acetinada, preta com metal prateado, para festa e casamento.",
+      "cats": [
+        "bolsas",
+        "moda"
+      ],
+      "de": 85.0,
+      "por": 38.4,
+      "nota": 4.9,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_713085-MLB111094085357_042026-O.webp",
+      "link": "https://meli.la/1ZdHGgi",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 69,
+      "loja": "ml",
+      "nome": "Bolsa feminina grande transversal em couro PU",
+      "desc": "Bolsa feminina grande capacidade, transversal, couro PU preto.",
+      "cats": [
+        "bolsas",
+        "moda"
+      ],
+      "de": 189.0,
+      "por": 99.55,
+      "nota": 4.9,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_695238-MLB113022622814_072026-O.webp",
+      "link": "https://meli.la/2ewWBmF",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 70,
+      "loja": "ml",
+      "nome": "Luminária abajur capivara LED recarregável",
+      "desc": "Abajur de capivara com LED recarregável, para quarto infantil, bivolt.",
+      "cats": [
+        "casa",
+        "infantil",
+        "presentes"
+      ],
+      "de": 59.9,
+      "por": 34.89,
+      "nota": 4.9,
+      "vendidos": "+1000",
+      "vendidos_n": 1000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_715961-MLB115224933752_082026-O.webp",
+      "link": "https://meli.la/2s7tPUZ",
+      "add": "2026-12-10",
+      "insta": false,
+      "status": "ativa"
+    },
+    {
+      "n": 71,
+      "loja": "ml",
+      "nome": "Conjunto feminino calça e blusa clássico",
+      "desc": "Conjunto feminino completo com calça e blusa, estilo clássico.",
+      "cats": [
+        "moda"
+      ],
+      "de": 149.9,
+      "por": 78.99,
+      "nota": 4.7,
+      "vendidos": "+5 mil",
+      "vendidos_n": 5000,
+      "img": "https://http2.mlstatic.com/D_NQ_NP_746737-MLB117367882172_102026-O.webp",
+      "link": "https://meli.la/1XkqBJM",
       "add": "2026-12-10",
       "insta": false,
       "status": "ativa"
