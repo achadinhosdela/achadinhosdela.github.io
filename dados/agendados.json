@@ -1,0 +1,794 @@
+{
+ "dono": "claude",
+ "atualizado": "2026-12-11T09:21:00-03:00",
+ "descricao": "Resumo da fila de publicações do Instagram/TikTok (calendário completo fica no computador da Ludymilla).",
+ "itens": [
+  {
+   "data": "2026-12-11",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "08:00",
+   "tipo": "reel",
+   "ofertas": [
+    35
+   ],
+   "status": "precisa_atualizar"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "12:00",
+   "tipo": "stories",
+   "ofertas": [
+    1,
+    3
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "19:00",
+   "tipo": "carrossel",
+   "ofertas": [
+    41,
+    37,
+    34,
+    40,
+    42
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "19:00",
+   "tipo": "stories",
+   "ofertas": [
+    4,
+    5
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "21:00",
+   "tipo": "reel",
+   "ofertas": [
+    30
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "08:00",
+   "tipo": "reel",
+   "ofertas": [
+    38
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "12:00",
+   "tipo": "feed",
+   "ofertas": [
+    33
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "12:00",
+   "tipo": "stories",
+   "ofertas": [
+    6,
+    7,
+    8
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "13:00",
+   "tipo": "reel",
+   "ofertas": [
+    19,
+    20,
+    25
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "16:00",
+   "tipo": "reel",
+   "ofertas": [
+    28
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "19:00",
+   "tipo": "carrossel",
+   "ofertas": [
+    36,
+    18,
+    15,
+    22
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "19:00",
+   "tipo": "stories",
+   "ofertas": [
+    4,
+    5,
+    1,
+    6
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "21:00",
+   "tipo": "reel",
+   "ofertas": [
+    11
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "08:00",
+   "tipo": "reel",
+   "ofertas": [
+    49
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "12:00",
+   "tipo": "feed",
+   "ofertas": [
+    43
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "12:00",
+   "tipo": "stories",
+   "ofertas": [
+    6,
+    4,
+    10,
+    8
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "13:00",
+   "tipo": "reel",
+   "ofertas": [
+    50
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "16:00",
+   "tipo": "reel",
+   "ofertas": [
+    46
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "19:00",
+   "tipo": "carrossel",
+   "ofertas": [
+    48,
+    52,
+    51
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "19:00",
+   "tipo": "stories",
+   "ofertas": [
+    3,
+    2,
+    7
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "21:00",
+   "tipo": "reel",
+   "ofertas": [
+    44
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "08:00",
+   "tipo": "reel",
+   "ofertas": [
+    47
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "12:00",
+   "tipo": "feed",
+   "ofertas": [
+    45
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "12:00",
+   "tipo": "stories",
+   "ofertas": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "13:00",
+   "tipo": "reel",
+   "ofertas": [
+    53
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "16:00",
+   "tipo": "reel",
+   "ofertas": [
+    31
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "19:00",
+   "tipo": "feed",
+   "ofertas": [
+    29
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "19:00",
+   "tipo": "stories",
+   "ofertas": [
+    5,
+    2,
+    10
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "21:00",
+   "tipo": "reel",
+   "ofertas": [
+    26
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "08:00",
+   "tipo": "reel",
+   "ofertas": [
+    58
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "12:00",
+   "tipo": "feed",
+   "ofertas": [
+    59
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "12:00",
+   "tipo": "stories",
+   "ofertas": [
+    10,
+    4,
+    8,
+    6
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "13:00",
+   "tipo": "reel",
+   "ofertas": [
+    60
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "16:00",
+   "tipo": "reel",
+   "ofertas": [
+    63
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "19:00",
+   "tipo": "feed",
+   "ofertas": [
+    54
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "19:00",
+   "tipo": "stories",
+   "ofertas": [
+    4,
+    5,
+    7
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "21:00",
+   "tipo": "reel",
+   "ofertas": [
+    57
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "08:00",
+   "tipo": "reel",
+   "ofertas": [
+    55
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "12:00",
+   "tipo": "feed",
+   "ofertas": [
+    16
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "12:00",
+   "tipo": "stories",
+   "ofertas": [
+    4,
+    5,
+    1,
+    6,
+    10
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "13:00",
+   "tipo": "reel",
+   "ofertas": [
+    62
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "16:00",
+   "tipo": "reel",
+   "ofertas": [
+    14
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "19:00",
+   "tipo": "carrossel",
+   "ofertas": [
+    23,
+    24,
+    21,
+    17
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "19:00",
+   "tipo": "stories",
+   "ofertas": [
+    13,
+    12,
+    14,
+    11
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "21:00",
+   "tipo": "reel",
+   "ofertas": [
+    13
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "08:00",
+   "tipo": "reel",
+   "ofertas": [
+    71
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "12:00",
+   "tipo": "feed",
+   "ofertas": [
+    64
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "12:00",
+   "tipo": "stories",
+   "ofertas": [
+    11,
+    12,
+    10
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "13:00",
+   "tipo": "reel",
+   "ofertas": [
+    67
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "16:00",
+   "tipo": "reel",
+   "ofertas": [
+    56
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "19:00",
+   "tipo": "feed",
+   "ofertas": [
+    66
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "19:00",
+   "tipo": "stories",
+   "ofertas": [
+    4,
+    11,
+    5,
+    6
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "21:00",
+   "tipo": "reel",
+   "ofertas": [
+    70
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "08:00",
+   "tipo": "reel",
+   "ofertas": [
+    79
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "12:00",
+   "tipo": "carrossel",
+   "ofertas": [
+    68,
+    69,
+    65,
+    61
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "12:00",
+   "tipo": "stories",
+   "ofertas": [
+    80,
+    78,
+    83
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "13:00",
+   "tipo": "reel",
+   "ofertas": [
+    73
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "16:00",
+   "tipo": "reel",
+   "ofertas": [
+    75
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "19:00",
+   "tipo": "feed",
+   "ofertas": [
+    77
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "19:00",
+   "tipo": "stories",
+   "ofertas": [
+    72,
+    74,
+    81
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "21:00",
+   "tipo": "reel",
+   "ofertas": [
+    76
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "08:00",
+   "tipo": "reel",
+   "ofertas": [
+    82
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "tipo": "feed",
+   "ofertas": [
+    81
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "tipo": "stories",
+   "ofertas": [
+    83,
+    79,
+    73
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "13:00",
+   "tipo": "reel",
+   "ofertas": [
+    78
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "16:00",
+   "tipo": "reel",
+   "ofertas": [
+    80
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "19:00",
+   "tipo": "feed",
+   "ofertas": [
+    72
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "19:00",
+   "tipo": "stories",
+   "ofertas": [
+    76,
+    77,
+    75
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "21:00",
+   "tipo": "reel",
+   "ofertas": [
+    74
+   ],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-21",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-22",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  },
+  {
+   "data": "2026-12-25",
+   "hora": "07:00",
+   "tipo": "story_abertura",
+   "ofertas": [],
+   "status": "pronto"
+  }
+ ]
+}

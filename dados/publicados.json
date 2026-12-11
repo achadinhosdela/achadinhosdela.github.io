@@ -1,0 +1,218 @@
+{
+ "dono": "claude",
+ "atualizado": "2026-12-11T09:21:00-03:00",
+ "descricao": "Produtos que já saíram no feed (não podem voltar ao feed da mesma rede) e nos Stories.",
+ "produtos": [
+  {
+   "n": 1,
+   "codigo": "AD-0001",
+   "grupo": "AD-0001",
+   "nome": "Conjunto fitness top + short",
+   "instagram_feed": [
+    "2026-12-09 12:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-09 12:00"
+   ],
+   "stories": [
+    "2026-12-09 12:00",
+    "2026-12-09 19:00"
+   ]
+  },
+  {
+   "n": 2,
+   "codigo": "AD-0002",
+   "grupo": "AD-0002",
+   "nome": "Conjunto academia top + short duplo cintura alta",
+   "instagram_feed": [
+    "2026-12-09 08:37"
+   ],
+   "tiktok_feed": [],
+   "stories": []
+  },
+  {
+   "n": 3,
+   "codigo": "AD-0003",
+   "grupo": "AD-0003",
+   "nome": "Conjunto canelado top + short zero transparência",
+   "instagram_feed": [
+    "2026-12-10 13:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-10 13:00"
+   ],
+   "stories": []
+  },
+  {
+   "n": 4,
+   "codigo": "AD-0004",
+   "grupo": "AD-0004",
+   "nome": "Organizador de maquiagem acrílico giratório",
+   "instagram_feed": [
+    "2026-12-09 12:00",
+    "2026-12-09 13:00",
+    "2026-12-10 12:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-09 12:00",
+    "2026-12-09 13:00",
+    "2026-12-10 12:00"
+   ],
+   "stories": [
+    "2026-12-09 12:00",
+    "2026-12-09 19:00",
+    "2026-12-10 19:00"
+   ]
+  },
+  {
+   "n": 5,
+   "codigo": "AD-0005",
+   "grupo": "AD-0005",
+   "nome": "Kit 25 organizadores modulares de acrílico",
+   "instagram_feed": [
+    "2026-12-09 12:00",
+    "2026-12-10 12:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-09 12:00",
+    "2026-12-10 12:00"
+   ],
+   "stories": [
+    "2026-12-09 12:00",
+    "2026-12-10 19:00"
+   ]
+  },
+  {
+   "n": 6,
+   "codigo": "AD-0006",
+   "grupo": "AD-0006",
+   "nome": "Kit bolsa transversal + bolsa de mão + carteira",
+   "instagram_feed": [
+    "2026-12-09 16:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-09 16:00"
+   ],
+   "stories": [
+    "2026-12-09 12:00",
+    "2026-12-09 19:00"
+   ]
+  },
+  {
+   "n": 7,
+   "codigo": "AD-0007",
+   "grupo": "AD-0007",
+   "nome": "Bolsa de praia grande com bolso térmico",
+   "instagram_feed": [
+    "2026-12-10 12:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-10 12:00"
+   ],
+   "stories": [
+    "2026-12-09 19:00",
+    "2026-12-10 19:00"
+   ]
+  },
+  {
+   "n": 8,
+   "codigo": "AD-0008",
+   "grupo": "AD-0008",
+   "nome": "Mochila feminina florida com chaveiro pompom",
+   "instagram_feed": [
+    "2026-12-10 16:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-10 16:00"
+   ],
+   "stories": [
+    "2026-12-09 19:00"
+   ]
+  },
+  {
+   "n": 9,
+   "codigo": "AD-0009",
+   "grupo": "AD-0009",
+   "nome": "Kit gel de limpeza Darrow Actine 400 g + 40 g",
+   "instagram_feed": [],
+   "tiktok_feed": [],
+   "stories": [
+    "2026-12-09 12:00"
+   ]
+  },
+  {
+   "n": 10,
+   "codigo": "AD-0010",
+   "grupo": "AD-0010",
+   "nome": "Kit skincare Principia pele sensível + protetor FPS 60",
+   "instagram_feed": [
+    "2026-12-09 19:00",
+    "2026-12-10 08:00",
+    "2026-12-10 12:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-09 19:00",
+    "2026-12-10 08:00",
+    "2026-12-10 12:00"
+   ],
+   "stories": [
+    "2026-12-10 12:00",
+    "2026-12-10 19:00"
+   ]
+  },
+  {
+   "n": 12,
+   "codigo": "AD-0012",
+   "grupo": "AD-0012",
+   "nome": "Kit 15 pincéis de maquiagem ouro rosa",
+   "instagram_feed": [
+    "2026-12-10 21:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-10 21:00"
+   ],
+   "stories": [
+    "2026-12-10 12:00"
+   ]
+  },
+  {
+   "n": 27,
+   "codigo": "AD-0027",
+   "grupo": "AD-0027",
+   "nome": "Vestido midi com babados elegante",
+   "instagram_feed": [
+    "2026-12-11 12:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-11 12:00"
+   ],
+   "stories": []
+  },
+  {
+   "n": 32,
+   "codigo": "AD-0032",
+   "grupo": "AD-0032",
+   "nome": "Smartwatch Novante rosa com Alexa e chamadas",
+   "instagram_feed": [
+    "2026-12-11 13:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-11 13:00"
+   ],
+   "stories": []
+  },
+  {
+   "n": 39,
+   "codigo": "AD-0039",
+   "grupo": "AD-0039",
+   "nome": "Cama pet nuvem redonda 50x50 cm",
+   "instagram_feed": [
+    "2026-12-11 16:00"
+   ],
+   "tiktok_feed": [
+    "2026-12-11 16:00"
+   ],
+   "stories": []
+  }
+ ]
+}

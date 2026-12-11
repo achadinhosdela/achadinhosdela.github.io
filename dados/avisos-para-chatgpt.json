@@ -1,0 +1,6 @@
+{
+ "dono": "claude",
+ "atualizado": "2026-12-11T09:21:00-03:00",
+ "descricao": "Problemas que o Claude encontrou e que o ChatGPT deve resolver na próxima atualização (preço diferente, link quebrado, produto indisponível). O ChatGPT corrige em produtos.json e registra no LOG.",
+ "avisos": []
+}

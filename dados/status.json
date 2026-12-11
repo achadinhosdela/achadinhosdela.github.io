@@ -1,0 +1,52 @@
+{
+ "atualizado": "2026-12-11T09:21:00-03:00",
+ "regra": "Cada arquivo tem UM dono. Só o dono grava. Antes de gravar um arquivo, confira 'trava': se outro sistema travou há menos de 30 minutos, espere. Ao começar, ponha sua trava; ao terminar, tire a trava, atualize 'ultima_execucao' e escreva uma linha em dados/LOG.md.",
+ "transferencia_site": {
+  "status": "em_teste",
+  "descricao": "Claude mantém o site até a Ludymilla confirmar que o ChatGPT publicou uma atualização com sucesso. Depois disso: produtos.json passa a ser do ChatGPT e a tarefa do Claude 'atualização do site' é desligada."
+ },
+ "arquivos": {
+  "produtos.json": {
+   "dono": "claude (até a transferência) → chatgpt",
+   "trava": null
+  },
+  "banners/": {
+   "dono": "claude (até a transferência) → chatgpt",
+   "trava": null
+  },
+  "index.html": {
+   "dono": "claude (até a transferência) → chatgpt",
+   "trava": null,
+   "obs": "mudanças de layout: avisar no LOG e guardar cópia em backup/"
+  },
+  "dados/em-alta.json": {
+   "dono": "chatgpt",
+   "trava": null
+  },
+  "dados/avisos-para-chatgpt.json": {
+   "dono": "claude",
+   "trava": null
+  },
+  "dados/publicados.json": {
+   "dono": "claude",
+   "trava": null
+  },
+  "dados/agendados.json": {
+   "dono": "claude",
+   "trava": null
+  },
+  "media/": {
+   "dono": "claude",
+   "trava": null
+  },
+  "fotos/": {
+   "dono": "claude",
+   "trava": null
+  }
+ },
+ "ultima_execucao": {
+  "chatgpt_atualizacao_site": null,
+  "claude_producao": null,
+  "claude_publicacao": null
+ }
+}
