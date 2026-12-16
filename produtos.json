@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T17:40:00-03:00",
+ "atualizado": "2026-12-16T10:30:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -76,7 +76,7 @@
     "casa"
    ],
    "de": 135.77,
-   "por": 48.0,
+   "por": 50.0,
    "nota": 4.8,
    "avaliacoes": 6693,
    "vendidos": "+10 mil",
@@ -416,7 +416,7 @@
    "link": "https://meli.la/27q1Ftr",
    "add": "2026-12-10",
    "insta": false,
-   "status": "ativa"
+   "status": "encerrada"
   },
   {
    "n": 21,
@@ -1003,7 +1003,7 @@
     "presentes"
    ],
    "de": 716.9,
-   "por": 224.1,
+   "por": 363.71,
    "nota": 4.9,
    "vendidos": "+250 mil",
    "vendidos_n": 250000,
@@ -1989,27 +1989,27 @@
  ],
  "banners": [
   {
-   "img": "banners/2026-12-14_ofertas-do-dia.jpg",
-   "alt": "Ofertas imperdíveis de hoje, descontos de até 77%",
+   "img": "banners/2026-12-16_ofertas-do-dia.jpg",
+   "alt": "Ofertas imperdíveis de hoje, descontos de até 76%",
    "href": "#ofertas-do-dia"
   },
   {
-   "img": "banners/2026-12-14_presentes-ate-50.jpg",
+   "img": "banners/2026-12-16_presentes-ate-50.jpg",
    "alt": "Presentes de Natal e amigo secreto até R$ 50",
    "href": "#cat-ate50"
   },
   {
-   "img": "banners/2026-12-14_beleza.jpg",
-   "alt": "Autocuidado com desconto: beleza com até 77% OFF",
+   "img": "banners/2026-12-16_beleza.jpg",
+   "alt": "Autocuidado com desconto: beleza com até 76% OFF",
    "href": "#cat-beleza"
   },
   {
-   "img": "banners/2026-12-14_casa.jpg",
-   "alt": "Casa linda e organizada, achados com até 69% OFF",
+   "img": "banners/2026-12-16_casa.jpg",
+   "alt": "Casa linda e organizada, achados com até 56% OFF",
    "href": "#cat-casa"
   },
   {
-   "img": "banners/2026-12-14_queridinhos.jpg",
+   "img": "banners/2026-12-16_queridinhos.jpg",
    "alt": "Os queridinhos delas: mais vendidos",
    "href": "#mais-vendidos"
   }
