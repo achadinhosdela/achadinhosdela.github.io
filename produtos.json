@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T06:10:00-03:00",
+ "atualizado": "2026-12-16T07:40:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -118,7 +118,7 @@
     "moda"
    ],
    "de": 99.98,
-   "por": 49.99,
+   "por": 59.99,
    "nota": 4.8,
    "avaliacoes": 3308,
    "vendidos": "+5 mil",
@@ -222,8 +222,8 @@
     "cuidados",
     "beleza"
    ],
-   "de": 189.9,
-   "por": 71.81,
+   "de": 119.0,
+   "por": 99.9,
    "nota": 4.8,
    "avaliacoes": 9492,
    "vendidos": "+10 mil",
@@ -283,8 +283,8 @@
    "cats": [
     "casa"
    ],
-   "de": 169.9,
-   "por": 119.99,
+   "de": 239.9,
+   "por": 165.99,
    "nota": 4.7,
    "avaliacoes": 1320,
    "vendidos": "+10 mil",
@@ -304,8 +304,8 @@
     "organizacao",
     "bolsas"
    ],
-   "de": null,
-   "por": 36.41,
+   "de": 59.9,
+   "por": 37.9,
    "nota": 4.8,
    "avaliacoes": 7575,
    "vendidos": "+10 mil",
@@ -1818,7 +1818,7 @@
     "presentes"
    ],
    "de": 37.9,
-   "por": 13.99,
+   "por": 14.94,
    "nota": 4.8,
    "vendidos": "+100",
    "vendidos_n": 100,
@@ -2099,6 +2099,53 @@
    "vendidos_n": 6000,
    "img": "fotos/p103.webp",
    "link": "https://s.shopee.com.br/7VImctDUHe",
+   "add": "2026-12-16",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 104,
+   "loja": "shopee",
+   "nome": "Potes de vidro âmbar herméticos com tampa de coração",
+   "desc": "Potes de vidro âmbar com tampa hermética e puxador em formato de coração, para decorar e organizar a cozinha.",
+   "cats": [
+    "casa",
+    "organizacao",
+    "presentes"
+   ],
+   "de": 55.57,
+   "por": 43.9,
+   "off": 21,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "6 mil+ vendas",
+   "vendidos_n": 6000,
+   "img": "fotos/p104.webp",
+   "link": "https://s.shopee.com.br/8poAIs1R8S",
+   "add": "2026-12-16",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 105,
+   "loja": "shopee",
+   "nome": "Jogo de taças de vidro diamond 340 ml",
+   "desc": "Taças de vidro lapidado estilo diamante, 340 ml, para água, vinho ou suco; preço a partir do jogo menor (2, 4 ou 6 unid.).",
+   "cats": [
+    "casa",
+    "presentes"
+   ],
+   "de": 49.71,
+   "por": 18.89,
+   "off": 62,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "20 mil+ vendas",
+   "vendidos_n": 20000,
+   "img": "fotos/p105.webp",
+   "link": "https://s.shopee.com.br/115IyTiwE6",
    "add": "2026-12-16",
    "insta": false,
    "status": "ativa"
