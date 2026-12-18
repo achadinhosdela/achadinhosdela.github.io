@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T07:40:00-03:00",
+ "atualizado": "2026-12-18T11:40:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -1906,7 +1906,7 @@
    "link": "https://meli.la/2pnuHL7",
    "add": "2026-12-11",
    "insta": false,
-   "status": "ativa"
+   "status": "encerrada"
   },
   {
    "n": 95,
@@ -1938,7 +1938,7 @@
     "organizacao"
    ],
    "de": 98.67,
-   "por": 67.39,
+   "por": 70.05,
    "nota": 4.8,
    "vendidos": "+10 mil",
    "vendidos_n": 10000,
@@ -1957,7 +1957,7 @@
     "moda"
    ],
    "de": 89.9,
-   "por": 44.95,
+   "por": 49.9,
    "nota": 4.6,
    "vendidos": "+50 mil",
    "vendidos_n": 50000,
@@ -1976,7 +1976,7 @@
     "moda"
    ],
    "de": 78.99,
-   "por": 39.49,
+   "por": 38.39,
    "nota": 4.4,
    "vendidos": "+5 mil",
    "vendidos_n": 5000,
@@ -2113,8 +2113,8 @@
     "organizacao",
     "presentes"
    ],
-   "de": 55.57,
-   "por": 43.9,
+   "de": 58.1,
+   "por": 45.9,
    "off": 21,
    "de_aprox": true,
    "nota": null,
@@ -2149,31 +2149,451 @@
    "add": "2026-12-16",
    "insta": false,
    "status": "ativa"
+  },
+  {
+   "n": 106,
+   "loja": "shopee",
+   "nome": "Corretivo líquido cobertura leve Melu by Ruby Rose",
+   "desc": "Corretivo líquido de cobertura leve e acabamento natural, para olheiras e pequenas manchas.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 40.7,
+   "por": 10.99,
+   "off": 73,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "70 mil+ vendas",
+   "vendidos_n": 70000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m36ogaa9vd4lf1.webp",
+   "link": "https://s.shopee.com.br/20xtckKE29",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 107,
+   "loja": "shopee",
+   "nome": "Corretivo para a área dos olhos Under Eye Ruby Kisses",
+   "desc": "Corretivo próprio para a área dos olhos, ajuda a disfarçar olheiras.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 81.77,
+   "por": 17.99,
+   "off": 78,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "6 mil+ vendas",
+   "vendidos_n": 6000,
+   "img": "https://down-bs-br.img.susercontent.com/sg-11134201-823qk-mowvj1csp4ow47.webp",
+   "link": "https://s.shopee.com.br/7fcGNAKzkC",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 108,
+   "loja": "shopee",
+   "nome": "Esmalte em gel magnético olho de gato vermelho escuro",
+   "desc": "Esmalte em gel efeito olho de gato magnético, vermelho escuro com brilho.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 24.75,
+   "por": 9.9,
+   "off": 60,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "https://down-bs-br.img.susercontent.com/cn-11134207-820l4-mpagptzskxsf02.webp",
+   "link": "https://s.shopee.com.br/2gDaPz0631",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 109,
+   "loja": "shopee",
+   "nome": "Creme corporal termoativo Popozuda 200 g",
+   "desc": "Creme corporal com efeito aquecimento, para massagem e cuidado da pele.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 158.86,
+   "por": 69.9,
+   "off": 56,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "30 mil+ vendas",
+   "vendidos_n": 30000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-820l7-mu2f856jdx4y80.webp",
+   "link": "https://s.shopee.com.br/2BHJp4JfTP",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 110,
+   "loja": "shopee",
+   "nome": "Modelador de cabelo portátil GOKOCO íons negativos",
+   "desc": "Modelador portátil com íons negativos e 9 níveis de temperatura, aquecimento rápido.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 442.22,
+   "por": 199.0,
+   "off": 55,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "30 mil+ vendas",
+   "vendidos_n": 30000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-820lb-mrsl2subgc1w97.webp",
+   "link": "https://s.shopee.com.br/8KrxAPI3KS",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 111,
+   "loja": "shopee",
+   "nome": "Escova de cabelo 2 em 1 com spray integrado",
+   "desc": "Escova com borrifador de água embutido, cerdas macias e design vazado.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 81.44,
+   "por": 21.99,
+   "off": 73,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "7 mil+ vendas",
+   "vendidos_n": 7000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-820lg-mttggjxe2n7l65.webp",
+   "link": "https://s.shopee.com.br/6AnSaQhttF",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 112,
+   "loja": "shopee",
+   "nome": "Cílios postiços 3D mistos 10–18 mm",
+   "desc": "Cílios 3D com tamanhos mistos de 10 a 18 mm, fáceis para iniciantes.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 19.98,
+   "por": 9.99,
+   "off": 50,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "https://down-bs-br.img.susercontent.com/cn-11134207-820l4-mje012ibwjye51.webp",
+   "link": "https://s.shopee.com.br/5AuvOb7hnd",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 113,
+   "loja": "shopee",
+   "nome": "Cropped multiformas com várias amarrações",
+   "desc": "Cropped versátil que pode ser amarrado de vários jeitos (frente única e outros).",
+   "cats": [
+    "moda"
+   ],
+   "de": 30.8,
+   "por": 15.4,
+   "off": 50,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-mby1tes2knrt79.webp",
+   "link": "https://s.shopee.com.br/20xtcnNPh9",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 114,
+   "loja": "shopee",
+   "nome": "Corset floral tomara que caia com bojo",
+   "desc": "Corset floral tomara que caia com bojo e amarração nas costas.",
+   "cats": [
+    "moda"
+   ],
+   "de": 85.0,
+   "por": 53.55,
+   "off": 37,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "4 mil+ vendas",
+   "vendidos_n": 4000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-81ztp-ml2vel9tfqbl8b.webp",
+   "link": "https://s.shopee.com.br/BWFRQqs8X",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 115,
+   "loja": "shopee",
+   "nome": "Camisa feminina listrada manga longa em crepe",
+   "desc": "Camisa listrada de manga longa, modelagem solta, em tecido crepe.",
+   "cats": [
+    "moda"
+   ],
+   "de": 79.12,
+   "por": 26.9,
+   "off": 66,
+   "de_aprox": true,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "7 mil+ vendas",
+   "vendidos_n": 7000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mjnjw6jdpp1i24.webp",
+   "link": "https://s.shopee.com.br/gSW2M65Pl",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 116,
+   "loja": "shopee",
+   "nome": "Vestido longo com fivela elegante",
+   "desc": "Vestido longo elegante com detalhe de fivela, para festa ou passeio.",
+   "cats": [
+    "moda"
+   ],
+   "de": null,
+   "por": 59.9,
+   "off": null,
+   "de_aprox": false,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "7 mil+ vendas",
+   "vendidos_n": 7000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-81z1k-mgd11bf8wx6s0d.webp",
+   "link": "https://s.shopee.com.br/5qAcBr8tfz",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 117,
+   "loja": "ml",
+   "nome": "Vestido longo lastex alcinha decote V",
+   "desc": "Vestido longo leve com lastex, alcinha e decote V.",
+   "cats": [
+    "moda"
+   ],
+   "de": 78.0,
+   "por": 57.6,
+   "nota": 4.7,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_737773-MLB116994491698_102026-O.webp",
+   "link": "https://meli.la/2ANRzBm",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 118,
+   "loja": "ml",
+   "nome": "Perfume La Vie Est Belle Lancôme EDP 30 ml",
+   "desc": "Eau de parfum floral gourmand com íris e baunilha, frasco de 30 ml.",
+   "cats": [
+    "beleza",
+    "perfumes",
+    "presentes"
+   ],
+   "de": 599.0,
+   "por": 318.34,
+   "nota": 4.8,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_662420-MLA121091951874_122026-O.webp",
+   "link": "https://meli.la/1PEksku",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 119,
+   "loja": "ml",
+   "nome": "Sandália babuche antiderrapante leve e macia",
+   "desc": "Babuche confortável, leve e antiderrapante.",
+   "cats": [
+    "calcados"
+   ],
+   "de": 74.9,
+   "por": 38.94,
+   "nota": 4.7,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_830677-MLB107505825713_022026-O.webp",
+   "link": "https://meli.la/1M3RFhe",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 120,
+   "loja": "ml",
+   "nome": "Regata feminina poliamida forrada alça larga",
+   "desc": "Regata de poliamida premium, forrada, com alça larga.",
+   "cats": [
+    "moda"
+   ],
+   "de": 60.0,
+   "por": 50.4,
+   "nota": 4.8,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_827207-MLB95333775301_102025-O.webp",
+   "link": "https://meli.la/11GbgW4",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 121,
+   "loja": "ml",
+   "nome": "Calça mom jeans cintura alta marmorizada",
+   "desc": "Calça mom jeans de cintura alta com lavagem marmorizada.",
+   "cats": [
+    "moda"
+   ],
+   "de": 99.99,
+   "por": 57.99,
+   "nota": 4.7,
+   "vendidos": "+250 mil",
+   "vendidos_n": 250000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_799787-MLB85664619217_062025-O.webp",
+   "link": "https://meli.la/1EnqCGN",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 122,
+   "loja": "ml",
+   "nome": "Short jeans cargo cintura alta com lycra",
+   "desc": "Short jeans hot pants estilo cargo, cintura alta, com lycra.",
+   "cats": [
+    "moda"
+   ],
+   "de": 69.9,
+   "por": 43.21,
+   "nota": 4.8,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_889807-MLB117805398695_092026-O.webp",
+   "link": "https://meli.la/12Pi1jV",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 123,
+   "loja": "ml",
+   "nome": "Calça cargo wide leg jeans cintura alta Stillger",
+   "desc": "Calça jeans cargo wide leg de cintura alta.",
+   "cats": [
+    "moda"
+   ],
+   "de": 110.9,
+   "por": 57.9,
+   "nota": 4.8,
+   "vendidos": "+100 mil",
+   "vendidos_n": 100000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_933414-MLB116107224441_082026-O.webp",
+   "link": "https://meli.la/22kytug",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 124,
+   "loja": "ml",
+   "nome": "Kit 3 shorts femininos básicos cintura alta",
+   "desc": "Kit com 3 shorts básicos de cintura alta, confortáveis.",
+   "cats": [
+    "moda"
+   ],
+   "de": 64.9,
+   "por": 42.69,
+   "nota": 4.6,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_739246-MLB86992204079_062025-O.webp",
+   "link": "https://meli.la/1j6mkQs",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 125,
+   "loja": "ml",
+   "nome": "Relógio feminino dourado Saint Germain 24 mm",
+   "desc": "Relógio dourado delicado, caixa de 24 mm, pulseira preta e fundo branco.",
+   "cats": [
+    "acessorios",
+    "presentes"
+   ],
+   "de": 249.9,
+   "por": 129.9,
+   "nota": 4.8,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_669726-MLA103867346293_012026-O.webp",
+   "link": "https://meli.la/1u3Mer6",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
   }
  ],
  "banners": [
   {
-   "img": "banners/2026-12-16_ofertas-do-dia.jpg",
+   "img": "banners/2026-12-18_ofertas-do-dia.jpg",
    "alt": "Ofertas imperdíveis de hoje, descontos de até 76%",
    "href": "#ofertas-do-dia"
   },
   {
-   "img": "banners/2026-12-16_presentes-ate-50.jpg",
+   "img": "banners/2026-12-18_presentes-ate-50.jpg",
    "alt": "Presentes de Natal e amigo secreto até R$ 50",
    "href": "#cat-ate50"
   },
   {
-   "img": "banners/2026-12-16_beleza.jpg",
+   "img": "banners/2026-12-18_beleza.jpg",
    "alt": "Autocuidado com desconto: beleza com até 76% OFF",
    "href": "#cat-beleza"
   },
   {
-   "img": "banners/2026-12-16_casa.jpg",
-   "alt": "Casa linda e organizada, achados com até 56% OFF",
+   "img": "banners/2026-12-18_casa.jpg",
+   "alt": "Casa linda e organizada, achados com até 62% OFF",
    "href": "#cat-casa"
   },
   {
-   "img": "banners/2026-12-16_queridinhos.jpg",
+   "img": "banners/2026-12-18_queridinhos.jpg",
    "alt": "Os queridinhos delas: mais vendidos",
    "href": "#mais-vendidos"
   }
