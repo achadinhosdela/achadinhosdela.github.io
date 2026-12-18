@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T11:40:00-03:00",
+ "atualizado": "2026-12-18T14:55:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -2566,6 +2566,343 @@
    "vendidos_n": 1000,
    "img": "https://http2.mlstatic.com/D_NQ_NP_2X_669726-MLA103867346293_012026-O.webp",
    "link": "https://meli.la/1u3Mer6",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 126,
+   "loja": "shopee",
+   "nome": "Adesivos de unhas 5D metalizados Metallié pétalas douradas",
+   "desc": "Adesivos 5D metalizados com pétalas e contorno dourado para nail art.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 17.0,
+   "off": 66,
+   "de_aprox": false,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "5 mil+ vendas",
+   "vendidos_n": 5000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-820ma-mst756z280sm9c.webp",
+   "link": "https://s.shopee.com.br/6fjjCEoZsF",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 127,
+   "loja": "shopee",
+   "nome": "Contorno em bastão Choco Fun Fenzza",
+   "desc": "Contorno stick cremoso, prático para esculpir o rosto.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 16.1,
+   "off": 40,
+   "de_aprox": false,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "6 mil+ vendas",
+   "vendidos_n": 6000,
+   "img": "https://down-bs-br.img.susercontent.com/sg-11134201-825a1-mrhjssgl3x8m9d.webp",
+   "link": "https://s.shopee.com.br/AKd1YyrsFO",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 128,
+   "loja": "shopee",
+   "nome": "Canetas para arte e carimbo em unhas (1 a 6 unidades)",
+   "desc": "Canetas de pintura para desenhos e grafite nas unhas.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 10.99,
+   "off": 82,
+   "de_aprox": false,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "7 mil+ vendas",
+   "vendidos_n": 7000,
+   "img": "https://down-bs-br.img.susercontent.com/sg-11134201-7rfi7-m3muo61qt14764.webp",
+   "link": "https://s.shopee.com.br/3B9r1oWlmJ",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 129,
+   "loja": "shopee",
+   "nome": "Máscara tonalizante chocolate avelã sem amônia Lindacolor",
+   "desc": "Máscara tonalizante sem amônia com hidratação profunda.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": null,
+   "por": 18.6,
+   "off": 77,
+   "de_aprox": false,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "1 mil+ vendas",
+   "vendidos_n": 1000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-820mc-moetf08tkxl12f.webp",
+   "link": "https://s.shopee.com.br/907dyXSA0c",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 130,
+   "loja": "shopee",
+   "nome": "BTX Premium realinhamento sem formol Plancton",
+   "desc": "Realinhamento capilar sem formol; tamanhos 100 g, 300 g e 1 kg (preço a partir de).",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": null,
+   "por": 39.95,
+   "off": 40,
+   "de_aprox": false,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "7 mil+ vendas",
+   "vendidos_n": 7000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-820lz-mtiasgxtvrwj0e.webp",
+   "link": "https://s.shopee.com.br/AUwRlIddVv",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 131,
+   "loja": "shopee",
+   "nome": "Kit 9 pincéis para arte em unhas",
+   "desc": "Kit com 9 pincéis para desenho e decoração de unhas em gel.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 13.3,
+   "off": 85,
+   "de_aprox": false,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "https://down-bs-br.img.susercontent.com/sg-11134201-7rces-m6h5qiz35q4y13.webp",
+   "link": "https://s.shopee.com.br/7KzPzU7dOK",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 132,
+   "loja": "shopee",
+   "nome": "Kit 6 pós cromo metalizados para unhas",
+   "desc": "Seis pós cromados para unhas com efeito espelhado.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 18.4,
+   "off": 85,
+   "de_aprox": false,
+   "nota": null,
+   "avaliacoes": null,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "https://down-bs-br.img.susercontent.com/br-11134207-820lq-mq6eleib7n5sfe.webp",
+   "link": "https://s.shopee.com.br/AAJbMhEW16",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 133,
+   "loja": "ml",
+   "nome": "Creme multirreparador Cicaplast Baume B5+ La Roche-Posay 40 ml",
+   "desc": "Creme multirreparador para pele sensível (preço no Pix; R$ 78,99 em outros meios).",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 109.9,
+   "por": 71.09,
+   "nota": 4.9,
+   "vendidos": "+500 mil",
+   "vendidos_n": 500000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_695558-MLA119937437423_102026-O.webp",
+   "link": "https://meli.la/2Xwt4rh",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 134,
+   "loja": "ml",
+   "nome": "Óleo Elseve Extraordinário nutrição antifrizz L'Oréal 100 ml",
+   "desc": "Óleo capilar de nutrição e controle do frizz.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 64.19,
+   "por": 35.9,
+   "nota": 4.9,
+   "vendidos": "+250 mil",
+   "vendidos_n": 250000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_929506-MLA120019372290_112026-O.webp",
+   "link": "https://meli.la/19F62f4",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 135,
+   "loja": "ml",
+   "nome": "Máscara acidificante equilíbrio do pH Amend Essencial",
+   "desc": "Máscara capilar acidificante que equilibra o pH dos fios.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 63.87,
+   "por": 33.0,
+   "nota": 4.9,
+   "vendidos": "+100 mil",
+   "vendidos_n": 100000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_685944-MLA122193606052_122026-O.webp",
+   "link": "https://meli.la/2uGsgDK",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 136,
+   "loja": "ml",
+   "nome": "Escova rotativa Mondial cerâmica tourmaline íon 3 em 1 rosa",
+   "desc": "Escova rotativa 3 em 1 com cerâmica e íons; 127/220 V.",
+   "cats": [
+    "beleza",
+    "cuidados",
+    "presentes"
+   ],
+   "de": 299.0,
+   "por": 139.99,
+   "nota": 4.7,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_842831-MLA99963285219_112025-O.webp",
+   "link": "https://meli.la/2ycCLmZ",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 137,
+   "loja": "ml",
+   "nome": "Protetor solar antimanchas com cor em bastão FPS 90 Sallve",
+   "desc": "Protetor 2 em 1 com cor, em bastão, FPS 90.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 79.9,
+   "por": 59.2,
+   "nota": 4.8,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_690853-MLA99434991990_112025-O.webp",
+   "link": "https://meli.la/2M5QAWn",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 138,
+   "loja": "ml",
+   "nome": "Escova secadora Britânia Soft BEC07R 4 em 1 1300 W bivolt",
+   "desc": "Escova secadora 4 em 1, 1300 W, bivolt.",
+   "cats": [
+    "beleza",
+    "cuidados",
+    "presentes"
+   ],
+   "de": 139.9,
+   "por": 106.32,
+   "nota": 4.8,
+   "vendidos": "+500 mil",
+   "vendidos_n": 500000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_878925-MLA121532297759_112026-O.webp",
+   "link": "https://meli.la/1KL2uAh",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 139,
+   "loja": "ml",
+   "nome": "Máscara Résistance Thérapiste Kérastase 200 ml",
+   "desc": "Máscara de reconstrução profunda para cabelos danificados.",
+   "cats": [
+    "beleza",
+    "cuidados",
+    "presentes"
+   ],
+   "de": 399.9,
+   "por": 239.9,
+   "nota": 4.9,
+   "vendidos": "+100 mil",
+   "vendidos_n": 100000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_753132-MLA99450295832_112025-O.webp",
+   "link": "https://meli.la/26FiTz2",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 140,
+   "loja": "ml",
+   "nome": "Corretivo de alta cobertura Natura Una Extrema",
+   "desc": "Corretivo de alta cobertura da linha Una.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 62.9,
+   "por": 33.33,
+   "nota": 4.8,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_737709-MLU74482834658_022024-O.webp",
+   "link": "https://meli.la/1DPE4tB",
+   "add": "2026-12-18",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 141,
+   "loja": "ml",
+   "nome": "Máscara de cílios Colossal Volum’ Express Maybelline 8 ml",
+   "desc": "Rímel lavável, 9x mais volume, não empelota, preto.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 79.17,
+   "por": 43.9,
+   "nota": 4.8,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "https://http2.mlstatic.com/D_NQ_NP_2X_986725-MLA112454845899_052026-O.webp",
+   "link": "https://meli.la/2M4BAhG",
    "add": "2026-12-18",
    "insta": false,
    "status": "ativa"
