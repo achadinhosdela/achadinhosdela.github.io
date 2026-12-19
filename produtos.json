@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:30:00-03:00",
+ "atualizado": "2026-12-19T11:30:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -54,7 +54,7 @@
     "moda"
    ],
    "de": 74.9,
-   "por": 49.0,
+   "por": 49,
    "nota": 4.8,
    "avaliacoes": 409,
    "vendidos": "+1000",
@@ -76,7 +76,7 @@
     "casa"
    ],
    "de": 135.77,
-   "por": 50.0,
+   "por": 50,
    "nota": 4.8,
    "avaliacoes": 6693,
    "vendidos": "+10 mil",
@@ -201,7 +201,7 @@
     "cuidados",
     "beleza"
    ],
-   "de": 137.0,
+   "de": 137,
    "por": 98.14,
    "nota": 4.9,
    "avaliacoes": 31242,
@@ -222,7 +222,7 @@
     "cuidados",
     "beleza"
    ],
-   "de": 119.0,
+   "de": 119,
    "por": 99.9,
    "nota": 4.8,
    "avaliacoes": 9492,
@@ -366,7 +366,7 @@
     "calcados",
     "moda"
    ],
-   "de": 119.0,
+   "de": 119,
    "por": 65.45,
    "nota": 4.8,
    "avaliacoes": 1267,
@@ -468,8 +468,8 @@
     "tecnologia",
     "presentes"
    ],
-   "de": 299.0,
-   "por": 120.0,
+   "de": 299,
+   "por": 120,
    "nota": 4.8,
    "avaliacoes": 54421,
    "vendidos": "+10 mil",
@@ -493,7 +493,7 @@
    ],
    "de": 36.99,
    "por": 29.59,
-   "nota": 5.0,
+   "nota": 5,
    "avaliacoes": 3756,
    "vendidos": "+10 mil",
    "vendidos_n": 10000,
@@ -595,8 +595,8 @@
     "beleza",
     "presentes"
    ],
-   "de": 230.0,
-   "por": 164.0,
+   "de": 230,
+   "por": 164,
    "nota": 4.8,
    "avaliacoes": 9380,
    "vendidos": "+100 mil",
@@ -616,7 +616,7 @@
     "beleza",
     "presentes"
    ],
-   "de": 1099.0,
+   "de": 1099,
    "por": 646.09,
    "nota": 4.9,
    "avaliacoes": 14512,
@@ -659,7 +659,7 @@
     "fitness",
     "presentes"
    ],
-   "de": 599.0,
+   "de": 599,
    "por": 202.82,
    "nota": 4.8,
    "avaliacoes": 1333,
@@ -723,7 +723,7 @@
     "beleza",
     "cuidados"
    ],
-   "de": 220.0,
+   "de": 220,
    "por": 110.72,
    "nota": 4.7,
    "vendidos": "+10 mil",
@@ -941,8 +941,8 @@
     "fitness",
     "moda"
    ],
-   "de": 149.0,
-   "por": 48.9,
+   "de": 149,
+   "por": 45.99,
    "vendidos": "+250 mil",
    "vendidos_n": 250000,
    "img": "https://http2.mlstatic.com/D_NQ_NP_899152-MLB113410235826_072026-O.webp",
@@ -1104,7 +1104,7 @@
    ],
    "de": 154.9,
    "por": 118.79,
-   "nota": 5.0,
+   "nota": 5,
    "avaliacoes": 212,
    "vendidos": "+1000",
    "vendidos_n": 1000,
@@ -1123,7 +1123,7 @@
     "tecnologia",
     "presentes"
    ],
-   "de": 266.0,
+   "de": 266,
    "por": 154.28,
    "nota": 4.8,
    "avaliacoes": 22283,
@@ -1145,7 +1145,7 @@
     "pets",
     "presentes"
    ],
-   "de": 99.0,
+   "de": 99,
    "por": 47.52,
    "nota": 4.6,
    "avaliacoes": 3038,
@@ -1186,7 +1186,7 @@
     "moda"
    ],
    "de": 149.9,
-   "por": 56.0,
+   "por": 56,
    "nota": 4.6,
    "vendidos": "+10 mil",
    "vendidos_n": 10000,
@@ -1224,8 +1224,8 @@
     "tecnologia",
     "presentes"
    ],
-   "de": 2699.0,
-   "por": 1499.0,
+   "de": 2699,
+   "por": 1499,
    "nota": 4.9,
    "vendidos": "+50 mil",
    "vendidos_n": 50000,
@@ -1323,7 +1323,7 @@
     "viagem",
     "bolsas"
    ],
-   "por": 55.0,
+   "por": 55,
    "nota": 4.8,
    "vendidos": "+10 mil",
    "vendidos_n": 10000,
@@ -1382,7 +1382,7 @@
     "bolsas",
     "moda"
    ],
-   "de": 85.0,
+   "de": 85,
    "por": 38.4,
    "nota": 4.9,
    "vendidos": "+5 mil",
@@ -1402,7 +1402,7 @@
     "bolsas",
     "moda"
    ],
-   "de": 189.0,
+   "de": 189,
    "por": 99.55,
    "nota": 4.9,
    "vendidos": "+1000",
@@ -1898,7 +1898,7 @@
     "moda"
    ],
    "de": 95.9,
-   "por": 56.0,
+   "por": 56,
    "nota": 4.8,
    "vendidos": "+50 mil",
    "vendidos_n": 50000,
@@ -2250,7 +2250,7 @@
     "presentes"
    ],
    "de": 442.22,
-   "por": 199.0,
+   "por": 199,
    "off": 55,
    "de_aprox": true,
    "nota": null,
@@ -2338,7 +2338,7 @@
    "cats": [
     "moda"
    ],
-   "de": 85.0,
+   "de": 85,
    "por": 53.55,
    "off": 37,
    "de_aprox": true,
@@ -2404,7 +2404,7 @@
    "cats": [
     "moda"
    ],
-   "de": 78.0,
+   "de": 78,
    "por": 57.6,
    "nota": 4.7,
    "vendidos": "+10 mil",
@@ -2425,7 +2425,7 @@
     "perfumes",
     "presentes"
    ],
-   "de": 599.0,
+   "de": 599,
    "por": 318.34,
    "nota": 4.8,
    "vendidos": "+50 mil",
@@ -2463,7 +2463,7 @@
    "cats": [
     "moda"
    ],
-   "de": 60.0,
+   "de": 60,
    "por": 50.4,
    "nota": 4.8,
    "vendidos": "+10 mil",
@@ -2579,7 +2579,7 @@
     "beleza"
    ],
    "de": null,
-   "por": 17.0,
+   "por": 17,
    "off": 66,
    "de_aprox": false,
    "nota": null,
@@ -2756,7 +2756,7 @@
     "cuidados"
    ],
    "de": 64.19,
-   "por": 35.9,
+   "por": 33.14,
    "nota": 4.9,
    "vendidos": "+250 mil",
    "vendidos_n": 250000,
@@ -2776,7 +2776,7 @@
     "cuidados"
    ],
    "de": 63.87,
-   "por": 33.0,
+   "por": 33,
    "nota": 4.9,
    "vendidos": "+100 mil",
    "vendidos_n": 100000,
@@ -2796,7 +2796,7 @@
     "cuidados",
     "presentes"
    ],
-   "de": 299.0,
+   "de": 299,
    "por": 139.99,
    "nota": 4.7,
    "vendidos": "+50 mil",
@@ -2817,7 +2817,7 @@
     "cuidados"
    ],
    "de": 79.9,
-   "por": 59.2,
+   "por": 58.76,
    "nota": 4.8,
    "vendidos": "+10 mil",
    "vendidos_n": 10000,
@@ -3073,7 +3073,7 @@
    "cats": [
     "moda"
    ],
-   "de": 387.0,
+   "de": 387,
    "por": 119.9,
    "nota": 4.9,
    "vendidos": "+10 mil",
@@ -3219,31 +3219,344 @@
    "add": "2026-12-18",
    "insta": false,
    "status": "ativa"
+  },
+  {
+   "n": 157,
+   "loja": "shopee",
+   "nome": "Gel para sobrancelha Brow Rise Ruby Rose",
+   "desc": "Gel que fixa e modela os fios da sobrancelha.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 19.99,
+   "por": 14.99,
+   "off": 25,
+   "nota": 4.91,
+   "avaliacoes": 15867,
+   "vendidos": "40 mil+ vendas",
+   "vendidos_n": 40000,
+   "img": "fotos/p157.webp",
+   "link": "https://s.shopee.com.br/9V3w6UmVrF",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 158,
+   "loja": "shopee",
+   "nome": "Kit 4 máscaras e bálsamos labiais hidratantes",
+   "desc": "Quatro máscaras e bálsamos para hidratar e tratar os lábios.",
+   "cats": [
+    "beleza",
+    "cuidados",
+    "presentes"
+   ],
+   "de": 88.64,
+   "por": 18.24,
+   "off": 79,
+   "nota": 4.92,
+   "avaliacoes": 9048,
+   "vendidos": "20 mil+ vendas",
+   "vendidos_n": 20000,
+   "img": "fotos/p158.webp",
+   "link": "https://s.shopee.com.br/5AuwwXTPN0",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 159,
+   "loja": "shopee",
+   "nome": "Body splash feminino Vai Te Viciar 200 ml",
+   "desc": "Body splash perfumado de 200 ml.",
+   "cats": [
+    "perfumes",
+    "presentes"
+   ],
+   "de": 59.9,
+   "por": 39.9,
+   "off": 33,
+   "nota": 4.93,
+   "avaliacoes": 532,
+   "vendidos": "1 mil+ vendas",
+   "vendidos_n": 1000,
+   "img": "fotos/p159.webp",
+   "link": "https://s.shopee.com.br/2LalZL4aog",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 160,
+   "loja": "shopee",
+   "nome": "Primer facial Smooth Blur Glass Ruby Rose",
+   "desc": "Primer que suaviza a textura e prepara a pele para a maquiagem.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 30.9,
+   "por": 9.89,
+   "off": 68,
+   "nota": 4.84,
+   "avaliacoes": 2719,
+   "vendidos": "6 mil+ vendas",
+   "vendidos_n": 6000,
+   "img": "fotos/p160.webp",
+   "link": "https://s.shopee.com.br/3qPZM6TgGW",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 161,
+   "loja": "shopee",
+   "nome": "Kit 3 blusas muscle tee 100% algodão",
+   "desc": "Três blusas muscle tee de algodão para o dia a dia.",
+   "cats": [
+    "moda"
+   ],
+   "de": 57.32,
+   "por": 47.99,
+   "off": 16,
+   "nota": 4.75,
+   "avaliacoes": 14322,
+   "vendidos": "20 mil+ vendas",
+   "vendidos_n": 20000,
+   "img": "fotos/p161.webp",
+   "link": "https://s.shopee.com.br/1qeUyMYN9q",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 162,
+   "loja": "shopee",
+   "nome": "Calça alfaiataria reta cintura alta",
+   "desc": "Calça de alfaiataria reta e elegante, cintura alta.",
+   "cats": [
+    "moda"
+   ],
+   "de": null,
+   "por": 58,
+   "nota": 4.81,
+   "avaliacoes": 5728,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "fotos/p162.webp",
+   "link": "https://s.shopee.com.br/1LiENWpVnP",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 163,
+   "loja": "shopee",
+   "nome": "Kit 4 sutiãs rendados com bojo push up",
+   "desc": "Quatro sutiãs de renda com bojo e efeito push up.",
+   "cats": [
+    "intima",
+    "moda"
+   ],
+   "de": 98.9,
+   "por": 61.9,
+   "off": 37,
+   "nota": 4.84,
+   "avaliacoes": 3945,
+   "vendidos": "7 mil+ vendas",
+   "vendidos_n": 7000,
+   "img": "fotos/p163.webp",
+   "link": "https://s.shopee.com.br/3qPZM8BH0P",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 164,
+   "loja": "shopee",
+   "nome": "Blusa regata de crepinho com detalhe na alça",
+   "desc": "Regata leve de crepinho com detalhe na alça.",
+   "cats": [
+    "moda"
+   ],
+   "de": 25.99,
+   "por": 20.54,
+   "off": 22,
+   "nota": 4.89,
+   "avaliacoes": 11280,
+   "vendidos": "20 mil+ vendas",
+   "vendidos_n": 20000,
+   "img": "fotos/p164.webp",
+   "link": "https://s.shopee.com.br/2LalZNhNn5",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 165,
+   "loja": "ml",
+   "nome": "Secador de cabelos Mondial 2000W SCN-01",
+   "desc": "Secador de 2000W para secar e modelar os fios.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 249,
+   "nota": 4.8,
+   "avaliacoes": 58241,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p165.webp",
+   "link": "https://meli.la/1RAB7YQ",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 166,
+   "loja": "ml",
+   "nome": "Creme hidratante corporal Cetaphil pele seca e sensível 453 g",
+   "desc": "Creme corporal para pele seca e sensível, hidratação de 48h.",
+   "cats": [
+    "cuidados"
+   ],
+   "de": 134.9,
+   "por": 89.99,
+   "nota": 4.9,
+   "avaliacoes": 87689,
+   "vendidos": "+250 mil",
+   "vendidos_n": 250000,
+   "img": "fotos/p166.webp",
+   "link": "https://meli.la/15GxfWp",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 167,
+   "loja": "ml",
+   "nome": "Kit 13 pincéis de maquiagem roxo",
+   "desc": "Kit com 13 pincéis para sombra, blush e base.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 26.16,
+   "por": 19,
+   "nota": 4.5,
+   "avaliacoes": 26215,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p167.webp",
+   "link": "https://meli.la/2SHcjj4",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 168,
+   "loja": "ml",
+   "nome": "Máscara de cílios Payot Boca Rosa volume instantâneo",
+   "desc": "Máscara de cílios preta com volume instantâneo.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 23.9,
+   "por": 19,
+   "nota": 4.7,
+   "avaliacoes": 5223,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p168.webp",
+   "link": "https://meli.la/1RM6hsL",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 169,
+   "loja": "ml",
+   "nome": "Kit 14 organizadores multiuso empilháveis",
+   "desc": "Gavetas organizadoras empilháveis para maquiagem, closet e casa.",
+   "cats": [
+    "organizacao",
+    "casa"
+   ],
+   "de": 139.9,
+   "por": 45.9,
+   "nota": 4.9,
+   "avaliacoes": 4475,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p169.webp",
+   "link": "https://meli.la/1Rtypxc",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 170,
+   "loja": "ml",
+   "nome": "Blusa muscle tee malha de algodão clássica",
+   "desc": "Blusa muscle tee de algodão, básica e chique.",
+   "cats": [
+    "moda"
+   ],
+   "de": 39.9,
+   "por": 27.92,
+   "nota": 4.8,
+   "avaliacoes": 8913,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p170.webp",
+   "link": "https://meli.la/19iFAEE",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 171,
+   "loja": "ml",
+   "nome": "Batom duo matte líquido e bala Lip Twice Ruby Rose",
+   "desc": "Batom duo: matte líquido de um lado e bala do outro.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 21.69,
+   "nota": 4.7,
+   "avaliacoes": 3212,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p171.webp",
+   "link": "https://meli.la/28oAG1x",
+   "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
   }
  ],
  "banners": [
   {
-   "img": "banners/2026-12-18_ofertas-do-dia.jpg",
-   "alt": "Ofertas imperdíveis de hoje, descontos de até 76%",
+   "img": "banners/2026-12-19_ofertas-do-dia.jpg",
+   "alt": "Ofertas imperdíveis de hoje, descontos de até 83%",
    "href": "#ofertas-do-dia"
   },
   {
-   "img": "banners/2026-12-18_presentes-ate-50.jpg",
+   "img": "banners/2026-12-19_presentes-ate-50.jpg",
    "alt": "Presentes de Natal e amigo secreto até R$ 50",
    "href": "#cat-ate50"
   },
   {
-   "img": "banners/2026-12-18_beleza.jpg",
-   "alt": "Autocuidado com desconto: beleza com até 76% OFF",
+   "img": "banners/2026-12-19_beleza.jpg",
+   "alt": "Autocuidado com desconto: beleza com até 83% OFF",
    "href": "#cat-beleza"
   },
   {
-   "img": "banners/2026-12-18_casa.jpg",
-   "alt": "Casa linda e organizada, achados com até 62% OFF",
+   "img": "banners/2026-12-19_casa.jpg",
+   "alt": "Casa linda e organizada, achados com até 67% OFF",
    "href": "#cat-casa"
   },
   {
-   "img": "banners/2026-12-18_queridinhos.jpg",
+   "img": "banners/2026-12-19_queridinhos.jpg",
    "alt": "Os queridinhos delas: mais vendidos",
    "href": "#mais-vendidos"
   }
