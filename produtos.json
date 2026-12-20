@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T11:30:00-03:00",
+ "atualizado": "2026-12-20T11:00:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -3409,7 +3409,7 @@
    "link": "https://meli.la/1RAB7YQ",
    "add": "2026-12-19",
    "insta": false,
-   "status": "ativa"
+   "status": "encerrada"
   },
   {
    "n": 166,
@@ -3420,7 +3420,7 @@
     "cuidados"
    ],
    "de": 134.9,
-   "por": 89.99,
+   "por": 74.49,
    "nota": 4.9,
    "avaliacoes": 87689,
    "vendidos": "+250 mil",
@@ -3460,7 +3460,7 @@
    "cats": [
     "beleza"
    ],
-   "de": 23.9,
+   "de": null,
    "por": 19,
    "nota": 4.7,
    "avaliacoes": 5223,
@@ -3522,7 +3522,7 @@
     "beleza"
    ],
    "de": null,
-   "por": 21.69,
+   "por": 21.9,
    "nota": 4.7,
    "avaliacoes": 3212,
    "vendidos": "+1000",
@@ -3530,6 +3530,322 @@
    "img": "fotos/p171.webp",
    "link": "https://meli.la/28oAG1x",
    "add": "2026-12-19",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 172,
+   "loja": "shopee",
+   "nome": "Sutiã invisível com bojo e costas nuas",
+   "desc": "Sutiã com bojo e costas nuas, ideal para decotes e vestidos.",
+   "cats": [
+    "lingerie",
+    "intima"
+   ],
+   "de": 35,
+   "por": 24.9,
+   "off": 29,
+   "nota": 4.8,
+   "avaliacoes": 17378,
+   "vendidos": "30 mil+ vendas",
+   "vendidos_n": 30000,
+   "img": "fotos/p172.webp",
+   "link": "https://s.shopee.com.br/8poGrBswJb",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 173,
+   "loja": "shopee",
+   "nome": "Calça jeans wide leg cargo cintura alta",
+   "desc": "Calça jeans wide leg cargo de cintura alta, moderna e confortável.",
+   "cats": [
+    "moda"
+   ],
+   "de": 129,
+   "por": 64.9,
+   "off": 50,
+   "nota": 4.9,
+   "avaliacoes": 2490,
+   "vendidos": "4 mil+ vendas",
+   "vendidos_n": 4000,
+   "img": "fotos/p173.webp",
+   "link": "https://s.shopee.com.br/60U5TzqXGd",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 174,
+   "loja": "shopee",
+   "nome": "Short cinta modeladora empina bumbum",
+   "desc": "Short modelador de cintura alta que afina e valoriza as curvas.",
+   "cats": [
+    "intima",
+    "moda"
+   ],
+   "de": 49.9,
+   "por": 29.9,
+   "off": 40,
+   "nota": 4.9,
+   "avaliacoes": 4785,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "fotos/p174.webp",
+   "link": "https://s.shopee.com.br/5LEOgmJ3k6",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 175,
+   "loja": "shopee",
+   "nome": "Vestido feminino Lovito para férias e verão",
+   "desc": "Vestido leve e fresquinho, perfeito para férias e dias quentes.",
+   "cats": [
+    "moda"
+   ],
+   "de": 59.5,
+   "por": 41.5,
+   "off": 30,
+   "nota": 4.6,
+   "avaliacoes": 557,
+   "vendidos": "200 mil+ vendas",
+   "vendidos_n": 200000,
+   "img": "fotos/p175.webp",
+   "link": "https://s.shopee.com.br/60U5U3Fn6l",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 176,
+   "loja": "shopee",
+   "nome": "Mini lanterna LED UV para unhas em gel",
+   "desc": "Mini cabine UV portátil com clipe para secar unhas em gel.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 43.99,
+   "por": 17.49,
+   "off": 60,
+   "nota": 4.9,
+   "avaliacoes": 1341,
+   "vendidos": "3 mil+ vendas",
+   "vendidos_n": 3000,
+   "img": "fotos/p176.webp",
+   "link": "https://s.shopee.com.br/9KkXS9d6em",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 177,
+   "loja": "shopee",
+   "nome": "Body wash &honey Melty gel de banho 500 ml",
+   "desc": "Gel de banho cremoso &honey com perfume delicioso.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 129.9,
+   "por": 99.9,
+   "off": 23,
+   "nota": 4.9,
+   "avaliacoes": 718,
+   "vendidos": "3 mil+ vendas",
+   "vendidos_n": 3000,
+   "img": "fotos/p177.webp",
+   "link": "https://s.shopee.com.br/8VBQScFoOt",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 178,
+   "loja": "shopee",
+   "nome": "Gorro de cetim extra longo para cabelo",
+   "desc": "Touca de cetim extra longa que protege cabelos longos e cacheados à noite.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 23.98,
+   "por": 11.99,
+   "off": 50,
+   "nota": 4.8,
+   "avaliacoes": 1042,
+   "vendidos": "3 mil+ vendas",
+   "vendidos_n": 3000,
+   "img": "fotos/p178.webp",
+   "link": "https://s.shopee.com.br/1CsL2GA2x",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 179,
+   "loja": "shopee",
+   "nome": "Kit Cachos Perfeitos shampoo, condicionador e máscara 3x300 g",
+   "desc": "Kit completo para cachos definidos e hidratados.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 105.9,
+   "por": 24.94,
+   "off": 76,
+   "nota": 4.8,
+   "avaliacoes": 5571,
+   "vendidos": "9 mil+ vendas",
+   "vendidos_n": 9000,
+   "img": "fotos/p179.webp",
+   "link": "https://s.shopee.com.br/2gDdVwnas2",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 180,
+   "loja": "ml",
+   "nome": "Kit 10 mini porta-joias de viagem com zíper",
+   "desc": "Estojinhos com zíper para guardar e levar joias sem embaraçar.",
+   "cats": [
+    "acessorios",
+    "organizacao",
+    "presentes"
+   ],
+   "de": 69.99,
+   "por": 65,
+   "nota": 4.9,
+   "avaliacoes": 793,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p180.webp",
+   "link": "https://meli.la/1fCba1Z",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 181,
+   "loja": "ml",
+   "nome": "Colar feminino prata 925 ponto de luz coração",
+   "desc": "Colar delicado de prata 925 com pingente de coração.",
+   "cats": [
+    "acessorios",
+    "presentes"
+   ],
+   "de": 34.9,
+   "por": 29.66,
+   "nota": 4.8,
+   "avaliacoes": 2205,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p181.webp",
+   "link": "https://meli.la/1jzVaMk",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 182,
+   "loja": "ml",
+   "nome": "Conjunto colar e brincos zircônia folheado a ouro",
+   "desc": "Conjunto de colar e brincos com zircônia, ótimo para presentear.",
+   "cats": [
+    "acessorios",
+    "presentes"
+   ],
+   "de": 89.99,
+   "por": 38.7,
+   "nota": 4.8,
+   "avaliacoes": 2265,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p182.webp",
+   "link": "https://meli.la/32SoPmh",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 183,
+   "loja": "ml",
+   "nome": "Óleo capilar Wella Oil Reflections 30 ml",
+   "desc": "Óleo capilar que dá brilho e maciez em segundos.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 30,
+   "nota": 4.8,
+   "avaliacoes": 6906,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p183.webp",
+   "link": "https://meli.la/2aRsmKP",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 184,
+   "loja": "ml",
+   "nome": "Máscara Kérastase Nutritive Masquintense 200 ml",
+   "desc": "Máscara de nutrição profunda para cabelos secos.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 399.9,
+   "por": 280.44,
+   "nota": 4.9,
+   "avaliacoes": 7491,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p184.webp",
+   "link": "https://meli.la/1xbHK9Q",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 185,
+   "loja": "ml",
+   "nome": "Revlon Uniq One leave-in 10 em 1 150 ml",
+   "desc": "Leave-in 10 em 1 que desembaraça, protege e dá brilho.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 127.09,
+   "por": 59.06,
+   "nota": 4.9,
+   "avaliacoes": 3008,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p185.webp",
+   "link": "https://meli.la/2bb1yWE",
+   "add": "2026-12-20",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 186,
+   "loja": "ml",
+   "nome": "Máscara de hidratação Morte Súbita Lola Cosmetics 450 g",
+   "desc": "Máscara de hidratação intensa queridinha das cacheadas e lisas.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 59.9,
+   "por": 35.05,
+   "nota": 4.9,
+   "avaliacoes": 33799,
+   "vendidos": "+100 mil",
+   "vendidos_n": 100000,
+   "img": "fotos/p186.webp",
+   "link": "https://meli.la/2gssGS9",
+   "add": "2026-12-20",
    "insta": false,
    "status": "ativa"
   }
