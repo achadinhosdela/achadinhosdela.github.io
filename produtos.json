@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T11:00:00-03:00",
+ "atualizado": "2026-12-21T11:00:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -3778,7 +3778,7 @@
     "beleza"
    ],
    "de": null,
-   "por": 30,
+   "por": 29.37,
    "nota": 4.8,
    "avaliacoes": 6906,
    "vendidos": "+50 mil",
@@ -3798,7 +3798,7 @@
     "beleza"
    ],
    "de": 399.9,
-   "por": 280.44,
+   "por": 282.54,
    "nota": 4.9,
    "avaliacoes": 7491,
    "vendidos": "+10 mil",
@@ -3838,7 +3838,7 @@
     "beleza"
    ],
    "de": 59.9,
-   "por": 35.05,
+   "por": 35.31,
    "nota": 4.9,
    "avaliacoes": 33799,
    "vendidos": "+100 mil",
@@ -3848,31 +3848,373 @@
    "add": "2026-12-20",
    "insta": false,
    "status": "ativa"
+  },
+  {
+   "n": 187,
+   "loja": "shopee",
+   "nome": "Protetor solar facial clareador Hidrabene FPS 70",
+   "desc": "Protetor facial com efeito clareador, toque seco e matte.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 59.9,
+   "por": 39.9,
+   "off": 33,
+   "nota": 4.92,
+   "avaliacoes": 95347,
+   "vendidos": "100 mil+ vendas",
+   "vendidos_n": 100000,
+   "img": "fotos/p187.webp",
+   "link": "https://s.shopee.com.br/7Ag4MRO5Sn",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 188,
+   "loja": "shopee",
+   "nome": "Máscara Ouro Marroquino efeito teia Fina Maria 500 g",
+   "desc": "Mega hidratação antifrizz com óleos de argan e marula.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 79.8,
+   "por": 39.9,
+   "off": 50,
+   "nota": 4.9,
+   "avaliacoes": 45373,
+   "vendidos": "80 mil+ vendas",
+   "vendidos_n": 80000,
+   "img": "fotos/p188.webp",
+   "link": "https://s.shopee.com.br/20xyCy30Wg",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 189,
+   "loja": "shopee",
+   "nome": "Kit Kokeshi Pele de Porcelana + Olhos de Gueixa",
+   "desc": "Dupla de creme facial e hidratante para a área dos olhos.",
+   "cats": [
+    "beleza",
+    "cuidados",
+    "presentes"
+   ],
+   "de": 56.9,
+   "por": 45.52,
+   "off": 20,
+   "nota": 4.91,
+   "avaliacoes": 95725,
+   "vendidos": "200 mil+ vendas",
+   "vendidos_n": 200000,
+   "img": "fotos/p189.webp",
+   "link": "https://s.shopee.com.br/6AnXAf8oiE",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 190,
+   "loja": "shopee",
+   "nome": "Hidratante labial Carmed (vários sabores)",
+   "desc": "Hidratante labial Carmed com efeito gloss, em vários sabores.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 22.59,
+   "por": 9.99,
+   "off": 56,
+   "nota": 4.93,
+   "avaliacoes": 83702,
+   "vendidos": "200 mil+ vendas",
+   "vendidos_n": 200000,
+   "img": "fotos/p190.webp",
+   "link": "https://s.shopee.com.br/80FBM0T2lY",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 191,
+   "loja": "shopee",
+   "nome": "Body splash árabe Ayra Primacial 100 ml",
+   "desc": "Body splash feminino de perfume floral.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 39.9,
+   "por": 17.7,
+   "off": 56,
+   "nota": 4.81,
+   "avaliacoes": 15839,
+   "vendidos": "30 mil+ vendas",
+   "vendidos_n": 30000,
+   "img": "fotos/p191.webp",
+   "link": "https://s.shopee.com.br/9pgpXPTZgD",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 192,
+   "loja": "shopee",
+   "nome": "Barbeador elétrico feminino 4 em 1 recarregável",
+   "desc": "Depilador portátil com cabeças para corpo, sobrancelha e nariz.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 60.0,
+   "por": 35.55,
+   "off": 41,
+   "nota": 4.8,
+   "avaliacoes": 11900,
+   "vendidos": "20 mil+ vendas",
+   "vendidos_n": 20000,
+   "img": "fotos/p192.webp",
+   "link": "https://s.shopee.com.br/3qPcOOLcuq",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 193,
+   "loja": "shopee",
+   "nome": "Calça pantalona de linho cintura alta com cinto",
+   "desc": "Pantalona fresquinha de linho, cintura alta e bolsos.",
+   "cats": [
+    "moda"
+   ],
+   "de": 99.99,
+   "por": 45.0,
+   "off": 55,
+   "nota": 4.79,
+   "avaliacoes": 21114,
+   "vendidos": "40 mil+ vendas",
+   "vendidos_n": 40000,
+   "img": "fotos/p193.webp",
+   "link": "https://s.shopee.com.br/4qI9aEr5S5",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 194,
+   "loja": "shopee",
+   "nome": "Kit S.O.S Hidratação Salon Line shampoo + condicionador 1 L",
+   "desc": "Kit litrão com óleo de rícino para hidratação intensa.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 73.5,
+   "por": 47.99,
+   "off": 35,
+   "nota": 4.92,
+   "avaliacoes": 49685,
+   "vendidos": "80 mil+ vendas",
+   "vendidos_n": 80000,
+   "img": "fotos/p194.webp",
+   "link": "https://s.shopee.com.br/4VfJBfmfxl",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 195,
+   "loja": "ml",
+   "nome": "Cílios para extensão 5D W volume egípcio Decemars",
+   "desc": "Fios para extensão de cílios 5D W, volume egípcio.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 60,
+   "por": 38.99,
+   "nota": 4.9,
+   "avaliacoes": 3100,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p195.webp",
+   "link": "https://meli.la/1EMUvxK",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 196,
+   "loja": "ml",
+   "nome": "Kit 4 gloss plump ChilliCake Fran by Franciny Ehlke",
+   "desc": "Kit com 4 gloss efeito plump e chaveiro.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": null,
+   "por": 25.8,
+   "nota": 4.8,
+   "avaliacoes": 1810,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p196.webp",
+   "link": "https://meli.la/2sM4pAh",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 197,
+   "loja": "ml",
+   "nome": "Batom Avon Ultra Color Matte FPS 30",
+   "desc": "Batom matte de longa duração com FPS 30.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 37.99,
+   "por": 24.69,
+   "nota": 4.7,
+   "avaliacoes": 445,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p197.webp",
+   "link": "https://meli.la/24qKpnB",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 198,
+   "loja": "ml",
+   "nome": "Gel para sobrancelhas Super Fluff B.two.b",
+   "desc": "Gel com cor para sobrancelhas, longa duração.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 126,
+   "por": 63.91,
+   "nota": 4.7,
+   "avaliacoes": 752,
+   "vendidos": "+1.000",
+   "vendidos_n": 1000,
+   "img": "fotos/p198.webp",
+   "link": "https://meli.la/1CPtyxM",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 199,
+   "loja": "ml",
+   "nome": "Kit Blindagem Poderosa Dapop + bruma fixadora matte",
+   "desc": "Fixador de maquiagem e bruma matte para a make durar mais.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 28.3,
+   "por": 25.75,
+   "nota": 4.8,
+   "avaliacoes": 7379,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p199.webp",
+   "link": "https://meli.la/179xcXB",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 200,
+   "loja": "ml",
+   "nome": "Perfume Floratta Flores Secretas O Boticário 75 ml",
+   "desc": "Colônia feminina floral O Boticário.",
+   "cats": [
+    "beleza",
+    "presentes",
+    "perfumes"
+   ],
+   "de": 174.9,
+   "por": 117.13,
+   "nota": 4.9,
+   "avaliacoes": 18020,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p200.webp",
+   "link": "https://meli.la/1f9kwHL",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 201,
+   "loja": "ml",
+   "nome": "Colônia Liz Flora O Boticário 100 ml",
+   "desc": "Desodorante colônia feminina Liz Flora.",
+   "cats": [
+    "beleza",
+    "presentes",
+    "perfumes"
+   ],
+   "de": 114.9,
+   "por": 104.0,
+   "nota": 4.9,
+   "avaliacoes": 14585,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p201.webp",
+   "link": "https://meli.la/1sfTDEW",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 202,
+   "loja": "ml",
+   "nome": "Perfume feminino Touti My Soul floral frutado 100 ml",
+   "desc": "Perfume feminino floral frutado de 100 ml.",
+   "cats": [
+    "beleza",
+    "presentes",
+    "perfumes"
+   ],
+   "de": 149.9,
+   "por": 122.99,
+   "nota": 4.7,
+   "avaliacoes": 1962,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p202.webp",
+   "link": "https://meli.la/1Z3ARdY",
+   "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
   }
  ],
  "banners": [
   {
-   "img": "banners/2026-12-19_ofertas-do-dia.jpg",
+   "img": "banners/2026-12-21_ofertas-do-dia.jpg",
    "alt": "Ofertas imperdíveis de hoje, descontos de até 83%",
    "href": "#ofertas-do-dia"
   },
   {
-   "img": "banners/2026-12-19_presentes-ate-50.jpg",
+   "img": "banners/2026-12-21_presentes-ate-50.jpg",
    "alt": "Presentes de Natal e amigo secreto até R$ 50",
    "href": "#cat-ate50"
   },
   {
-   "img": "banners/2026-12-19_beleza.jpg",
+   "img": "banners/2026-12-21_beleza.jpg",
    "alt": "Autocuidado com desconto: beleza com até 83% OFF",
    "href": "#cat-beleza"
   },
   {
-   "img": "banners/2026-12-19_casa.jpg",
+   "img": "banners/2026-12-21_casa.jpg",
    "alt": "Casa linda e organizada, achados com até 67% OFF",
    "href": "#cat-casa"
   },
   {
-   "img": "banners/2026-12-19_queridinhos.jpg",
+   "img": "banners/2026-12-21_queridinhos.jpg",
    "alt": "Os queridinhos delas: mais vendidos",
    "href": "#mais-vendidos"
   }
