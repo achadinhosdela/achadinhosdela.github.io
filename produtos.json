@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T11:00:00-03:00",
+ "atualizado": "2026-12-22T11:00:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -3968,7 +3968,7 @@
     "beleza",
     "cuidados"
    ],
-   "de": 60.0,
+   "de": 60,
    "por": 35.55,
    "off": 41,
    "nota": 4.8,
@@ -3990,7 +3990,7 @@
     "moda"
    ],
    "de": 99.99,
-   "por": 45.0,
+   "por": 45,
    "off": 55,
    "nota": 4.79,
    "avaliacoes": 21114,
@@ -4135,8 +4135,8 @@
     "presentes",
     "perfumes"
    ],
-   "de": 174.9,
-   "por": 117.13,
+   "de": 129.9,
+   "por": 119.5,
    "nota": 4.9,
    "avaliacoes": 18020,
    "vendidos": "+50 mil",
@@ -4157,8 +4157,8 @@
     "presentes",
     "perfumes"
    ],
-   "de": 114.9,
-   "por": 104.0,
+   "de": null,
+   "por": 114.78,
    "nota": 4.9,
    "avaliacoes": 14585,
    "vendidos": "+50 mil",
@@ -4188,6 +4188,292 @@
    "img": "fotos/p202.webp",
    "link": "https://meli.la/1Z3ARdY",
    "add": "2026-12-21",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 203,
+   "loja": "ml",
+   "nome": "Vestido curto de alfaiataria tomara que caia",
+   "desc": "Vestido curto de alfaiataria, elegante para festas e eventos.",
+   "cats": [
+    "moda"
+   ],
+   "de": 99.99,
+   "por": 59.98,
+   "nota": 4.8,
+   "avaliacoes": 523,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p203.webp",
+   "link": "https://meli.la/1CtmpRX",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 204,
+   "loja": "ml",
+   "nome": "Vestido longo com alças e detalhe nas costas",
+   "desc": "Vestido longo leve com detalhe charmoso nas costas.",
+   "cats": [
+    "moda"
+   ],
+   "de": 89.9,
+   "por": 53.94,
+   "nota": 4.7,
+   "avaliacoes": 6086,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p204.webp",
+   "link": "https://meli.la/2mUkvre",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 205,
+   "loja": "ml",
+   "nome": "Maiô transpassado modelador com compressão leve",
+   "desc": "Maiô transpassado que modela a cintura com compressão leve.",
+   "cats": [
+    "moda"
+   ],
+   "de": 151.9,
+   "por": 68.99,
+   "nota": 4.9,
+   "avaliacoes": 4802,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p205.webp",
+   "link": "https://meli.la/18Pd2bo",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 206,
+   "loja": "ml",
+   "nome": "Biquíni com bojo e fio duplo",
+   "desc": "Biquíni com bojo e calcinha de fio duplo para praia e piscina.",
+   "cats": [
+    "moda"
+   ],
+   "de": 69.99,
+   "por": 43.99,
+   "nota": 4.6,
+   "avaliacoes": 916,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p206.webp",
+   "link": "https://meli.la/2iFKhKj",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 207,
+   "loja": "ml",
+   "nome": "Bolsa feminina transversal pequena com alça ajustável",
+   "desc": "Bolsa pequena transversal, prática para o dia a dia.",
+   "cats": [
+    "bolsas",
+    "acessorios",
+    "presentes"
+   ],
+   "de": 69,
+   "por": 41,
+   "nota": 4.8,
+   "avaliacoes": 86,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p207.webp",
+   "link": "https://meli.la/2228eYB",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 208,
+   "loja": "ml",
+   "nome": "Protetor solar facial com cor FPS 70 L'Oréal Paris efeito make up 30 g",
+   "desc": "Protetor com cor de alta cobertura que já funciona como base.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 70.76,
+   "por": 46.53,
+   "nota": 4.9,
+   "avaliacoes": 16766,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p208.webp",
+   "link": "https://meli.la/2GNZw2L",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 209,
+   "loja": "ml",
+   "nome": "Sérum facial Eucerin Anti-Pigment Dual antimanchas 30 ml",
+   "desc": "Sérum antimanchas e anti-idade com thiamidol e ácido hialurônico.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 225,
+   "por": 213.75,
+   "nota": 4.8,
+   "avaliacoes": 36580,
+   "vendidos": "+100 mil",
+   "vendidos_n": 100000,
+   "img": "fotos/p209.webp",
+   "link": "https://meli.la/1Y4XM2n",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 210,
+   "loja": "ml",
+   "nome": "Protetor solar facial Eucerin Pigment Control cor média FPS 70 50 ml",
+   "desc": "Protetor antimanchas com cor, proteção UVA, UVB e luz visível.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 129.9,
+   "por": 73.64,
+   "nota": 4.8,
+   "avaliacoes": 25768,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p210.webp",
+   "link": "https://meli.la/1ULx6VR",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 211,
+   "loja": "ml",
+   "nome": "Vestido curto de alfaiataria com cinto",
+   "desc": "Vestido curto estilo alfaiataria com cinto, chique e versátil.",
+   "cats": [
+    "moda"
+   ],
+   "de": 189.99,
+   "por": 64.51,
+   "nota": 4.7,
+   "avaliacoes": 10336,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p211.webp",
+   "link": "https://meli.la/1PCaJ8g",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 212,
+   "loja": "ml",
+   "nome": "Vestido longo cavado com fenda lateral e bolso",
+   "desc": "Vestido longo fresquinho com fenda lateral e bolsos.",
+   "cats": [
+    "moda"
+   ],
+   "de": 119.9,
+   "por": 59.99,
+   "nota": 4.8,
+   "avaliacoes": 3614,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p212.webp",
+   "link": "https://meli.la/2QLYCwc",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 213,
+   "loja": "ml",
+   "nome": "Vestido midi florido camponesa acinturado",
+   "desc": "Vestido midi florido e leve, acinturado, estilo camponesa.",
+   "cats": [
+    "moda"
+   ],
+   "de": 76.9,
+   "por": 63.05,
+   "nota": 4.8,
+   "avaliacoes": 1330,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p213.webp",
+   "link": "https://meli.la/1ncMhF5",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 214,
+   "loja": "ml",
+   "nome": "Trikini kit 3 peças: biquíni + short",
+   "desc": "Conjunto de praia com top, calcinha e short.",
+   "cats": [
+    "moda"
+   ],
+   "de": 78.99,
+   "por": 43.41,
+   "nota": 4.8,
+   "avaliacoes": 2892,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p214.webp",
+   "link": "https://meli.la/2GCtgkd",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 215,
+   "loja": "ml",
+   "nome": "Saída de praia de tricô",
+   "desc": "Saída de praia em tricô, leve e elegante.",
+   "cats": [
+    "moda"
+   ],
+   "de": 65,
+   "por": 39.19,
+   "nota": 4.8,
+   "avaliacoes": 2768,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p215.webp",
+   "link": "https://meli.la/3239UBb",
+   "add": "2026-12-22",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 216,
+   "loja": "ml",
+   "nome": "Kit 4 baby doll estampados",
+   "desc": "Kit com 4 conjuntos de pijama baby doll estampados.",
+   "cats": [
+    "moda",
+    "intima"
+   ],
+   "de": 120,
+   "por": 53.9,
+   "nota": 4.3,
+   "avaliacoes": 5302,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p216.webp",
+   "link": "https://meli.la/1h1SyUr",
+   "add": "2026-12-22",
    "insta": false,
    "status": "ativa"
   }
