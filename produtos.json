@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:00:00-03:00",
+ "atualizado": "2026-12-23T08:40:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -12,7 +12,7 @@
     "moda"
    ],
    "de": 69.99,
-   "por": 32.9,
+   "por": 34.99,
    "nota": 4.1,
    "avaliacoes": 341,
    "vendidos": "+1000",
@@ -75,7 +75,7 @@
     "beleza",
     "casa"
    ],
-   "de": 135.77,
+   "de": null,
    "por": 50,
    "nota": 4.8,
    "avaliacoes": 6693,
@@ -139,7 +139,7 @@
     "moda"
    ],
    "de": 38.9,
-   "por": 31.19,
+   "por": 31.99,
    "nota": 4.8,
    "avaliacoes": 2982,
    "vendidos": "+10 mil",
@@ -554,7 +554,7 @@
     "moda"
    ],
    "de": 139.88,
-   "por": 94.99,
+   "por": 99.99,
    "nota": 4.9,
    "avaliacoes": 5762,
    "vendidos": "+10 mil",
@@ -660,7 +660,7 @@
     "presentes"
    ],
    "de": 599,
-   "por": 202.82,
+   "por": 213.39,
    "nota": 4.8,
    "avaliacoes": 1333,
    "vendidos": "+5 mil",
@@ -4220,7 +4220,7 @@
     "moda"
    ],
    "de": 89.9,
-   "por": 53.94,
+   "por": 54.9,
    "nota": 4.7,
    "avaliacoes": 6086,
    "vendidos": "+10 mil",
@@ -4240,7 +4240,7 @@
     "moda"
    ],
    "de": 151.9,
-   "por": 68.99,
+   "por": 78.9,
    "nota": 4.9,
    "avaliacoes": 4802,
    "vendidos": "+10 mil",
@@ -4282,7 +4282,7 @@
     "presentes"
    ],
    "de": 69,
-   "por": 41,
+   "por": 42.09,
    "nota": 4.8,
    "avaliacoes": 86,
    "vendidos": "+5 mil",
@@ -4323,8 +4323,8 @@
     "beleza",
     "cuidados"
    ],
-   "de": 225,
-   "por": 213.75,
+   "de": 222,
+   "por": 210.9,
    "nota": 4.8,
    "avaliacoes": 36580,
    "vendidos": "+100 mil",
@@ -4365,7 +4365,7 @@
     "moda"
    ],
    "de": 189.99,
-   "por": 64.51,
+   "por": 57,
    "nota": 4.7,
    "avaliacoes": 10336,
    "vendidos": "+10 mil",
@@ -4425,7 +4425,7 @@
     "moda"
    ],
    "de": 78.99,
-   "por": 43.41,
+   "por": 50,
    "nota": 4.8,
    "avaliacoes": 2892,
    "vendidos": "+10 mil",
@@ -4466,7 +4466,7 @@
     "intima"
    ],
    "de": 120,
-   "por": 53.9,
+   "por": 52.28,
    "nota": 4.3,
    "avaliacoes": 5302,
    "vendidos": "+10 mil",
@@ -4476,31 +4476,358 @@
    "add": "2026-12-22",
    "insta": false,
    "status": "ativa"
+  },
+  {
+   "n": 217,
+   "loja": "ml",
+   "nome": "Kit 13 pincéis de maquiagem roxo",
+   "desc": "Pincéis para base, sombra e blush, macios e práticos para levar na necessaire.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 21.99,
+   "nota": 4.5,
+   "avaliacoes": 26659,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p217.webp",
+   "link": "https://meli.la/2SHcjj4",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 218,
+   "loja": "ml",
+   "nome": "Gloss Franboesa Fran by Franciny Ehlke com chaveiro",
+   "desc": "Gloss vermelho efeito molhado com mosquetão para pendurar na bolsa.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 50,
+   "por": 19,
+   "nota": 4.8,
+   "avaliacoes": 2828,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p218.webp",
+   "link": "https://meli.la/1RBmYA7",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 219,
+   "loja": "ml",
+   "nome": "Kit Amend seca sem frizz + acidificante",
+   "desc": "Dupla queridinha para cabelo sem frizz e com brilho.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 125.27,
+   "por": 68.5,
+   "nota": 4.9,
+   "avaliacoes": 8744,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p219.webp",
+   "link": "https://meli.la/2HHZuNi",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 220,
+   "loja": "ml",
+   "nome": "Máscara Elseve Collagen Lifter L'Oréal 300 g",
+   "desc": "Efeito teia com peptídeos de colágeno: reconstrói a fibra e dá volume.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 50.27,
+   "por": 27.39,
+   "nota": 4.9,
+   "avaliacoes": 12722,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p220.webp",
+   "link": "https://meli.la/1WKfwdU",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 221,
+   "loja": "ml",
+   "nome": "Óleo capilar Pantene queratina milagrosa 95 ml",
+   "desc": "Finalizador com queratina para brilho e pontas protegidas.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 33.84,
+   "por": 29.9,
+   "nota": 4.9,
+   "avaliacoes": 15181,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p221.webp",
+   "link": "https://meli.la/19msJVS",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 222,
+   "loja": "ml",
+   "nome": "Leave-in Zacca hidratante antifrizz 150 g",
+   "desc": "Hidrata, controla o frizz e deixa o cabelo macio.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 89.9,
+   "por": 69.9,
+   "nota": 4.8,
+   "avaliacoes": 619,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p222.webp",
+   "link": "https://meli.la/2QzmE39",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 223,
+   "loja": "ml",
+   "nome": "Kit 2 blusas femininas manga assimétrica",
+   "desc": "Blusas elegantes de manga assimétrica para o dia a dia.",
+   "cats": [
+    "moda"
+   ],
+   "de": 59.99,
+   "por": 41.99,
+   "nota": 4.7,
+   "avaliacoes": 7152,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p223.webp",
+   "link": "https://meli.la/1FWxU7x",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 224,
+   "loja": "ml",
+   "nome": "Kit 4 blusas um ombro só franzidas",
+   "desc": "Blusas de manga única com franzido, elegantes e versáteis.",
+   "cats": [
+    "moda"
+   ],
+   "de": 99.99,
+   "por": 68.9,
+   "nota": 4.7,
+   "avaliacoes": 2742,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p224.webp",
+   "link": "https://meli.la/22vwyMZ",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 225,
+   "loja": "ml",
+   "nome": "Blusa de tule transparente manga longa",
+   "desc": "Segunda pele de tule para sobrepor e montar looks.",
+   "cats": [
+    "moda"
+   ],
+   "de": 36.77,
+   "por": 26.47,
+   "nota": 4.8,
+   "avaliacoes": 13707,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p225.webp",
+   "link": "https://meli.la/2DwPCvM",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 226,
+   "loja": "ml",
+   "nome": "Short saia jeans cintura alta com lycra",
+   "desc": "Short saia jeans com elastano, confortável e com caimento bonito.",
+   "cats": [
+    "moda"
+   ],
+   "de": 89.9,
+   "por": 47,
+   "nota": 4.7,
+   "avaliacoes": 9987,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p226.webp",
+   "link": "https://meli.la/2nYGMvK",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 227,
+   "loja": "ml",
+   "nome": "Saia cargo cintura alta com lycra",
+   "desc": "Saia cargo com bolsos e lycra que valoriza o corpo.",
+   "cats": [
+    "moda"
+   ],
+   "de": 79.9,
+   "por": 49.9,
+   "nota": 4.7,
+   "avaliacoes": 14174,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p227.webp",
+   "link": "https://meli.la/1yA1tzc",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 228,
+   "loja": "ml",
+   "nome": "Legging capri modeladora segunda pele",
+   "desc": "Capri de microfibra modeladora para treino e dia a dia.",
+   "cats": [
+    "fitness",
+    "moda"
+   ],
+   "de": 58.25,
+   "por": 49.51,
+   "nota": 4.8,
+   "avaliacoes": 2857,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p228.webp",
+   "link": "https://meli.la/2NXRE7V",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 229,
+   "loja": "ml",
+   "nome": "Saia envelope longa transpassada de amarrar",
+   "desc": "Saia longa regulável de amarrar, também em plus size.",
+   "cats": [
+    "moda"
+   ],
+   "de": 74,
+   "por": 31.75,
+   "nota": 4.6,
+   "avaliacoes": 1659,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p229.webp",
+   "link": "https://meli.la/2PoyGoj",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 230,
+   "loja": "ml",
+   "nome": "Kit 3 calças legging flare bailarina",
+   "desc": "Flare boca de sino de cós alto, kit com 3 cores.",
+   "cats": [
+    "fitness",
+    "moda"
+   ],
+   "de": 78.99,
+   "por": 64.99,
+   "nota": 4.4,
+   "avaliacoes": 1116,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p230.webp",
+   "link": "https://meli.la/2Lk5mLy",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 231,
+   "loja": "ml",
+   "nome": "Macacão longo pantalona com amarração",
+   "desc": "Macacão pantalona elegante para festas e ocasiões especiais.",
+   "cats": [
+    "moda"
+   ],
+   "de": 99.9,
+   "por": 72.92,
+   "nota": 4.8,
+   "avaliacoes": 1625,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p231.webp",
+   "link": "https://meli.la/1DQozpu",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 232,
+   "loja": "ml",
+   "nome": "Macaquinho vestido frente única com cinto",
+   "desc": "Vestido com short embutido, frente única e cinto de argola.",
+   "cats": [
+    "moda"
+   ],
+   "de": 78.9,
+   "por": 69.9,
+   "nota": 4.7,
+   "avaliacoes": 489,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p232.webp",
+   "link": "https://meli.la/1gm9C5L",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
   }
  ],
  "banners": [
   {
-   "img": "banners/2026-12-21_ofertas-do-dia.jpg",
+   "img": "banners/2026-12-23_ofertas-do-dia.jpg",
    "alt": "Ofertas imperdíveis de hoje, descontos de até 83%",
    "href": "#ofertas-do-dia"
   },
   {
-   "img": "banners/2026-12-21_presentes-ate-50.jpg",
+   "img": "banners/2026-12-23_presentes-ate-50.jpg",
    "alt": "Presentes de Natal e amigo secreto até R$ 50",
    "href": "#cat-ate50"
   },
   {
-   "img": "banners/2026-12-21_beleza.jpg",
+   "img": "banners/2026-12-23_beleza.jpg",
    "alt": "Autocuidado com desconto: beleza com até 83% OFF",
    "href": "#cat-beleza"
   },
   {
-   "img": "banners/2026-12-21_casa.jpg",
+   "img": "banners/2026-12-23_casa.jpg",
    "alt": "Casa linda e organizada, achados com até 67% OFF",
    "href": "#cat-casa"
   },
   {
-   "img": "banners/2026-12-21_queridinhos.jpg",
+   "img": "banners/2026-12-23_queridinhos.jpg",
    "alt": "Os queridinhos delas: mais vendidos",
    "href": "#mais-vendidos"
   }
