@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T14:30:00-03:00",
+ "atualizado": "2026-12-23T11:50:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -5181,6 +5181,299 @@
    "vendidos_n": 10000,
    "img": "fotos/p250.webp",
    "link": "https://meli.la/1YPsRCH",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 251,
+   "loja": "shopee",
+   "nome": "Sérum Celimax The Vita-A Retinal Shot 15 ml",
+   "desc": "Sérum firmador com retinal para rotina noturna de skincare.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 220,
+   "por": 136.5,
+   "off": 38,
+   "nota": 5,
+   "avaliacoes": 48307,
+   "vendidos": "100 mil+ vendas",
+   "vendidos_n": 100000,
+   "img": "fotos/p251.webp",
+   "link": "https://s.shopee.com.br/7fcOLNbe3I",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 252,
+   "loja": "shopee",
+   "nome": "Sérum leave-in Elseve Liso dos Sonhos L'Oréal 100 ml",
+   "desc": "Leave-in ativado pelo calor, efeito liso e antifrizz.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 61.79,
+   "por": 37.9,
+   "off": 39,
+   "nota": 5,
+   "avaliacoes": 12356,
+   "vendidos": "20 mil+ vendas",
+   "vendidos_n": 20000,
+   "img": "fotos/p252.webp",
+   "link": "https://s.shopee.com.br/7KzXwlcujG",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 253,
+   "loja": "shopee",
+   "nome": "Caneta de sobrancelha fio a fio 4 pontas à prova d’água",
+   "desc": "Preenche falhas com efeito de fios naturais.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 17.98,
+   "nota": 4.7,
+   "avaliacoes": 50102,
+   "vendidos": "100 mil+ vendas",
+   "vendidos_n": 100000,
+   "img": "fotos/p253.webp",
+   "link": "https://s.shopee.com.br/7pvoXgb0iL",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 254,
+   "loja": "shopee",
+   "nome": "Sutiã tomara que caia com fecho frontal e bojo removível",
+   "desc": "Sem alças, fecho frontal ajustável em 3 níveis.",
+   "cats": [
+    "lingerie",
+    "intima"
+   ],
+   "de": null,
+   "por": 38.98,
+   "nota": 4.8,
+   "avaliacoes": 9257,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "fotos/p254.webp",
+   "link": "https://s.shopee.com.br/5frJxj0aiZ",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 255,
+   "loja": "shopee",
+   "nome": "Cinta modeladora bore suplex alta compressão",
+   "desc": "Modelador sem bojo com alça reforçada, redutor de medidas.",
+   "cats": [
+    "lingerie",
+    "intima"
+   ],
+   "de": null,
+   "por": 32.7,
+   "nota": 4.8,
+   "avaliacoes": 33311,
+   "vendidos": "60 mil+ vendas",
+   "vendidos_n": 60000,
+   "img": "fotos/p255.webp",
+   "link": "https://s.shopee.com.br/6AnaYdyghg",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 256,
+   "loja": "shopee",
+   "nome": "Tênis meia feminino calce fácil slip on",
+   "desc": "Tênis leve tipo meia, confortável para o dia a dia.",
+   "cats": [
+    "calcados"
+   ],
+   "de": 59.9,
+   "por": 32.9,
+   "off": 45,
+   "nota": 4.7,
+   "avaliacoes": 224970,
+   "vendidos": "400 mil+ vendas",
+   "vendidos_n": 400000,
+   "img": "fotos/p256.webp",
+   "link": "https://s.shopee.com.br/6VQQxFxQ1m",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 257,
+   "loja": "shopee",
+   "nome": "Sandália rasteira gladiadora com tachas e fivela",
+   "desc": "Rasteira com tachas douradas e prateadas e tira no tornozelo.",
+   "cats": [
+    "calcados"
+   ],
+   "de": 100,
+   "por": 42.89,
+   "off": 57,
+   "nota": 4.9,
+   "avaliacoes": 7863,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "fotos/p257.webp",
+   "link": "https://s.shopee.com.br/6L70kwy3Ml",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 258,
+   "loja": "shopee",
+   "nome": "Babuche feminino com pingentes 2 em 1",
+   "desc": "Babuche leve e macio com tira traseira e pingentes.",
+   "cats": [
+    "calcados"
+   ],
+   "de": 59.99,
+   "por": 29.99,
+   "off": 50,
+   "nota": 4.8,
+   "avaliacoes": 11458,
+   "vendidos": "20 mil+ vendas",
+   "vendidos_n": 20000,
+   "img": "fotos/p258.webp",
+   "link": "https://s.shopee.com.br/60UAMKzK2f",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 259,
+   "loja": "ml",
+   "nome": "Alicate de cutícula Mundial 777 Professional inox",
+   "desc": "Alicate profissional de aço inox para manicure.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 59,
+   "por": 36.5,
+   "nota": 4.9,
+   "avaliacoes": 28189,
+   "vendidos": "+250 mil",
+   "vendidos_n": 250000,
+   "img": "fotos/p259.webp",
+   "link": "https://meli.la/2a7ieG3",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 260,
+   "loja": "ml",
+   "nome": "Hidratante NIVEA Beleza Radiante Cuidado Intenso 400 ml",
+   "desc": "Hidratação profunda por 48h para áreas ressecadas.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 26.99,
+   "por": 18.13,
+   "nota": 4.9,
+   "avaliacoes": 23637,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p260.webp",
+   "link": "https://meli.la/2Y7SMim",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 261,
+   "loja": "ml",
+   "nome": "Expositor de perfumes e cosméticos 3 andares",
+   "desc": "Organizador em degraus para perfumes e maquiagem.",
+   "cats": [
+    "organizacao",
+    "casa"
+   ],
+   "de": null,
+   "por": 29.8,
+   "nota": 4.9,
+   "avaliacoes": 4540,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p261.webp",
+   "link": "https://meli.la/2jBKmLY",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 262,
+   "loja": "ml",
+   "nome": "Porta-joias 3 camadas em couro verde",
+   "desc": "Caixa de joias com três andares e divisórias.",
+   "cats": [
+    "acessorios",
+    "presentes",
+    "organizacao"
+   ],
+   "de": 149.99,
+   "por": 104.99,
+   "nota": 4.9,
+   "avaliacoes": 6187,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p262.webp",
+   "link": "https://meli.la/13NHpzF",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 263,
+   "loja": "ml",
+   "nome": "Kit 14 pares de brincos pérola e zircônia",
+   "desc": "Brincos minimalistas para combinar no dia a dia.",
+   "cats": [
+    "acessorios",
+    "presentes"
+   ],
+   "de": 36.9,
+   "por": 19.89,
+   "nota": 4.5,
+   "avaliacoes": 2394,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p263.webp",
+   "link": "https://meli.la/33ChcnS",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 264,
+   "loja": "ml",
+   "nome": "Kit 3 piercings de titânio ponto de luz",
+   "desc": "Piercings com zircônia para conch e labret.",
+   "cats": [
+    "acessorios"
+   ],
+   "de": 54.9,
+   "por": 29.64,
+   "nota": 4.8,
+   "avaliacoes": 1996,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p264.webp",
+   "link": "https://meli.la/27RcWHF",
    "add": "2026-12-23",
    "insta": false,
    "status": "ativa"
