@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T08:40:00-03:00",
+ "atualizado": "2026-12-23T14:30:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -4495,7 +4495,7 @@
    "link": "https://meli.la/2SHcjj4",
    "add": "2026-12-23",
    "insta": false,
-   "status": "ativa"
+   "status": "encerrada"
   },
   {
    "n": 218,
@@ -4800,6 +4800,387 @@
    "vendidos_n": 1000,
    "img": "fotos/p232.webp",
    "link": "https://meli.la/1gm9C5L",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 233,
+   "loja": "ml",
+   "nome": "Sapatilha mule Beira Rio bico fino",
+   "desc": "Mule de bico fino, leve e confortável para o dia a dia.",
+   "cats": [
+    "calcados",
+    "moda"
+   ],
+   "de": 68,
+   "por": 48.7,
+   "nota": 4.9,
+   "avaliacoes": 261,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p233.webp",
+   "link": "https://meli.la/2i2yV2d",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 234,
+   "loja": "ml",
+   "nome": "Sapatilha mocassim bico quadrado conforto",
+   "desc": "Mocassim feminino de bico quadrado, macio e fácil de combinar.",
+   "cats": [
+    "calcados",
+    "moda"
+   ],
+   "de": 78.9,
+   "por": 44.9,
+   "nota": 4.6,
+   "avaliacoes": 13082,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p234.webp",
+   "link": "https://meli.la/1xjuq3Q",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 235,
+   "loja": "ml",
+   "nome": "Sapatilha Modare ortopédica confortável",
+   "desc": "Sapatilha com palmilha anatômica para quem passa o dia em pé.",
+   "cats": [
+    "calcados",
+    "moda"
+   ],
+   "de": 159,
+   "por": 75,
+   "nota": 4.8,
+   "avaliacoes": 555,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p235.webp",
+   "link": "https://meli.la/2aQDWcP",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 236,
+   "loja": "ml",
+   "nome": "Scarpin Vizzano salto médio fino",
+   "desc": "Scarpin clássico de salto médio, macio para trabalho e festas.",
+   "cats": [
+    "calcados",
+    "moda",
+    "presentes"
+   ],
+   "de": 98.08,
+   "por": 77.16,
+   "nota": 4.9,
+   "avaliacoes": 319,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p236.webp",
+   "link": "https://meli.la/33yKDRY",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 237,
+   "loja": "ml",
+   "nome": "Scarpin salto alto taça com tiras cruzadas",
+   "desc": "Salto taça geométrico com tiras cruzadas, elegante e firme.",
+   "cats": [
+    "calcados",
+    "moda"
+   ],
+   "de": 99.99,
+   "por": 78.99,
+   "nota": 4.8,
+   "avaliacoes": 3514,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p237.webp",
+   "link": "https://meli.la/2yqqDGJ",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 238,
+   "loja": "ml",
+   "nome": "Viseira turbante dupla face UV50+",
+   "desc": "Viseira estilo turbante com proteção solar para praia e piscina.",
+   "cats": [
+    "acessorios",
+    "moda",
+    "presentes"
+   ],
+   "de": null,
+   "por": 29.1,
+   "nota": 4.8,
+   "avaliacoes": 880,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p238.webp",
+   "link": "https://meli.la/16hyMke",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 239,
+   "loja": "ml",
+   "nome": "Sutiã plus size base cruzada com bojo",
+   "desc": "Sutiã reforçado com base cruzada, do P ao 56.",
+   "cats": [
+    "intima",
+    "lingerie",
+    "moda"
+   ],
+   "de": 49.99,
+   "por": 37.37,
+   "nota": 4.5,
+   "avaliacoes": 55360,
+   "vendidos": "+250 mil",
+   "vendidos_n": 250000,
+   "img": "fotos/p239.webp",
+   "link": "https://meli.la/1sDs9ct",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 240,
+   "loja": "ml",
+   "nome": "Caneta de cutícula Lumisorris 3 em 1",
+   "desc": "Hidrata cutículas e unhas com aplicação prática em caneta.",
+   "cats": [
+    "beleza",
+    "cuidados",
+    "presentes"
+   ],
+   "de": 39.9,
+   "por": 36.3,
+   "nota": 4.3,
+   "avaliacoes": 3229,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p240.webp",
+   "link": "https://meli.la/1K5sYLt",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 241,
+   "loja": "ml",
+   "nome": "Cabine Sun 5 UV LED 48W para unhas em gel",
+   "desc": "Cabine bivolt para secar esmalte em gel e alongamento.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 68.9,
+   "por": 45.9,
+   "nota": 4.8,
+   "avaliacoes": 9903,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p241.webp",
+   "link": "https://meli.la/1bwLqax",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 242,
+   "loja": "ml",
+   "nome": "Esmalte em gel X&D Premium 15 ml",
+   "desc": "Esmalte em gel de alta pigmentação para unhas duradouras.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 39.39,
+   "por": 19.99,
+   "nota": 4.7,
+   "avaliacoes": 3460,
+   "vendidos": "+500",
+   "vendidos_n": 500,
+   "img": "fotos/p242.webp",
+   "link": "https://meli.la/2FurNrm",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 243,
+   "loja": "ml",
+   "nome": "Kit 10 esmaltes em gel polygel",
+   "desc": "Kit com 10 cores de esmalte em gel para mãos e pés.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 69.99,
+   "por": 52.99,
+   "nota": 4.7,
+   "avaliacoes": 5509,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p243.webp",
+   "link": "https://meli.la/34iUfi4",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 244,
+   "loja": "ml",
+   "nome": "Lixadeira elétrica de unha profissional",
+   "desc": "Motor de lixa para manicure e pedicure em casa.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 44.9,
+   "por": 35.47,
+   "nota": 4.5,
+   "avaliacoes": 976,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p244.webp",
+   "link": "https://meli.la/2jCh6M8",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 245,
+   "loja": "ml",
+   "nome": "Prancha cerâmica Taiff Profissional 180°",
+   "desc": "Prancha de cerâmica que alisa rápido e chega a 180 °C.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 169.99,
+   "por": 116.25,
+   "nota": 4.9,
+   "avaliacoes": 15433,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p245.webp",
+   "link": "https://meli.la/22mumFk",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 246,
+   "loja": "ml",
+   "nome": "Escova secadora Philco PES19SG bivolt",
+   "desc": "Seca e modela os fios ao mesmo tempo, bivolt.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 193.48,
+   "por": 159.27,
+   "nota": 4.8,
+   "avaliacoes": 14941,
+   "vendidos": "+50 mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p246.webp",
+   "link": "https://meli.la/2xfs7AN",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 247,
+   "loja": "ml",
+   "nome": "Creme depilatório Botica Brasil 240 g",
+   "desc": "Depilação corporal sem dor em cerca de 15 minutos.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": null,
+   "por": 31.91,
+   "nota": 4.6,
+   "avaliacoes": 7779,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p247.webp",
+   "link": "https://meli.la/1rb86k4",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 248,
+   "loja": "ml",
+   "nome": "Depilador Philips Satinelli BRE229 rosa",
+   "desc": "Depilador elétrico bivolt que remove pelos pela raiz.",
+   "cats": [
+    "beleza",
+    "cuidados",
+    "presentes"
+   ],
+   "de": 324.88,
+   "por": 185,
+   "nota": 4.8,
+   "avaliacoes": 4403,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p248.webp",
+   "link": "https://meli.la/2akUom3",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 249,
+   "loja": "ml",
+   "nome": "Sérum Lisinha Telocapil pós-depilação",
+   "desc": "Sérum que ajuda a reduzir pelos corporais e acalma a pele.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 147,
+   "por": 39.28,
+   "nota": 4.7,
+   "avaliacoes": 1357,
+   "vendidos": "+5 mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p249.webp",
+   "link": "https://meli.la/1HZ1285",
+   "add": "2026-12-23",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 250,
+   "loja": "ml",
+   "nome": "Panela de cera quente elétrica Termocera",
+   "desc": "Aquecedor de cera para depilação em casa.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 69.99,
+   "por": 40.9,
+   "nota": 4.7,
+   "avaliacoes": 5860,
+   "vendidos": "+10 mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p250.webp",
+   "link": "https://meli.la/1YPsRCH",
    "add": "2026-12-23",
    "insta": false,
    "status": "ativa"
