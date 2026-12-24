@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T11:50:00-03:00",
+ "atualizado": "2026-12-24T07:40:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -5194,9 +5194,8 @@
     "beleza",
     "cuidados"
    ],
-   "de": 220,
+   "de": null,
    "por": 136.5,
-   "off": 38,
    "nota": 5,
    "avaliacoes": 48307,
    "vendidos": "100 mil+ vendas",
@@ -5299,8 +5298,8 @@
     "calcados"
    ],
    "de": 59.9,
-   "por": 32.9,
-   "off": 45,
+   "por": 39.9,
+   "off": 33,
    "nota": 4.7,
    "avaliacoes": 224970,
    "vendidos": "400 mil+ vendas",
@@ -5361,8 +5360,8 @@
    "cats": [
     "beleza"
    ],
-   "de": 59,
-   "por": 36.5,
+   "de": 44.99,
+   "por": 30.93,
    "nota": 4.9,
    "avaliacoes": 28189,
    "vendidos": "+250 mil",
@@ -5426,7 +5425,7 @@
     "organizacao"
    ],
    "de": 149.99,
-   "por": 104.99,
+   "por": 142.49,
    "nota": 4.9,
    "avaliacoes": 6187,
    "vendidos": "+5 mil",
@@ -5447,7 +5446,7 @@
     "presentes"
    ],
    "de": 36.9,
-   "por": 19.89,
+   "por": 19.9,
    "nota": 4.5,
    "avaliacoes": 2394,
    "vendidos": "+5 mil",
@@ -5477,31 +5476,435 @@
    "add": "2026-12-23",
    "insta": false,
    "status": "ativa"
+  },
+  {
+   "n": 265,
+   "loja": "shopee",
+   "nome": "Short listrado cintura alta com cinto",
+   "desc": "Malha crepe com elastano, bolsos e cinto incluso.",
+   "cats": [
+    "moda"
+   ],
+   "de": 80.0,
+   "por": 24.99,
+   "off": 69,
+   "nota": 4.9,
+   "avaliacoes": 4900,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "fotos/p265.webp",
+   "link": "https://s.shopee.com.br/3BA0KJTwpA",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 266,
+   "loja": "shopee",
+   "nome": "Short liso de malha crepe com cinto",
+   "desc": "Alfaiataria cintura alta, elegante e casual.",
+   "cats": [
+    "moda"
+   ],
+   "de": 100.0,
+   "por": 25.99,
+   "off": 74,
+   "nota": 4.8,
+   "avaliacoes": 1400,
+   "vendidos": "3 mil+ vendas",
+   "vendidos_n": 3000,
+   "img": "fotos/p266.webp",
+   "link": "https://s.shopee.com.br/70MitMawNl",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 267,
+   "loja": "shopee",
+   "nome": "Kit 5 calcinhas fio dental fio duplo",
+   "desc": "Lingerie confortável em kit com 5 peças.",
+   "cats": [
+    "intima",
+    "lingerie"
+   ],
+   "de": 59.9,
+   "por": 37.9,
+   "off": 37,
+   "nota": 4.5,
+   "avaliacoes": 28100,
+   "vendidos": "60 mil+ vendas",
+   "vendidos_n": 60000,
+   "img": "fotos/p267.webp",
+   "link": "https://s.shopee.com.br/50beVh4YLw",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 268,
+   "loja": "shopee",
+   "nome": "Bermuda social de linho rústico com bolso",
+   "desc": "Bermuda elegante e fresquinha para o verão.",
+   "cats": [
+    "moda"
+   ],
+   "de": 99.99,
+   "por": 33.99,
+   "off": 66,
+   "nota": 4.8,
+   "avaliacoes": 6500,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "fotos/p268.webp",
+   "link": "https://s.shopee.com.br/6q3Ih4FAn0",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 269,
+   "loja": "shopee",
+   "nome": "Calça wide leg jeans marmorizada cintura alta",
+   "desc": "Jeans 100% algodão, modelagem ampla e confortável.",
+   "cats": [
+    "moda"
+   ],
+   "de": 129.99,
+   "por": 58.99,
+   "off": 55,
+   "nota": 4.8,
+   "avaliacoes": 80100,
+   "vendidos": "100 mil+ vendas",
+   "vendidos_n": 100000,
+   "img": "fotos/p269.webp",
+   "link": "https://s.shopee.com.br/8AYgHWW5zW",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 270,
+   "loja": "shopee",
+   "nome": "Short plus size de alfaiataria com botão forrado",
+   "desc": "Short elegante para o verão, do 46 ao plus.",
+   "cats": [
+    "moda"
+   ],
+   "de": 69.99,
+   "por": 24.99,
+   "off": 64,
+   "nota": 4.8,
+   "avaliacoes": 5000,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "fotos/p270.webp",
+   "link": "https://s.shopee.com.br/70MitOaXuD",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 271,
+   "loja": "shopee",
+   "nome": "Cera em bastão IKT 75 g anti frizz",
+   "desc": "Wax stick para baby hair e fios rebeldes.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 69.0,
+   "por": 16.98,
+   "off": 75,
+   "nota": 4.9,
+   "avaliacoes": 3600,
+   "vendidos": "8 mil+ vendas",
+   "vendidos_n": 8000,
+   "img": "fotos/p271.webp",
+   "link": "https://s.shopee.com.br/gSfLlKF63",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 272,
+   "loja": "shopee",
+   "nome": "Pó banana fixador translúcido Fenzza",
+   "desc": "Pó solto finalizador que sela a maquiagem.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 24.25,
+   "por": 13.39,
+   "off": 45,
+   "nota": 4.9,
+   "avaliacoes": 8100,
+   "vendidos": "10 mil+ vendas",
+   "vendidos_n": 10000,
+   "img": "fotos/p272.webp",
+   "link": "https://s.shopee.com.br/9pguGc7ggB",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 273,
+   "loja": "shopee",
+   "nome": "Cílios cluster olho de gato ultra volumosos",
+   "desc": "Faixa fina e leve, fácil para iniciantes.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 37.76,
+   "por": 9.82,
+   "off": 74,
+   "nota": 4.8,
+   "avaliacoes": 128,
+   "vendidos": "468 vendas",
+   "vendidos_n": 468,
+   "img": "fotos/p273.webp",
+   "link": "https://s.shopee.com.br/4fyo77n0ls",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 274,
+   "loja": "shopee",
+   "nome": "Kit 2 tônicos Rapunzel Lola Cosmetics 250 ml",
+   "desc": "Tônico capilar para crescimento e fios mais fortes.",
+   "cats": [
+    "beleza",
+    "cuidados",
+    "presentes"
+   ],
+   "de": 159.9,
+   "por": 59.89,
+   "off": 63,
+   "nota": 4.9,
+   "avaliacoes": 1000,
+   "vendidos": "2 mil+ vendas",
+   "vendidos_n": 2000,
+   "img": "fotos/p274.webp",
+   "link": "https://s.shopee.com.br/5frLIshElj",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 275,
+   "loja": "ml",
+   "nome": "Kit 12 scrunchies de cetim cores sortidas",
+   "desc": "Xuxinhas de cetim que não marcam nem quebram os fios.",
+   "cats": [
+    "acessorios",
+    "presentes"
+   ],
+   "de": 34.99,
+   "por": 21.99,
+   "nota": 4.8,
+   "avaliacoes": 531,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p275.webp",
+   "link": "https://meli.la/1BYztfH",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 276,
+   "loja": "ml",
+   "nome": "Kit maquiagem Bride Fran by Franciny Ehlke",
+   "desc": "Blush, gloss e iluminador em kit presenteável.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": null,
+   "por": 35.55,
+   "nota": 4.9,
+   "avaliacoes": 481,
+   "vendidos": "+5mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p276.webp",
+   "link": "https://meli.la/2kMesdW",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 277,
+   "loja": "ml",
+   "nome": "Kit Fran Choco Eyes: máscara de cílios + lápis",
+   "desc": "Rímel e lápis marrom by Franciny Ehlke.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": null,
+   "por": 24.0,
+   "nota": 4.7,
+   "avaliacoes": 808,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p277.webp",
+   "link": "https://meli.la/2Jp1q4w",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 278,
+   "loja": "ml",
+   "nome": "Kit design de sobrancelha completo com henna",
+   "desc": "Kit iniciante Makiaj com henna e acessórios.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 72.98,
+   "por": 39.99,
+   "nota": 4.7,
+   "avaliacoes": 3810,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p278.webp",
+   "link": "https://meli.la/2oNHwAt",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 279,
+   "loja": "ml",
+   "nome": "Organizador de maquiagem acrílico 2 andares",
+   "desc": "Porta-cosméticos transparente para banheiro ou penteadeira.",
+   "cats": [
+    "organizacao",
+    "casa",
+    "beleza"
+   ],
+   "de": 82.9,
+   "por": 34.15,
+   "nota": 4.8,
+   "avaliacoes": 379,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p279.webp",
+   "link": "https://meli.la/22Vx4D9",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 280,
+   "loja": "ml",
+   "nome": "Organizador giratório 360° Vittak para batons",
+   "desc": "Acrílico ajustável para maquiagem e cosméticos.",
+   "cats": [
+    "organizacao",
+    "beleza",
+    "presentes"
+   ],
+   "de": 58.8,
+   "por": 46.9,
+   "nota": 4.8,
+   "avaliacoes": 8035,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p280.webp",
+   "link": "https://meli.la/29gSEaU",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 281,
+   "loja": "ml",
+   "nome": "Base Mate Real Filter Fran by Franciny Ehlke",
+   "desc": "Base matte de alta cobertura, 1º mais vendido em bases.",
+   "cats": [
+    "beleza"
+   ],
+   "de": null,
+   "por": 37.0,
+   "nota": 4.9,
+   "avaliacoes": 3786,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p281.webp",
+   "link": "https://meli.la/1guUU1T",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 282,
+   "loja": "ml",
+   "nome": "Pó compacto translúcido Boca Rosa Jujuba",
+   "desc": "Pó compacto que controla o brilho com acabamento natural.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 69.9,
+   "por": 41.42,
+   "nota": 4.8,
+   "avaliacoes": 1979,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p282.webp",
+   "link": "https://meli.la/2oP7Mq6",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 283,
+   "loja": "ml",
+   "nome": "Paleta Ruby Rose Glass Glam blush e sombra Honor",
+   "desc": "Tons brilhantes e matte para rosto e olhos.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": null,
+   "por": 24.48,
+   "nota": 4.8,
+   "avaliacoes": 1069,
+   "vendidos": "+5mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p283.webp",
+   "link": "https://meli.la/2CJPY4G",
+   "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
   }
  ],
  "banners": [
   {
-   "img": "banners/2026-12-23_ofertas-do-dia.jpg",
+   "img": "banners/2026-12-24_ofertas-do-dia.jpg",
    "alt": "Ofertas imperdíveis de hoje, descontos de até 83%",
    "href": "#ofertas-do-dia"
   },
   {
-   "img": "banners/2026-12-23_presentes-ate-50.jpg",
+   "img": "banners/2026-12-24_presentes-ate-50.jpg",
    "alt": "Presentes de Natal e amigo secreto até R$ 50",
    "href": "#cat-ate50"
   },
   {
-   "img": "banners/2026-12-23_beleza.jpg",
+   "img": "banners/2026-12-24_beleza.jpg",
    "alt": "Autocuidado com desconto: beleza com até 83% OFF",
    "href": "#cat-beleza"
   },
   {
-   "img": "banners/2026-12-23_casa.jpg",
+   "img": "banners/2026-12-24_casa.jpg",
    "alt": "Casa linda e organizada, achados com até 67% OFF",
    "href": "#cat-casa"
   },
   {
-   "img": "banners/2026-12-23_queridinhos.jpg",
+   "img": "banners/2026-12-24_queridinhos.jpg",
    "alt": "Os queridinhos delas: mais vendidos",
    "href": "#mais-vendidos"
   }
