@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T07:40:00-03:00",
+ "atualizado": "2026-12-30T13:55:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -5878,6 +5878,293 @@
    "img": "fotos/p283.webp",
    "link": "https://meli.la/2CJPY4G",
    "add": "2026-12-24",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 284,
+   "loja": "ml",
+   "nome": "NIVEA Loção Deo-Hidratante Corporal Milk 400 ml",
+   "desc": "Hidratação de 72h para pele seca a extrasseca.",
+   "cats": [
+    "cuidados",
+    "beleza"
+   ],
+   "de": 39.9,
+   "por": 29.99,
+   "nota": 4.9,
+   "avaliacoes": 37755,
+   "vendidos": "+250mil",
+   "vendidos_n": 250000,
+   "img": "fotos/p284.webp",
+   "link": "https://meli.la/1GTkotR",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 285,
+   "loja": "ml",
+   "nome": "Gloss labial Ruby Rose The Glossier Blow efeito espelhado",
+   "desc": "Brilho intenso com efeito espelhado nos lábios.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": null,
+   "por": 22.77,
+   "nota": 4.9,
+   "avaliacoes": 1992,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p285.webp",
+   "link": "https://meli.la/2GExwhD",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 286,
+   "loja": "ml",
+   "nome": "Glosslicious Kit Fran by Franciny Ehlke (3 gloss)",
+   "desc": "Kit com 3 gloss de 5 ml em caixinha presenteável.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 59.99,
+   "por": 37.79,
+   "nota": 4.9,
+   "avaliacoes": 39159,
+   "vendidos": "+100mil",
+   "vendidos_n": 100000,
+   "img": "fotos/p286.webp",
+   "link": "https://meli.la/2tQWysg",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 287,
+   "loja": "ml",
+   "nome": "Trio de esponjas Macrilan EP26 para pó, corretivo e base",
+   "desc": "Três formatos para aplicar e esfumar a maquiagem.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 24.9,
+   "por": 20.98,
+   "nota": 4.9,
+   "avaliacoes": 2602,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p287.webp",
+   "link": "https://meli.la/1RNqbj1",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 288,
+   "loja": "ml",
+   "nome": "Kit 240 tufinhos de cílios para extensão mix 9–14 mm",
+   "desc": "Kit para iniciantes com cola, selante e pinça.",
+   "cats": [
+    "beleza"
+   ],
+   "de": 70.0,
+   "por": 33.6,
+   "nota": 4.8,
+   "avaliacoes": 3549,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p288.webp",
+   "link": "https://meli.la/2iSaqjv",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 289,
+   "loja": "ml",
+   "nome": "Perfume árabe Sabah Al Ward Al Wataniah feminino EDP 100 ml",
+   "desc": "Floral oriental com notas de frutas vermelhas, rosa e baunilha.",
+   "cats": [
+    "perfumes",
+    "beleza",
+    "presentes"
+   ],
+   "de": 209.0,
+   "por": 101.0,
+   "nota": 4.7,
+   "avaliacoes": 16205,
+   "vendidos": "+50mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p289.webp",
+   "link": "https://meli.la/1oSGxvJ",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 290,
+   "loja": "ml",
+   "nome": "Kit 3 necessaires impermeáveis organizadoras",
+   "desc": "Translúcidas, para cosméticos e mala de viagem.",
+   "cats": [
+    "bolsas",
+    "organizacao",
+    "viagem"
+   ],
+   "de": 35.99,
+   "por": 30.99,
+   "nota": 4.9,
+   "avaliacoes": 7148,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p290.webp",
+   "link": "https://meli.la/2ykt2zp",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 291,
+   "loja": "ml",
+   "nome": "Saia longa plissada cintura alta",
+   "desc": "Saia leve e fluida com cós elástico.",
+   "cats": [
+    "moda"
+   ],
+   "de": 28.7,
+   "por": 27.26,
+   "nota": 4.5,
+   "avaliacoes": 3788,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p291.webp",
+   "link": "https://meli.la/1oUiSmf",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 292,
+   "loja": "ml",
+   "nome": "Saia midi de linho com botões encapados",
+   "desc": "Saia elegante com bolsos e botões encapados.",
+   "cats": [
+    "moda"
+   ],
+   "de": null,
+   "por": 78.93,
+   "nota": 4.9,
+   "avaliacoes": 3060,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p292.webp",
+   "link": "https://meli.la/1F1JAvs",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 293,
+   "loja": "ml",
+   "nome": "Short saia alfaiataria curto com fenda",
+   "desc": "Short saia com zíper lateral e fenda frontal.",
+   "cats": [
+    "moda"
+   ],
+   "de": 59.99,
+   "por": 39.79,
+   "nota": 4.7,
+   "avaliacoes": 1638,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p293.webp",
+   "link": "https://meli.la/33jbndQ",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 294,
+   "loja": "ml",
+   "nome": "Vestido Paty suplex colado manga única",
+   "desc": "Vestido curto em suplex com manga única ampla.",
+   "cats": [
+    "moda"
+   ],
+   "de": 60.0,
+   "por": 39.99,
+   "nota": 4.7,
+   "avaliacoes": 5086,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p294.webp",
+   "link": "https://meli.la/16ddAyA",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 295,
+   "loja": "ml",
+   "nome": "Vestido midi de crepe e viscose com alcinha",
+   "desc": "Vestido midi soltinho com recorte no busto.",
+   "cats": [
+    "moda"
+   ],
+   "de": 125.86,
+   "por": 78.9,
+   "nota": 4.9,
+   "avaliacoes": 1065,
+   "vendidos": "+5mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p295.webp",
+   "link": "https://meli.la/2BdaZT9",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 296,
+   "loja": "ml",
+   "nome": "Vestido longo plus size casual com fenda",
+   "desc": "Vestido longo estampado de manga curta.",
+   "cats": [
+    "moda"
+   ],
+   "de": 78.9,
+   "por": 58.9,
+   "nota": 4.8,
+   "avaliacoes": 3759,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p296.webp",
+   "link": "https://meli.la/2oJRr7t",
+   "add": "2026-12-30",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 297,
+   "loja": "ml",
+   "nome": "Maiô suplex poliamida premium com alças de pérola",
+   "desc": "Maiô com transpassado frontal e bojo.",
+   "cats": [
+    "moda"
+   ],
+   "de": 120.0,
+   "por": 69.91,
+   "nota": 4.8,
+   "avaliacoes": 3151,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p297.webp",
+   "link": "https://meli.la/1vMNk4Z",
+   "add": "2026-12-30",
    "insta": false,
    "status": "ativa"
   }
