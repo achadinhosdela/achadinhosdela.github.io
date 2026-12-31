@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T13:55:00-03:00",
+ "atualizado": "2026-12-31T07:50:00-03:00",
  "cupons": [],
  "produtos": [
   {
@@ -5890,8 +5890,8 @@
     "cuidados",
     "beleza"
    ],
-   "de": 39.9,
-   "por": 29.99,
+   "de": null,
+   "por": 28.9,
    "nota": 4.9,
    "avaliacoes": 37755,
    "vendidos": "+250mil",
@@ -5952,8 +5952,8 @@
    "cats": [
     "beleza"
    ],
-   "de": 24.9,
-   "por": 20.98,
+   "de": null,
+   "por": 20.99,
    "nota": 4.9,
    "avaliacoes": 2602,
    "vendidos": "+10mil",
@@ -6167,31 +6167,359 @@
    "add": "2026-12-30",
    "insta": false,
    "status": "ativa"
+  },
+  {
+   "n": 298,
+   "loja": "ml",
+   "nome": "Protetor solar facial antioleosidade Anthelios La Roche-Posay FPS 80 40 g",
+   "desc": "Toque seco e alta proteção para pele oleosa.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 120.9,
+   "por": 85.6,
+   "nota": 4.9,
+   "avaliacoes": 47446,
+   "vendidos": "+250mil",
+   "vendidos_n": 250000,
+   "img": "fotos/p298.webp",
+   "link": "https://meli.la/1P1WzCX",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 299,
+   "loja": "ml",
+   "nome": "Gel de limpeza facial CeraVe pele oleosa com ceramidas e niacinamida 454 g",
+   "desc": "Limpa sem ressecar e respeita a barreira da pele.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": 126.9,
+   "por": 83.93,
+   "nota": 4.9,
+   "avaliacoes": 167837,
+   "vendidos": "+100mil",
+   "vendidos_n": 100000,
+   "img": "fotos/p299.webp",
+   "link": "https://meli.la/1iQTR3h",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 300,
+   "loja": "ml",
+   "nome": "Gloss Liphoney Mel Fran by Franciny Ehlke",
+   "desc": "Gloss com brilho e toque de mel.",
+   "cats": [
+    "beleza",
+    "presentes"
+   ],
+   "de": 69.99,
+   "por": 19.01,
+   "nota": 4.8,
+   "avaliacoes": 23117,
+   "vendidos": "+100mil",
+   "vendidos_n": 100000,
+   "img": "fotos/p300.webp",
+   "link": "https://meli.la/175PkxD",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 301,
+   "loja": "ml",
+   "nome": "Sérum facial Principia NC-10 niacinamida 10% + zinco 30 ml",
+   "desc": "Controla oleosidade e uniformiza o tom da pele.",
+   "cats": [
+    "beleza",
+    "cuidados"
+   ],
+   "de": null,
+   "por": 27.12,
+   "nota": 4.8,
+   "avaliacoes": 18204,
+   "vendidos": "+100mil",
+   "vendidos_n": 100000,
+   "img": "fotos/p301.webp",
+   "link": "https://meli.la/1C242CZ",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 302,
+   "loja": "ml",
+   "nome": "Conjunto colar, brincos e pulseira folheado a ouro",
+   "desc": "Kit de semijoias pronto para presentear.",
+   "cats": [
+    "acessorios",
+    "presentes"
+   ],
+   "de": 69.0,
+   "por": 48.4,
+   "nota": 4.9,
+   "avaliacoes": 974,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p302.webp",
+   "link": "https://meli.la/2goxWUP",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 303,
+   "loja": "ml",
+   "nome": "Bolsa feminina pequena de ombro estampa vintage café",
+   "desc": "Bolsa leve de ombro com estampa vintage.",
+   "cats": [
+    "bolsas"
+   ],
+   "de": 73.0,
+   "por": 42.0,
+   "nota": 4.6,
+   "avaliacoes": 1264,
+   "vendidos": "+5mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p303.webp",
+   "link": "https://meli.la/2ihV6pX",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 304,
+   "loja": "ml",
+   "nome": "Blusa regata gola boba suplex premium",
+   "desc": "Regata elegante de suplex com gola boba.",
+   "cats": [
+    "moda"
+   ],
+   "de": 89.9,
+   "por": 33.9,
+   "nota": 4.6,
+   "avaliacoes": 416,
+   "vendidos": "+1000",
+   "vendidos_n": 1000,
+   "img": "fotos/p304.webp",
+   "link": "https://meli.la/2dzdojA",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 305,
+   "loja": "ml",
+   "nome": "Kimono feminino listrado manga curta",
+   "desc": "Kimono leve listrado para o verão.",
+   "cats": [
+    "moda"
+   ],
+   "de": 109.9,
+   "por": 74.99,
+   "nota": 4.7,
+   "avaliacoes": 59,
+   "vendidos": "+100",
+   "vendidos_n": 100,
+   "img": "fotos/p305.webp",
+   "link": "https://meli.la/1vjiw5Z",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 306,
+   "loja": "ml",
+   "nome": "Porta-joias de acrílico rosa com 3 gavetas e 20 compartimentos",
+   "desc": "Organiza brincos, anéis e colares à vista.",
+   "cats": [
+    "organizacao",
+    "acessorios",
+    "presentes"
+   ],
+   "de": null,
+   "por": 44.0,
+   "nota": 4.8,
+   "avaliacoes": 1358,
+   "vendidos": "+5mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p306.webp",
+   "link": "https://meli.la/1yPyCWg",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 307,
+   "loja": "ml",
+   "nome": "Maiô modelador com bojo que disfarça a barriga",
+   "desc": "Maiô body com bojo e efeito modelador.",
+   "cats": [
+    "moda"
+   ],
+   "de": null,
+   "por": 99.0,
+   "nota": 4.5,
+   "avaliacoes": 3097,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p307.webp",
+   "link": "https://meli.la/2sBePYy",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 308,
+   "loja": "ml",
+   "nome": "Vestido longo casual com botões e bojo",
+   "desc": "Vestido longo leve com botões frontais e bojo.",
+   "cats": [
+    "moda"
+   ],
+   "de": 78.9,
+   "por": 56.0,
+   "nota": 4.4,
+   "avaliacoes": 5335,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p308.webp",
+   "link": "https://meli.la/1zgRuBN",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 309,
+   "loja": "ml",
+   "nome": "Kit trio de brincos prata 925 com zircônia",
+   "desc": "Três pares delicados: redondo, coração e estrela.",
+   "cats": [
+    "acessorios",
+    "presentes"
+   ],
+   "de": 37.9,
+   "por": 28.8,
+   "nota": 4.8,
+   "avaliacoes": 3706,
+   "vendidos": "+10mil",
+   "vendidos_n": 10000,
+   "img": "fotos/p309.webp",
+   "link": "https://meli.la/1zNFnCx",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 310,
+   "loja": "ml",
+   "nome": "Blusa muscle tee manga morcego social",
+   "desc": "Blusa social soltinha de manga morcego.",
+   "cats": [
+    "moda"
+   ],
+   "de": 34.9,
+   "por": 27.97,
+   "nota": 4.8,
+   "avaliacoes": 13930,
+   "vendidos": "+50mil",
+   "vendidos_n": 50000,
+   "img": "fotos/p310.webp",
+   "link": "https://meli.la/1ejwJ5k",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 311,
+   "loja": "ml",
+   "nome": "Conjunto kimono + short estampa tropical",
+   "desc": "Conjunto de verão com kimono e short estampados.",
+   "cats": [
+    "moda"
+   ],
+   "de": null,
+   "por": 78.9,
+   "nota": 4.8,
+   "avaliacoes": 2398,
+   "vendidos": "+5mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p311.webp",
+   "link": "https://meli.la/2p1deS9",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 312,
+   "loja": "ml",
+   "nome": "Biquíni cortininha de amarração suplex com bojo",
+   "desc": "Biquíni de amarração com bojo, em suplex.",
+   "cats": [
+    "moda"
+   ],
+   "de": 48.98,
+   "por": 39.9,
+   "nota": 4.5,
+   "avaliacoes": 1152,
+   "vendidos": "+5mil",
+   "vendidos_n": 5000,
+   "img": "fotos/p312.webp",
+   "link": "https://meli.la/2EyssHg",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
+  },
+  {
+   "n": 313,
+   "loja": "ml",
+   "nome": "Calça alfaiataria wide leg cintura alta",
+   "desc": "Calça social pantalona de cintura alta.",
+   "cats": [
+    "moda"
+   ],
+   "de": 73.9,
+   "por": 49.9,
+   "nota": 4.7,
+   "avaliacoes": 30769,
+   "vendidos": "+100mil",
+   "vendidos_n": 100000,
+   "img": "fotos/p313.webp",
+   "link": "https://meli.la/1LWNHVZ",
+   "add": "2026-12-31",
+   "insta": false,
+   "status": "ativa"
   }
  ],
  "banners": [
   {
-   "img": "banners/2026-12-24_ofertas-do-dia.jpg",
+   "img": "banners/2026-12-31_ofertas-do-dia.jpg",
    "alt": "Ofertas imperdíveis de hoje, descontos de até 83%",
    "href": "#ofertas-do-dia"
   },
   {
-   "img": "banners/2026-12-24_presentes-ate-50.jpg",
-   "alt": "Presentes de Natal e amigo secreto até R$ 50",
+   "img": "banners/2026-12-31_presentes-ate-50.jpg",
+   "alt": "Presentes e mimos de Ano Novo até R$ 50",
    "href": "#cat-ate50"
   },
   {
-   "img": "banners/2026-12-24_beleza.jpg",
+   "img": "banners/2026-12-31_beleza.jpg",
    "alt": "Autocuidado com desconto: beleza com até 83% OFF",
    "href": "#cat-beleza"
   },
   {
-   "img": "banners/2026-12-24_casa.jpg",
+   "img": "banners/2026-12-31_casa.jpg",
    "alt": "Casa linda e organizada, achados com até 67% OFF",
    "href": "#cat-casa"
   },
   {
-   "img": "banners/2026-12-24_queridinhos.jpg",
+   "img": "banners/2026-12-31_queridinhos.jpg",
    "alt": "Os queridinhos delas: mais vendidos",
    "href": "#mais-vendidos"
   }
