@@ -76,7 +76,7 @@
     "casa"
    ],
    "de": null,
-   "por": 50,
+   "por": 47.74,
    "nota": 4.8,
    "avaliacoes": 6693,
    "vendidos": "+10 mil",
@@ -139,7 +139,7 @@
     "moda"
    ],
    "de": 38.9,
-   "por": 31.99,
+   "por": 33.09,
    "nota": 4.8,
    "avaliacoes": 2982,
    "vendidos": "+10 mil",
@@ -201,8 +201,7 @@
     "cuidados",
     "beleza"
    ],
-   "de": 137,
-   "por": 98.14,
+   "por": 137,
    "nota": 4.9,
    "avaliacoes": 31242,
    "vendidos": "+100 mil",
@@ -222,8 +221,7 @@
     "cuidados",
     "beleza"
    ],
-   "de": 119,
-   "por": 99.9,
+   "por": 86.08,
    "nota": 4.8,
    "avaliacoes": 9492,
    "vendidos": "+10 mil",
@@ -304,8 +302,7 @@
     "organizacao",
     "bolsas"
    ],
-   "de": 59.9,
-   "por": 37.9,
+   "por": 36.41,
    "nota": 4.8,
    "avaliacoes": 7575,
    "vendidos": "+10 mil",
@@ -355,7 +352,7 @@
    "link": "https://meli.la/2Etycu3",
    "add": "2026-12-09",
    "insta": false,
-   "status": "ativa"
+   "status": "encerrada"
   },
   {
    "n": 18,
@@ -469,7 +466,7 @@
     "presentes"
    ],
    "de": 299,
-   "por": 120,
+   "por": 149,
    "nota": 4.8,
    "avaliacoes": 54421,
    "vendidos": "+10 mil",
@@ -511,8 +508,7 @@
     "cuidados",
     "beleza"
    ],
-   "de": 258.85,
-   "por": 165.66,
+   "por": 176,
    "nota": 4.9,
    "avaliacoes": 14932,
    "vendidos": "+100 mil",
@@ -532,7 +528,7 @@
     "cuidados",
     "beleza"
    ],
-   "de": 28.9,
+   "de": 29.4,
    "por": 24.2,
    "nota": 4.8,
    "avaliacoes": 3744,
@@ -553,7 +549,7 @@
     "moda"
    ],
    "de": 139.88,
-   "por": 99.99,
+   "por": 114.99,
    "nota": 4.9,
    "avaliacoes": 5762,
    "vendidos": "+10 mil",
@@ -574,7 +570,7 @@
     "moda"
    ],
    "de": 49.99,
-   "por": 39.94,
+   "por": 44.99,
    "nota": 4.7,
    "avaliacoes": 19872,
    "vendidos": "+50 mil",
@@ -589,13 +585,13 @@
    "n": 29,
    "loja": "ml",
    "nome": "Perfume árabe Sabah Sedutor 100 ml",
-   "desc": "Perfume feminino árabe de 100 ml. No Pix ou saldo Mercado Pago sai por R$ 147,60.",
+   "desc": "Perfume feminino árabe de 100 ml.",
    "cats": [
     "beleza",
     "presentes"
    ],
    "de": 230,
-   "por": 164,
+   "por": 158,
    "nota": 4.8,
    "avaliacoes": 9380,
    "vendidos": "+100 mil",
@@ -615,8 +611,8 @@
     "beleza",
     "presentes"
    ],
-   "de": 1099,
-   "por": 646.09,
+   "de": 1209,
+   "por": 881,
    "nota": 4.9,
    "avaliacoes": 14512,
    "vendidos": "+10 mil",
@@ -1203,7 +1199,7 @@
     "beleza"
    ],
    "de": 71.99,
-   "por": 44.99,
+   "por": 56.21,
    "nota": 4.8,
    "vendidos": "+50 mil",
    "vendidos_n": 50000,
@@ -1955,7 +1951,7 @@
     "moda"
    ],
    "de": 89.9,
-   "por": 49.9,
+   "por": 48.4,
    "nota": 4.6,
    "vendidos": "+50 mil",
    "vendidos_n": 50000,
@@ -2423,8 +2419,8 @@
     "perfumes",
     "presentes"
    ],
-   "de": 599,
-   "por": 318.34,
+   "de": 529.85,
+   "por": 381.49,
    "nota": 4.8,
    "vendidos": "+50 mil",
    "vendidos_n": 50000,
@@ -2443,7 +2439,7 @@
     "calcados"
    ],
    "de": 74.9,
-   "por": 38.94,
+   "por": 38.99,
    "nota": 4.7,
    "vendidos": "+50 mil",
    "vendidos_n": 50000,
@@ -2500,7 +2496,7 @@
     "moda"
    ],
    "de": 69.9,
-   "por": 43.21,
+   "por": 47.99,
    "nota": 4.8,
    "vendidos": "+50 mil",
    "vendidos_n": 50000,
@@ -2794,8 +2790,8 @@
     "cuidados",
     "presentes"
    ],
-   "de": 299,
-   "por": 139.99,
+   "de": 240,
+   "por": 156.9,
    "nota": 4.7,
    "vendidos": "+50 mil",
    "vendidos_n": 50000,
@@ -2895,7 +2891,7 @@
     "beleza"
    ],
    "de": 79.17,
-   "por": 43.9,
+   "por": 54.39,
    "nota": 4.8,
    "vendidos": "+50 mil",
    "vendidos_n": 50000,
@@ -3775,7 +3771,7 @@
     "beleza"
    ],
    "de": null,
-   "por": 29.37,
+   "por": 30,
    "nota": 4.8,
    "avaliacoes": 6906,
    "vendidos": "+50 mil",
@@ -3814,8 +3810,7 @@
    "cats": [
     "beleza"
    ],
-   "de": 127.09,
-   "por": 59.06,
+   "por": 62.9,
    "nota": 4.9,
    "avaliacoes": 3008,
    "vendidos": "+50 mil",
@@ -4154,8 +4149,8 @@
     "presentes",
     "perfumes"
    ],
-   "de": null,
-   "por": 114.78,
+   "de": 162.38,
+   "por": 99.9,
    "nota": 4.9,
    "avaliacoes": 14585,
    "vendidos": "+50 mil",
@@ -4336,13 +4331,13 @@
    "n": 210,
    "loja": "ml",
    "nome": "Protetor solar facial Eucerin Pigment Control cor média FPS 70 50 ml",
-   "desc": "Protetor antimanchas com cor, proteção UVA, UVB e luz visível.",
+   "desc": "Protetor antimanchas com cor, proteção UVA, UVB e luz visível. Preço no Pix (R$ 101,59 em outros meios).",
    "cats": [
     "beleza",
     "cuidados"
    ],
    "de": 129.9,
-   "por": 73.64,
+   "por": 86.35,
    "nota": 4.8,
    "avaliacoes": 25768,
    "vendidos": "+50 mil",
@@ -4546,7 +4541,7 @@
     "cuidados"
    ],
    "de": 50.27,
-   "por": 27.39,
+   "por": 27.81,
    "nota": 4.9,
    "avaliacoes": 12722,
    "vendidos": "+50 mil",
@@ -4566,8 +4561,8 @@
     "beleza",
     "cuidados"
    ],
-   "de": 33.84,
-   "por": 29.9,
+   "de": 63.69,
+   "por": 34.78,
    "nota": 4.9,
    "avaliacoes": 15181,
    "vendidos": "+50 mil",
@@ -4647,8 +4642,7 @@
    "cats": [
     "moda"
    ],
-   "de": 36.77,
-   "por": 26.47,
+   "por": 36.77,
    "nota": 4.8,
    "avaliacoes": 13707,
    "vendidos": "+50 mil",
@@ -4688,7 +4682,7 @@
     "moda"
    ],
    "de": 79.9,
-   "por": 49.9,
+   "por": 50.9,
    "nota": 4.7,
    "avaliacoes": 14174,
    "vendidos": "+50 mil",
@@ -5065,7 +5059,7 @@
     "presentes"
    ],
    "de": 169.99,
-   "por": 116.25,
+   "por": 125,
    "nota": 4.9,
    "avaliacoes": 15433,
    "vendidos": "+50 mil",
@@ -6420,7 +6414,7 @@
     "moda"
    ],
    "de": 34.9,
-   "por": 27.97,
+   "por": 27.99,
    "nota": 4.8,
    "avaliacoes": 13930,
    "vendidos": "+50mil",
@@ -6480,7 +6474,7 @@
     "moda"
    ],
    "de": 73.9,
-   "por": 49.9,
+   "por": 46.99,
    "nota": 4.7,
    "avaliacoes": 30769,
    "vendidos": "+100mil",
