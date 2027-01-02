@@ -842,8 +842,7 @@
     "fitness",
     "moda"
    ],
-   "de": 59.9,
-   "por": 35.9,
+   "por": 59.9,
    "nota": 4.7,
    "vendidos": "+100 mil",
    "vendidos_n": 100000,
@@ -922,7 +921,7 @@
     "moda"
    ],
    "de": 69.99,
-   "por": 47.99,
+   "por": 54.99,
    "nota": 4.7,
    "vendidos": "+100 mil",
    "vendidos_n": 100000,
@@ -942,7 +941,7 @@
     "moda"
    ],
    "de": 149,
-   "por": 45.99,
+   "por": 48.99,
    "vendidos": "+250 mil",
    "vendidos_n": 250000,
    "img": "https://http2.mlstatic.com/D_NQ_NP_899152-MLB113410235826_072026-O.webp",
@@ -997,13 +996,13 @@
    "n": 49,
    "loja": "ml",
    "nome": "Air fryer Mondial 4 L 1500W AFN-40-BFT",
-   "desc": "Fritadeira sem óleo Mondial de 4 litros, 1500W. Preço no Pix (R$ 249,00 em outros meios).",
+   "desc": "Fritadeira sem óleo Mondial de 4 litros, 1500W. Preço no Pix (R$ 316,18 em outros meios).",
    "cats": [
     "casa",
     "presentes"
    ],
    "de": 716.9,
-   "por": 363.71,
+   "por": 284.56,
    "nota": 4.9,
    "vendidos": "+250 mil",
    "vendidos_n": 250000,
@@ -1023,7 +1022,7 @@
     "cuidados"
    ],
    "de": 122.99,
-   "por": 63.99,
+   "por": 71.69,
    "nota": 4.9,
    "vendidos": "+100 mil",
    "vendidos_n": 100000,
@@ -1536,13 +1535,13 @@
    "n": 76,
    "loja": "ml",
    "nome": "Tênis feminino Olympikus Delta 122",
-   "desc": "Tênis feminino Olympikus Delta 122 preto/chumbo. R$ 134,38 no Pix (R$ 141,45 em outros meios).",
+   "desc": "Tênis feminino Olympikus Delta 122 preto/chumbo. Preço no Pix (R$ 155,99 em outros meios).",
    "cats": [
     "calcados",
     "fitness"
    ],
    "de": 229.99,
-   "por": 134.38,
+   "por": 148.19,
    "nota": 4.9,
    "vendidos": "+100 mil",
    "vendidos_n": 100000,
@@ -1912,13 +1911,13 @@
    "n": 95,
    "loja": "ml",
    "nome": "Loção hidratante corporal CeraVe 473 ml",
-   "desc": "Loção hidratante corporal CeraVe com 3 ceramidas, hidratação 120 h, frasco de 473 ml.",
+   "desc": "Loção hidratante corporal CeraVe com 3 ceramidas, hidratação 120 h, frasco de 473 ml. Preço no Pix (R$ 106,28 em outros meios).",
    "cats": [
     "beleza",
     "cuidados"
    ],
    "de": 143.9,
-   "por": 92.99,
+   "por": 95.65,
    "nota": 4.9,
    "vendidos": "+500 mil",
    "vendidos_n": 500000,
@@ -2521,7 +2520,7 @@
     "moda"
    ],
    "de": 110.9,
-   "por": 57.9,
+   "por": 62.99,
    "nota": 4.8,
    "vendidos": "+100 mil",
    "vendidos_n": 100000,
@@ -2730,13 +2729,13 @@
    "n": 133,
    "loja": "ml",
    "nome": "Creme multirreparador Cicaplast Baume B5+ La Roche-Posay 40 ml",
-   "desc": "Creme multirreparador para pele sensível (preço no Pix; R$ 78,99 em outros meios).",
+   "desc": "Creme multirreparador para pele sensível (preço no Pix; R$ 84,31 em outros meios).",
    "cats": [
     "beleza",
     "cuidados"
    ],
    "de": 109.9,
-   "por": 71.09,
+   "por": 75.88,
    "nota": 4.9,
    "vendidos": "+500 mil",
    "vendidos_n": 500000,
@@ -2775,8 +2774,8 @@
     "beleza",
     "cuidados"
    ],
-   "de": 63.87,
-   "por": 33,
+   "de": 48.98,
+   "por": 32.58,
    "nota": 4.9,
    "vendidos": "+100 mil",
    "vendidos_n": 100000,
@@ -2859,7 +2858,7 @@
     "presentes"
    ],
    "de": 399.9,
-   "por": 239.9,
+   "por": 279,
    "nota": 4.9,
    "vendidos": "+100 mil",
    "vendidos_n": 100000,
@@ -3171,7 +3170,7 @@
     "moda"
    ],
    "de": 79.9,
-   "por": 59.99,
+   "por": 64.99,
    "nota": 4.8,
    "vendidos": "+250 mil",
    "vendidos_n": 250000,
@@ -3419,8 +3418,7 @@
    "cats": [
     "cuidados"
    ],
-   "de": 134.9,
-   "por": 74.49,
+   "por": 90.99,
    "nota": 4.9,
    "avaliacoes": 87689,
    "vendidos": "+250 mil",
@@ -3838,7 +3836,7 @@
     "beleza"
    ],
    "de": 59.9,
-   "por": 35.31,
+   "por": 31.22,
    "nota": 4.9,
    "avaliacoes": 33799,
    "vendidos": "+100 mil",
@@ -4323,8 +4321,8 @@
     "beleza",
     "cuidados"
    ],
-   "de": 222,
-   "por": 210.9,
+   "de": 349,
+   "por": 209.99,
    "nota": 4.8,
    "avaliacoes": 36580,
    "vendidos": "+100 mil",
@@ -5360,8 +5358,8 @@
    "cats": [
     "beleza"
    ],
-   "de": 44.99,
-   "por": 30.93,
+   "de": 59,
+   "por": 36.7,
    "nota": 4.9,
    "avaliacoes": 28189,
    "vendidos": "+250 mil",
@@ -5890,8 +5888,7 @@
     "cuidados",
     "beleza"
    ],
-   "de": null,
-   "por": 28.9,
+   "por": 26,
    "nota": 4.9,
    "avaliacoes": 37755,
    "vendidos": "+250mil",
@@ -5933,7 +5930,7 @@
     "presentes"
    ],
    "de": 59.99,
-   "por": 37.79,
+   "por": 41.39,
    "nota": 4.9,
    "avaliacoes": 39159,
    "vendidos": "+100mil",
@@ -6199,7 +6196,7 @@
     "cuidados"
    ],
    "de": 126.9,
-   "por": 83.93,
+   "por": 85.19,
    "nota": 4.9,
    "avaliacoes": 167837,
    "vendidos": "+100mil",
